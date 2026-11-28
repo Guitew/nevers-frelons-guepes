@@ -1,5 +1,134 @@
 [
   {
+    "date": "2026-11-28T14:07:36.097Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJGUV_ykPQzRIREMo9LwniXw0",
+    "nom": "Pharmacie de Fabron",
+    "url": "/pharmacies-opticiens/nice/pharmacie-de-fabron/"
+  },
+  {
+    "date": "2026-11-28T14:07:36.043Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJ1ei8R-0d8UcRqweHjb0Cw2U",
+    "nom": "Tradition Nivault",
+    "url": "/boulangeries-patisseries/neuvy/tradition-nivault/"
+  },
+  {
+    "date": "2026-11-28T14:07:35.982Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJF6JHpoE8kkcR0R6WE6rtAhg",
+    "nom": "HIPPO-MATT",
+    "url": "/garages-automobile/belfort/hippo-matt/"
+  },
+  {
+    "date": "2026-11-28T14:07:35.916Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJrVNKU2uzqxIR-1xBYO17ax4",
+    "nom": "Stade René Lajunie",
+    "url": "/loisirs-sport-culture/bon-encontre/stade-rene-lajunie/"
+  },
+  {
+    "date": "2026-11-28T14:07:17.561Z",
+    "type": "backlink-absent",
+    "id": "ChIJAbYb0Azg60cRRZhFcTOlRoM",
+    "nom": "Auto Désir",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-11-28T14:07:17.631Z",
+    "type": "backlink-absent",
+    "id": "ChIJ1fBa2Y2M-EcR3UsX5Vqr_t4",
+    "nom": "Emile & Milly",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-11-28T14:07:17.804Z",
+    "type": "backlink-absent",
+    "id": "ChIJr1X55gkN5EcRdQNVq3fYxSs",
+    "nom": "Festin d'Asie",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-11-28T14:07:17.893Z",
+    "type": "backlink-absent",
+    "id": "ChIJrZbsCevTtRIRaIN22CWiO7Y",
+    "nom": "French Touch",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-11-28T14:07:17.993Z",
+    "type": "backlink-absent",
+    "id": "ChIJr18-LLdv80cRWFdMdQ1XmBw",
+    "nom": "Wok 71",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-11-28T14:07:18.145Z",
+    "type": "backlink-externe",
+    "id": "ChIJP9tWvAB95kcRFX2HPqYt-4Y",
+    "nom": "Monop’ Versailles Château",
+    "url": "https://www.monoprix.fr/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-11-28T14:07:18.952Z",
+    "type": "backlink-present",
+    "id": "ChIJt7uLfFOZlEcR06bQMHPWB4s",
+    "nom": "TRIO PROMO Essey",
+    "url": "https://andpro.fr/vitrine-locale/commerces-alimentation/essey-les-nancy/trio-promo-essey/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-11-28T14:07:16.725Z",
+    "type": "publication",
+    "id": "ChIJ1fBa2Y2M-EcR3UsX5Vqr_t4",
+    "nom": "Emile & Milly",
+    "url": "/boulangeries-patisseries/tulle/emile-milly/",
+    "categorie": "boulangeries-patisseries",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-11-28T14:07:16.832Z",
+    "type": "publication",
+    "id": "ChIJr1X55gkN5EcRdQNVq3fYxSs",
+    "nom": "Festin d'Asie",
+    "url": "/restaurants/le-coudray/festin-d-asie/",
+    "categorie": "restaurants",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-11-28T14:07:16.939Z",
+    "type": "publication",
+    "id": "ChIJr18-LLdv80cRWFdMdQ1XmBw",
+    "nom": "Wok 71",
+    "url": "/restaurants/macon/wok-71/",
+    "categorie": "restaurants",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-11-28T14:07:17.043Z",
+    "type": "publication",
+    "id": "ChIJrZbsCevTtRIRaIN22CWiO7Y",
+    "nom": "French Touch",
+    "url": "/restaurants/nimes/french-touch/",
+    "categorie": "restaurants",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-11-28T14:07:17.118Z",
+    "type": "publication",
+    "id": "ChIJAbYb0Azg60cRRZhFcTOlRoM",
+    "nom": "Auto Désir",
+    "url": "/garages-automobile/chalons-en-champagne/auto-desir/",
+    "categorie": "garages-automobile",
+    "source": "google-places"
+  },
+  {
     "date": "2026-11-27T14:58:19.737Z",
     "type": "suggestion-soumise",
     "id": "ChIJB7I5iNLByRIR13rT6pg_9Ug",

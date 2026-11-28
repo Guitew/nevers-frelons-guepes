@@ -30,7 +30,7 @@
     "longitude": 2.1275892
   },
   "note": 3.9,
-  "avis": 178,
+  "avis": 181,
   "horaires": [
     {
       "jour": 0,
@@ -107,15 +107,15 @@
     "Entrée accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=9726418012273605909&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://www.monoprix.fr/",
   "statut": "retiree",
   "backlink": {
-    "etat": "absent",
+    "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-11-07T11:41:17.663Z",
-    "echecs": 15,
-    "url_detectee": null
+    "derniere_verification": "2026-11-28T14:07:17.273Z",
+    "echecs": 16,
+    "url_detectee": "https://www.monoprix.fr/"
   },
   "suggestion": {
     "etat": "en-attente",
@@ -132,7 +132,7 @@
   "dates": {
     "collecte": "2026-09-27",
     "publication": "2026-09-27",
-    "maj": "2026-11-11"
+    "maj": "2026-11-28"
   },
   "source": "google-places",
   "redaction": {
@@ -220,7 +220,7 @@
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-11-27"
+    "date": "2026-11-28"
   },
   "avis_detail": {
     "releve": "2026-10-22",

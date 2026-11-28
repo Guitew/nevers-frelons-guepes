@@ -1,0 +1,287 @@
+{
+  "id": "ChIJAbYb0Azg60cRRZhFcTOlRoM",
+  "slug": "auto-desir",
+  "nom": "Auto Désir",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_repair",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Châlons-en-Champagne",
+  "ville_slug": "chalons-en-champagne",
+  "adresse": {
+    "rue": "1 Rue du Cugnot",
+    "code_postal": "51000",
+    "departement": "51",
+    "region": "Grand Est",
+    "pays": "France",
+    "complete": "1 Rue du Cugnot, 51000 Châlons-en-Champagne"
+  },
+  "telephone": "06 64 54 31 77",
+  "geo": {
+    "latitude": 48.953067999999995,
+    "longitude": 4.3325013
+  },
+  "note": 3.7,
+  "avis": 57,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=9459429707700607045&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-11-28T14:07:17.273Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-11-28"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-11-28",
+    "publication": "2026-11-28",
+    "maj": "2026-11-28"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-11-28",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "vous avez une question ,posez là, vous avez un doute, parlez en, personnellement  je suis très satisfait de ce garage après l'achat d'un kangoo en très bon état. le patron est d'une grande gentillesse et je garderai un excellent souvenir.\ncordialement.",
+        "langue": "fr",
+        "date": "2026-07-29",
+        "auteur": "jean-michel garnesson",
+        "auteur_lien": "https://www.google.com/maps/contrib/110274089228484638447/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25KVE9USmZlVFJhWjJaT1FsOU9lbVpLUlhaT2JYYxAB!2m1!1s0x47ebe00cd01bb601:0x8346a53371459845"
+      },
+      {
+        "note": 5,
+        "texte": "Voiture achetée en 2022 dans ce garage, et tout est toujours impeccable aujourd'hui. Très satisfait de mon achat ! Garage sérieux, professionnel, avec des prix intéressants, et qui ne va pas vous prendre la tête pour régler le moindre problème. On sent qu'ils sont honnêtes et qu'ils ne cherchent pas à profiter des clients. Je recommande vivement à ceux qui recherchent un véhicule fiable et souhaitent acheter en toute confiance.",
+        "langue": "fr",
+        "date": "2026-06-14",
+        "auteur": "KOA M",
+        "auteur_lien": "https://www.google.com/maps/contrib/105459999214657313219/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2twUVdVVjNUVmQzYTFad1Uwb3diMTlzU0ZKSlpuYxAB!2m1!1s0x47ebe00cd01bb601:0x8346a53371459845"
+      },
+      {
+        "note": 1,
+        "texte": "Achat d un véhicule le 9/04/2026 !\nJe le ramène ce jour le 14/04/2026 car il y a la buté d embrayage à changer et le moteur claque d une manière qui ne devrai pas et MR refuse de la prendre en charge et me fait un remboursement du véhicule ! Je lui laisse la voiture avec le plein biensur je lui demande de récupérer le plein au vu du prix du gasoil actuel Mr refuse encore !\nDonc faite attention si vous achetez la polo 5 blanche ( gasoil ) elle était au prix de 5900€ il y aura sur des réparations à faire dessus !\nMonsieur est un acharner de la tune et ne voit que sa !\nJe le déconseille au futur acheteur faite attention ce monsieur est pas très droit !",
+        "langue": "fr",
+        "date": "2026-04-14",
+        "auteur": "Roxane Leclerc",
+        "auteur_lien": "https://www.google.com/maps/contrib/107300975899262869944/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25KVFpXNVRjVWRuZUdSd05uRnpabWRUTjBOTmJXYxAB!2m1!1s0x47ebe00cd01bb601:0x8346a53371459845"
+      },
+      {
+        "note": 1,
+        "texte": "Garage pas très correct, nous avons fait 2h de route pour un véhicule qui a etais réserver a ce rendez-vous. Une fois arriver sur place surprise véhicule vendu. Pas de message, pas d'appel un demi plein d'essence et 20euros de péage pour rien. Je ne recommande pas dutous ce genre de garage pas dutous professionnelle et pas aimable par la même occasion.",
+        "langue": "fr",
+        "date": "2025-11-15",
+        "auteur": "Cedric Bertaux",
+        "auteur_lien": "https://www.google.com/maps/contrib/102465879370428944730/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xjNFdVWXRUM1JsUm5KSldqaHpObVZVYjNsalVYYxAB!2m1!1s0x47ebe00cd01bb601:0x8346a53371459845"
+      },
+      {
+        "note": 5,
+        "texte": "Acheter une voiture en juillet 2023 aucun soucis !! contrairement à ce qu’on dit de se garage ?? à voir  dans le temps  si vraiment tout est bien , point de vue mécanique . Sinon je conseille pour acheter une occasion à bas prix . Donc je reviens au nouvelles !! En est en 2025 et toujours pas eu de problèmes donc c’est parfait content de mon achat avec ce monsieur .",
+        "langue": "fr",
+        "date": "2025-07-08",
+        "auteur": "Philippe Legras",
+        "auteur_lien": "https://www.google.com/maps/contrib/114186169531137066068/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURKcWJDekxBEAE!2m1!1s0x47ebe00cd01bb601:0x8346a53371459845"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-11-28",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Auto Désir — Garage et automobile à Châlons-en-Champagne",
+    "meta_titre": "Auto Désir à Châlons-en-Champagne : horaires, avis",
+    "meta_description": "Auto Désir, garage et automobile à Châlons-en-Champagne : horaires d'ouverture, note Google 3,7/5 (57 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Auto Désir, un garage et automobile au 1 Rue du Cugnot, à Châlons-en-Champagne. Ouvert tous les jours sauf le dimanche au relevé du 28 novembre 2026. Téléphone : 06 64 54 31 77. Note Google : 3,7 sur 5 pour 57 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Auto Désir en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 28 novembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Auto Désir",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 28 novembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 1 Rue du Cugnot, 51000 Châlons-en-Champagne.",
+          "Coordonnées GPS : 48.95307, 4.33250. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Auto Désir",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 06 64 54 31 77, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Auto Désir",
+        "paragraphes": [
+          "Note de 3,7 sur 5 pour 57 avis Google au relevé du 28 novembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Auto Désir ?",
+        "r": "Au relevé du 28 novembre 2026, Auto Désir était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 14 h à 18 h 30 ; mardi : de 9 h à 12 h et de 14 h à 18 h 30 ; mercredi : de 9 h à 12 h et de 14 h à 18 h 30 ; jeudi : de 9 h à 12 h et de 14 h à 18 h 30 ; vendredi : de 9 h à 12 h et de 14 h à 18 h 30 ; samedi : de 9 h à 12 h et de 14 h à 18 h 30 ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Auto Désir est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 28 novembre 2026, Auto Désir est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Auto Désir ?",
+        "r": "Auto Désir se trouve 1 Rue du Cugnot, 51000 Châlons-en-Champagne. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Auto Désir ?",
+        "r": "Par téléphone au 06 64 54 31 77, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Auto Désir est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-11-28"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-11-28"
+  }
+}

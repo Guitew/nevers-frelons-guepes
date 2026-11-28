@@ -1,0 +1,301 @@
+{
+  "id": "ChIJrZbsCevTtRIRaIN22CWiO7Y",
+  "slug": "french-touch",
+  "nom": "French Touch",
+  "categorie": "restaurants",
+  "categorie_gmb": "Restaurant familial",
+  "type_principal": "family_restaurant",
+  "types": [
+    "family_restaurant",
+    "restaurant",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Nîmes",
+  "ville_slug": "nimes",
+  "adresse": {
+    "rue": "383 Route d'Avignon",
+    "code_postal": "30000",
+    "departement": "30",
+    "region": "Occitanie",
+    "pays": "France",
+    "complete": "383 Rte d'Avignon, 30000 Nîmes"
+  },
+  "telephone": "04 66 68 77 99",
+  "geo": {
+    "latitude": 43.8550812,
+    "longitude": 4.4018925
+  },
+  "note": 4.2,
+  "avis": 143,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "11:30",
+          "00:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "11:30",
+          "00:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "11:30",
+          "00:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "11:30",
+          "00:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "17:30",
+          "00:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "11:30",
+          "00:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "11:30",
+          "23:30"
+        ]
+      ]
+    }
+  ],
+  "attributs": [],
+  "lien_google": "https://maps.google.com/?cid=13131267421957948264&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-11-28T14:07:17.273Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-11-28"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-11-28",
+    "publication": "2026-11-28",
+    "maj": "2026-11-28"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-11-28",
+    "liste": [
+      {
+        "note": 1,
+        "texte": "L’autre jour  j’ai commandé un sandwich kebab et malheureusement, j’ai été assez déçue. Le sandwich était vraiment peu garni, il n’y avait pas beaucoup de viande, ce qui était dommage. Les frites également ne m’ont pas semblé très fraîches, comme si elles avaient été réchauffées.\nJe comprends qu’il puisse y avoir des différences selon les jours, mais pour le prix, je m’attendais à une meilleure qualité et à un sandwich plus généreux. J’espère que ce commentaire pourra être pris en compte afin d’améliorer la qualité des prochaines commandes.",
+        "langue": "fr",
+        "date": "2026-10-08",
+        "auteur": "Hakima",
+        "auteur_lien": "https://www.google.com/maps/contrib/115423758423329628753/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205SWJHeHVWV1JLU1doSGVEUmxVV2sxWm5OUVFYYxAB!2m1!1s0x12b5d3eb09ec96ad:0xb63ba225d8768368"
+      },
+      {
+        "note": 3,
+        "texte": "déçu j ai pris une assiette pas copieuse du tout à 16€ quand même il faut faire des efforts…\nIl y’a quelques mois on manger très bien mais depuis quelque temps on paye pour une assiette où y’a rien du tout\nAprès tout etait bon rien a dire sur la qualité du repas",
+        "langue": "fr",
+        "date": "2026-07-16",
+        "auteur": "Nagib Ninou",
+        "auteur_lien": "https://www.google.com/maps/contrib/109500900485030339586/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5WVRIbzNVMU5wVldKVE5rOTZUa2R3ZUZCRVlsRRAB!2m1!1s0x12b5d3eb09ec96ad:0xb63ba225d8768368"
+      },
+      {
+        "note": 5,
+        "texte": "Petit repas lors de notre séjour à Nîmes.\nNous avons très bien mangé c'était très bon et franchement je recommande à toutes ces personnes qui n'ont pas encore manger dans ce lieu.\nMerci pour votre accueil et pour votre cuisine",
+        "langue": "fr",
+        "date": "2026-04-05",
+        "auteur": "Cecile",
+        "auteur_lien": "https://www.google.com/maps/contrib/116960601456920579715/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xSUE1sOU5NRGRhYWpFMlVVZE9SbGxsTjJsTFdYYxAB!2m1!1s0x12b5d3eb09ec96ad:0xb63ba225d8768368"
+      },
+      {
+        "note": 4,
+        "texte": "Très bonne expérience rien a dire sur la salade César et seguin ✨🥗 le plat du cordon bleue fait maison est sympa aussi et les pâtes pestos burrata🍝 sont bonnes mais par rapport au prix ça ne mérite juste une moitié de burrata.mais sinon toujours dans le top 👍🏻 des restos que je conseillerais d’autre",
+        "langue": "fr",
+        "date": "2026-01-26",
+        "auteur": "Assya Chichati",
+        "auteur_lien": "https://www.google.com/maps/contrib/113498330669940657022/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25KSGRsZzRlVFJNYUUxbk9UWTFZa1p4UTI4NGNHYxAB!2m1!1s0x12b5d3eb09ec96ad:0xb63ba225d8768368"
+      },
+      {
+        "note": 5,
+        "texte": "J'ai hésité longtemps avant de m'arrêter et c'est sans regret. J'ai pris un rolls (tacos) qui est excellent avec sa sauce, ses crudités et le poulet... en plus c'est copieux. Très confortable que l'on soit assis sur les fauteuils ou les chaises.",
+        "langue": "fr",
+        "date": "2025-11-17",
+        "auteur": "Pereira Carlos",
+        "auteur_lien": "https://www.google.com/maps/contrib/116977377673144484329/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21zM2NWaDZNMHhvYXkxemFVMWZaMWcwU0hRNVNuYxAB!2m1!1s0x12b5d3eb09ec96ad:0xb63ba225d8768368"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-11-28",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "curbsidePickup": false,
+      "reservable": true,
+      "servesLunch": true,
+      "servesCoffee": true,
+      "servesBeer": false,
+      "servesWine": false,
+      "servesCocktails": false,
+      "goodForChildren": true,
+      "goodForGroups": true,
+      "liveMusic": false,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "French Touch — Restaurant à Nîmes",
+    "meta_titre": "French Touch à Nîmes : horaires, avis, téléphone",
+    "meta_description": "French Touch, restaurant à Nîmes : horaires d'ouverture, note Google 4,2/5 (143 avis), téléphone, adresse et itinéraire.",
+    "chapo": "French Touch, restaurant au 383 Route d'Avignon, à Nîmes. Ouvert sept jours sur sept au relevé du 28 novembre 2026. Téléphone : 04 66 68 77 99. Note Google : 4,2 sur 5 pour 143 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "French Touch en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Restaurant familial », dans notre rubrique Restaurant.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 28 novembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de French Touch",
+        "paragraphes": [
+          "Proposé : sur place, à emporter, livraison, réservation possible, déjeuner, café, adapté aux enfants, adapté aux groupes et toilettes.",
+          "Non proposé selon la fiche Google : retrait en voiture, bière, vin, cocktails et musique live.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 28 novembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 383 Route d'Avignon, 30000 Nîmes.",
+          "Coordonnées GPS : 43.85508, 4.40189. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter French Touch",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 04 66 68 77 99, ou directement sur place aux horaires d'ouverture.",
+          "La fiche Google indique que la réservation est possible."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de French Touch",
+        "paragraphes": [
+          "Note de 4,2 sur 5 pour 143 avis Google au relevé du 28 novembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de French Touch ?",
+        "r": "Au relevé du 28 novembre 2026, French Touch était ouvert sept jours sur sept. Dans le détail — lundi : de 11 h 30 à 0 h ; mardi : de 11 h 30 à 0 h ; mercredi : de 11 h 30 à 0 h ; jeudi : de 11 h 30 à 0 h ; vendredi : de 17 h 30 à 0 h ; samedi : de 11 h 30 à 0 h ; dimanche : de 11 h 30 à 23 h 30. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "French Touch est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, French Touch est ouvert de 11 h 30 à 23 h 30 (horaires relevés le 28 novembre 2026)."
+      },
+      {
+        "q": "Où se trouve French Touch ?",
+        "r": "French Touch se trouve 383 Rte d'Avignon, 30000 Nîmes. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter French Touch ?",
+        "r": "Par téléphone au 04 66 68 77 99, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez French Touch ?",
+        "r": "Oui, la fiche Google de French Touch indique que la réservation est possible, par téléphone au 04 66 68 77 99."
+      },
+      {
+        "q": "French Touch propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 28 novembre 2026) — vente à emporter : oui ; livraison : oui."
+      },
+      {
+        "q": "Quel est le niveau de prix de French Touch ?",
+        "r": "Google classe French Touch au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      }
+    ],
+    "genere_le": "2026-11-28"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-11-28"
+  }
+}
