@@ -1,0 +1,323 @@
+{
+  "id": "ChIJC-RNL5FI3UcRiizvbBOySDM",
+  "slug": "l-auberge-des-saveurs",
+  "nom": "L'Auberge des Saveurs",
+  "categorie": "restaurants",
+  "categorie_gmb": "Restaurant",
+  "type_principal": "restaurant",
+  "types": [
+    "restaurant",
+    "french_restaurant",
+    "european_restaurant",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Beaurains",
+  "ville_slug": "beaurains",
+  "adresse": {
+    "rue": "31 Rue Pierre Curie",
+    "code_postal": "62217",
+    "departement": "62",
+    "region": "Hauts-de-France",
+    "pays": "France",
+    "complete": "31 Rue Pierre Curie, 62217 Beaurains"
+  },
+  "telephone": "03 21 16 41 09",
+  "geo": {
+    "latitude": 50.258658999999994,
+    "longitude": 2.7870512
+  },
+  "note": 4.6,
+  "avis": 929,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "15:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "15:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "15:00"
+        ],
+        [
+          "19:00",
+          "22:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "15:00"
+        ],
+        [
+          "19:00",
+          "23:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "15:00"
+        ],
+        [
+          "19:00",
+          "23:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "16:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant",
+    "Places assises accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=3695399290759228554&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-11-29T14:09:57.214Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-11-29"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-11-29",
+    "publication": "2026-11-29",
+    "maj": "2026-11-29"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-11-29",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Nous avons très bien mangé.\nMême la vaisselle est originale.\nProduits frais, bien cuisinés et bien présentés. Conseillé de réserver\n( une table très bruyante a gâché l'ambiance mais le restaurant n'y est pour rien😉)",
+        "langue": "fr",
+        "date": "2026-11-12",
+        "auteur": "Marianne Delory",
+        "auteur_lien": "https://www.google.com/maps/contrib/101302235807806796841/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT201YU5XbzJNbTQ0YUVobE5WOUxVV2hEV25odFUwRRAB!2m1!1s0x47dd48912f4de40b:0x3348b2136cef2c8a"
+      },
+      {
+        "note": 5,
+        "texte": "Vraiment au top !\nJe n'avais jamais entendu parlé de ce restaurant, et j'ai été plus qu'agréablement surpris.\nLe repas était excellent et de très grande qualité.\nLe cadre est vraiment top également.\nJe reviendrai sans hésiter !",
+        "langue": "fr",
+        "date": "2026-11-09",
+        "auteur": "Quentin Hbq",
+        "auteur_lien": "https://www.google.com/maps/contrib/101087592301048691236/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tNelVGVm1iekUyTUhKdkxUaFJOVFY2VjFkSFUzYxAB!2m1!1s0x47dd48912f4de40b:0x3348b2136cef2c8a"
+      },
+      {
+        "note": 5,
+        "texte": "Adresse incontournable aux portes d’Arras pour passer une très bonne soirée en couple!\nCadre (salle et extérieur) très agréable, plats de qualité, service au top !\nBravo au Chef pour son établissement et son excellent rapport qualité/prix !\nNous reviendrons bientôt goûter le reste de la carte !",
+        "langue": "fr",
+        "date": "2026-09-26",
+        "auteur": "Amandine NAGY",
+        "auteur_lien": "https://www.google.com/maps/contrib/112062580111462775201/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwUk9FbEJjVUZsYTFGbmExZ3RhMkZuYWtJNGMwRRAB!2m1!1s0x47dd48912f4de40b:0x3348b2136cef2c8a"
+      },
+      {
+        "note": 5,
+        "texte": "Un excellent repas pour un bon moment de convivialité. Je recommande 👍le tout accompagné d'un excellent château Haut Marbuzet",
+        "langue": "fr",
+        "date": "2026-06-20",
+        "auteur": "Pascal Porta",
+        "auteur_lien": "https://www.google.com/maps/contrib/116134771848454831260/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25CTmRWWnNPRk16Y21NeE9VRk9OVUZXY1hjNE4zYxAB!2m1!1s0x47dd48912f4de40b:0x3348b2136cef2c8a"
+      },
+      {
+        "note": 5,
+        "texte": "Nous avons passé une expérience absolument exceptionnelle. Les plats étaient d’une finesse remarquable, chaque saveur parfaitement équilibrée et mémorable.\nLe service, quant à lui, était tout simplement irréprochable — d’une attention, d’un professionnalisme et d’une élégance que l’on rencontre rarement.\nLa présentation des assiettes mérite une mention spéciale : chaque plat était un véritable chef-d’œuvre, à la fois raffiné et esthétique, témoignant d’un grand souci du détail.\nUne adresse que je recommande sans la moindre hésitation pour ceux qui recherchent une expérience gastronomique d’un niveau supérieur.",
+        "langue": "fr",
+        "date": "2026-03-27",
+        "auteur": "Ksu ksubiifranc",
+        "auteur_lien": "https://www.google.com/maps/contrib/104326592649105648664/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kWlFrOUZlbWhvUjFGUVNGZzVRMVZ6WjJ4Rk0yYxAB!2m1!1s0x47dd48912f4de40b:0x3348b2136cef2c8a"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-11-29",
+    "prix": "PRICE_LEVEL_MODERATE",
+    "options": {
+      "dineIn": true,
+      "delivery": false,
+      "curbsidePickup": false,
+      "reservable": true,
+      "outdoorSeating": true,
+      "servesBreakfast": false,
+      "servesBrunch": false,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesCoffee": true,
+      "servesBeer": true,
+      "servesWine": true,
+      "servesCocktails": true,
+      "menuForChildren": true,
+      "goodForChildren": true,
+      "goodForGroups": true,
+      "goodForWatchingSports": false,
+      "liveMusic": false,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "L'Auberge des Saveurs — Restaurant à Beaurains",
+    "meta_titre": "L'Auberge des Saveurs à Beaurains : horaires, avis",
+    "meta_description": "L'Auberge des Saveurs, restaurant à Beaurains : horaires d'ouverture, note Google 4,6/5 (929 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente L'Auberge des Saveurs, un restaurant au 31 Rue Pierre Curie, à Beaurains. Ouvert tous les jours sauf le lundi au relevé du 29 novembre 2026. Téléphone : 03 21 16 41 09. Note Google : 4,6 sur 5 pour 929 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "L'Auberge des Saveurs en quelques mots",
+        "paragraphes": [
+          "Niveau de prix indiqué sur la fiche Google : €€ (modéré).",
+          "D'après le relevé du 29 novembre 2026, l'établissement est ouvert tous les jours sauf le lundi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de L'Auberge des Saveurs",
+        "paragraphes": [
+          "Proposé : sur place, réservation possible, terrasse, déjeuner, dîner, café, bière, vin, cocktails, menu enfant, adapté aux enfants, adapté aux groupes et toilettes.",
+          "Non proposé selon la fiche Google : livraison, retrait en voiture, petit-déjeuner, brunch, retransmissions sportives et musique live.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 29 novembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 31 Rue Pierre Curie, 62217 Beaurains.",
+          "Coordonnées GPS : 50.25866, 2.78705. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter L'Auberge des Saveurs",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 21 16 41 09, ou directement sur place aux horaires d'ouverture.",
+          "La fiche Google indique que la réservation est possible."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de L'Auberge des Saveurs",
+        "paragraphes": [
+          "Note de 4,6 sur 5 pour 929 avis Google au relevé du 29 novembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de L'Auberge des Saveurs ?",
+        "r": "Au relevé du 29 novembre 2026, L'Auberge des Saveurs était ouvert tous les jours sauf le lundi. Dans le détail — lundi : fermé ; mardi : de 12 h à 15 h ; mercredi : de 12 h à 15 h ; jeudi : de 12 h à 15 h et de 19 h à 22 h 30 ; vendredi : de 12 h à 15 h et de 19 h à 23 h ; samedi : de 12 h à 15 h et de 19 h à 23 h ; dimanche : de 12 h à 16 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "L'Auberge des Saveurs est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, L'Auberge des Saveurs est ouvert de 12 h à 16 h (horaires relevés le 29 novembre 2026)."
+      },
+      {
+        "q": "Où se trouve L'Auberge des Saveurs ?",
+        "r": "L'Auberge des Saveurs se trouve 31 Rue Pierre Curie, 62217 Beaurains. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter L'Auberge des Saveurs ?",
+        "r": "Par téléphone au 03 21 16 41 09, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez L'Auberge des Saveurs ?",
+        "r": "Oui, la fiche Google de L'Auberge des Saveurs indique que la réservation est possible, par téléphone au 03 21 16 41 09."
+      },
+      {
+        "q": "L'Auberge des Saveurs propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 29 novembre 2026) — livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de L'Auberge des Saveurs ?",
+        "r": "Google classe L'Auberge des Saveurs au niveau de prix €€ (modéré), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "L'Auberge des Saveurs est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-11-29"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-11-29"
+  }
+}

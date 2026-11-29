@@ -116,8 +116,8 @@
   "backlink": {
     "etat": "present",
     "premiere_detection": "2026-11-08T11:53:31.474Z",
-    "derniere_detection": "2026-11-08T11:53:31.474Z",
-    "derniere_verification": "2026-11-08T11:53:31.474Z",
+    "derniere_detection": "2026-11-29T14:09:57.214Z",
+    "derniere_verification": "2026-11-29T14:09:57.214Z",
     "echecs": 0,
     "url_detectee": "https://andpro.fr/vitrine-locale/garages-automobile/bourges/trouy-diesel-service/"
   },
@@ -131,7 +131,7 @@
   "dates": {
     "collecte": "2026-10-22",
     "publication": "2026-10-22",
-    "maj": "2026-11-08"
+    "maj": "2026-11-29"
   },
   "source": "google-places",
   "avis_detail": {
@@ -266,13 +266,22 @@
   },
   "statut_google": "OPERATIONAL",
   "audience": {
-    "clics": 41,
-    "impressions": 1360,
-    "position": 4,
+    "clics": 42,
+    "impressions": 1426,
+    "position": 3.9,
     "fenetreJours": 90,
-    "clicsRecents": 36,
+    "clicsRecents": 35,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-11-28"
+    "date": "2026-11-29"
+  },
+  "indexation": {
+    "etat": "indexee",
+    "verdict": null,
+    "couverture": "impressions dans la Search Console",
+    "derniere_exploration": null,
+    "canonique_google": null,
+    "source": "impressions",
+    "date": "2026-11-29"
   }
 }

@@ -1,0 +1,291 @@
+{
+  "id": "ChIJZzGCkfzykkcR-6E-dqhfNw8",
+  "slug": "halle-aux-meubles",
+  "nom": "Halle aux Meubles",
+  "categorie": "mode-equipement-maison",
+  "categorie_gmb": "Magasin de meubles",
+  "type_principal": "furniture_store",
+  "types": [
+    "furniture_store",
+    "home_improvement_store",
+    "home_goods_store",
+    "point_of_interest",
+    "service",
+    "store",
+    "establishment"
+  ],
+  "ville": "Frotey-lès-Vesoul",
+  "ville_slug": "frotey-les-vesoul",
+  "adresse": {
+    "rue": "Rue du Lieutenant Kopp",
+    "code_postal": "70000",
+    "departement": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "pays": "France",
+    "complete": "Rue du Lieutenant Kopp, 70000 Frotey-lès-Vesoul"
+  },
+  "telephone": "03 84 96 01 73",
+  "geo": {
+    "latitude": 47.6295186,
+    "longitude": 6.1719007999999995
+  },
+  "note": 3.9,
+  "avis": 49,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:45"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:45"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:45"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:45"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:45"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=1096450211430965755&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-11-29T14:09:57.214Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-11-29"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-11-29",
+    "publication": "2026-11-29",
+    "maj": "2026-11-29"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-11-29",
+    "liste": [
+      {
+        "note": 1,
+        "texte": "Très déçu j ai acheter un canapé\nArrivé au magasin ce n' est pas celui que j avais commandé, un délai de 15 jours\nd attente supplémentaires pour qu au final je me retrouve avec  un canapé avec du simili cuir alors que j'avais  commander un tout tissus. Manque de suivi je ne recommande pas du tout\nJe n' irai plus dans ce magasin.",
+        "langue": "fr",
+        "date": "2025-04-29",
+        "auteur": "Sandrine Boucher",
+        "auteur_lien": "https://www.google.com/maps/contrib/111749833292456749377/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTURvbDdlZWxnRRAB!2m1!1s0x4792f2fc91823167:0xf375fa8763ea1fb"
+      },
+      {
+        "note": 5,
+        "texte": "Bonjours suite à l’achat de plusieurs meubles pour un déménagement le patron nous a arrangé pour ouvrir son magasin plus tôt pour nous arranger ensuite niveau rapport qualité prix il n’y a rien a dire magasin incroyable et beaucoup de choix et beaucoup nouveau je recommande",
+        "langue": "fr",
+        "date": "2024-06-04",
+        "auteur": "Hugo Clavier",
+        "auteur_lien": "https://www.google.com/maps/contrib/114492039273835004245/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUN6ay1fbDhBRRAB!2m1!1s0x4792f2fc91823167:0xf375fa8763ea1fb"
+      },
+      {
+        "note": 4,
+        "texte": "Je recommande, on y trouve des meubles.\nle patron est très agréable et certainement et les prix entre 30 et 40% moins cher que dans un magasin normal.\nAvec des facilités de paiement.Facile.",
+        "langue": "fr",
+        "date": "2023-10-08",
+        "auteur": "Pierre jean Jung",
+        "auteur_lien": "https://www.google.com/maps/contrib/118396844922447626050/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURaaDVEZHpBRRAB!2m1!1s0x4792f2fc91823167:0xf375fa8763ea1fb"
+      },
+      {
+        "note": 5,
+        "texte": "Cet endroit est tout simplement top. Vous y trouvez des meuble très beaux rare et de très bonne qualité avec un vendeur plus que agréable et au petit soins pour ses clients en plus de cela très compréhensif et arrangeant. Ça fait déjà 6 mois qu'on y a acheté notre canapé 🛋 il est tout simplement parfait, tout nos amis veulent le même. Merci infiniment 😊",
+        "langue": "fr",
+        "date": "2023-05-13",
+        "auteur": "PRINCESSE DE SION",
+        "auteur_lien": "https://www.google.com/maps/contrib/114901116210099536153/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUN4d3BpaVdREAE!2m1!1s0x4792f2fc91823167:0xf375fa8763ea1fb"
+      },
+      {
+        "note": 5,
+        "texte": "Le top du top en matière de salons et canapés!!! Prix et qualité sont au rendez-vous. Ne pas se fier à l'extérieur du bâtiment, l'intérieur vous ravira!!! Que du +++++++++😉👍",
+        "langue": "fr",
+        "date": "2020-01-04",
+        "auteur": "David Bibi",
+        "auteur_lien": "https://www.google.com/maps/contrib/110269845099895419114/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURNbWZHcHhnRRAB!2m1!1s0x4792f2fc91823167:0xf375fa8763ea1fb"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-11-29",
+    "options": {
+      "delivery": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Halle aux Meubles — Mode et équipement de la maison à Frotey-lès-Vesoul",
+    "meta_titre": "Halle aux Meubles à Frotey-lès-Vesoul : horaires, avis",
+    "meta_description": "Halle aux Meubles, mode et équipement de la maison à Frotey-lès-Vesoul : horaires d'ouverture, téléphone, adresse et itinéraire.",
+    "chapo": "Halle aux Meubles, mode et équipement de la maison au Rue du Lieutenant Kopp, à Frotey-lès-Vesoul. Fermé le lundi et le dimanche au relevé du 29 novembre 2026. Téléphone : 03 84 96 01 73. Note Google : 3,9 sur 5 pour 49 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Halle aux Meubles en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Magasin de meubles », dans notre rubrique Mode et équipement de la maison.",
+          "D'après le relevé du 29 novembre 2026, l'établissement est fermé le lundi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Halle aux Meubles",
+        "paragraphes": [
+          "Proposé : livraison.",
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 29 novembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au Rue du Lieutenant Kopp, 70000 Frotey-lès-Vesoul.",
+          "Coordonnées GPS : 47.62952, 6.17190. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Halle aux Meubles",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 84 96 01 73, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Halle aux Meubles",
+        "paragraphes": [
+          "Note de 3,9 sur 5 pour 49 avis Google au relevé du 29 novembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Halle aux Meubles ?",
+        "r": "Au relevé du 29 novembre 2026, Halle aux Meubles était fermé le lundi et le dimanche. Dans le détail — lundi : fermé ; mardi : de 10 h à 12 h et de 14 h à 18 h 45 ; mercredi : de 10 h à 12 h et de 14 h à 18 h 45 ; jeudi : de 10 h à 12 h et de 14 h à 18 h 45 ; vendredi : de 10 h à 12 h et de 14 h à 18 h 45 ; samedi : de 10 h à 12 h et de 14 h à 18 h 45 ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Halle aux Meubles est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 29 novembre 2026, Halle aux Meubles est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Halle aux Meubles ?",
+        "r": "Halle aux Meubles se trouve Rue du Lieutenant Kopp, 70000 Frotey-lès-Vesoul. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Halle aux Meubles ?",
+        "r": "Par téléphone au 03 84 96 01 73, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Halle aux Meubles propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 29 novembre 2026) — livraison : oui."
+      },
+      {
+        "q": "Halle aux Meubles est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-11-29"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-11-29"
+  }
+}

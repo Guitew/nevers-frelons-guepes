@@ -1,0 +1,312 @@
+{
+  "id": "ChIJBeaW1EzpBUgRGwdRMNmvcEk",
+  "slug": "le-wattignies",
+  "nom": "Le Wattignies",
+  "categorie": "restaurants",
+  "categorie_gmb": "Restaurant",
+  "type_principal": "restaurant",
+  "types": [
+    "restaurant",
+    "live_music_venue",
+    "clothing_store",
+    "event_venue",
+    "bar",
+    "food",
+    "point_of_interest",
+    "service",
+    "store",
+    "establishment"
+  ],
+  "ville": "Nantes",
+  "ville_slug": "nantes",
+  "adresse": {
+    "rue": "13 Boulevard des Martyrs Nantais de la Résistance",
+    "code_postal": "44200",
+    "departement": "44",
+    "region": "Pays de la Loire",
+    "pays": "France",
+    "complete": "13 Bd des Martyrs Nantais de la Résistance, 44200 Nantes"
+  },
+  "telephone": "02 28 49 59 39",
+  "geo": {
+    "latitude": 47.2042151,
+    "longitude": -1.5462452
+  },
+  "note": 4.6,
+  "avis": 474,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "23:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "00:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "00:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "00:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "00:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "14:00",
+          "00:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant",
+    "Places assises accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=5291922909513713435&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-11-29T14:09:57.214Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-11-29"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-11-29",
+    "publication": "2026-11-29",
+    "maj": "2026-11-29"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-11-29",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Longue vie à ce lieu qui promeut une vrai culture alternative sas' tomber dans les clichés des tiers-lieux qui sont en fait des pompes à cash. Super soirée entre amis et employés de bar au top de la gentillesse et de l'accueil.",
+        "langue": "fr",
+        "date": "2026-09-29",
+        "auteur": "Chien-loup",
+        "auteur_lien": "https://www.google.com/maps/contrib/100168811471363490415/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2twTmFpMUxUMFpsT0VWV1MxZGhhMHhhY2twelIwRRAB!2m1!1s0x4805e94cd496e605:0x4970afd93051071b"
+      },
+      {
+        "note": 1,
+        "texte": "Le 23 juillet 2026, vers 20 h, je suis entré dans cet établissement uniquement pour consulter les affiches afin de voir les activités proposées dans le secteur.\nAprès m'avoir salué, la barmaid m'a lancé un sec : « Vous cherchez quoi ? ». Cette manière de s'adresser à un client est, à mon sens, déplacée et ne reflète pas le niveau d'accueil que l'on est en droit d'attendre dans un établissement recevant du public.\nUn simple : « Bonjour monsieur, excusez-moi, puis-je vous renseigner ? » aurait été bien plus professionnel et respectueux.\nL'accueil est la première image que l'on retient d'un établissement. Malheureusement, cette expérience m'a donné une très mauvaise impression et ne m'a pas donné envie d'y rester ni d'y revenir.",
+        "langue": "fr",
+        "date": "2026-07-24",
+        "auteur": "Jimmy",
+        "auteur_lien": "https://www.google.com/maps/contrib/100983189970079078430/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KamREYzJjVWhzVTFSVmNHdGliSEZETlVWbFNGRRAB!2m1!1s0x4805e94cd496e605:0x4970afd93051071b"
+      },
+      {
+        "note": 5,
+        "texte": "Très bonne cuisine. Frais original et végétarien 😍 déco très original et concept au top 👌🏼",
+        "langue": "fr",
+        "date": "2026-05-06",
+        "auteur": "Flavie Piriou",
+        "auteur_lien": "https://www.google.com/maps/contrib/113552631215976024323/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pacmNITjFkMkZmZFU5cE1tMUZMVW90VVVzeE1sRRAB!2m1!1s0x4805e94cd496e605:0x4970afd93051071b"
+      },
+      {
+        "note": 5,
+        "texte": "Endroit très sympathique avec des boissons d'un très bon rapport qualité-prix. Il y a aussi des choses a grignoter : fromages frais ail et fines herbes, houmous (délicieux 😋), saucisson.\nUne petite tente de plats latinos est installée le mercredi et le jeudi en général. D'autres spécialistes sont proposées les autres jours.\nEt une petite scène pour accueillir les groupes locaux 👍",
+        "langue": "fr",
+        "date": "2022-10-06",
+        "auteur": "Maud Cappelle",
+        "auteur_lien": "https://www.google.com/maps/contrib/117575408347205719582/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURlc3Z1NE13EAE!2m1!1s0x4805e94cd496e605:0x4970afd93051071b"
+      },
+      {
+        "note": 5,
+        "texte": "Endroit très sympathique ! Une partie est dédiée à la « Brocante/Bd/Vinyles/Friperie », une autre à des « stands » pour réparer les vélos, un tapissier…\nEt bien sure un bar, avec des propositions variées de boissons et grignotages.",
+        "langue": "fr",
+        "date": "2022-09-08",
+        "auteur": "Julie Lenoir",
+        "auteur_lien": "https://www.google.com/maps/contrib/106312921838903068389/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNlM0lLWWp3RRAB!2m1!1s0x4805e94cd496e605:0x4970afd93051071b"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-11-29",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "reservable": true,
+      "outdoorSeating": true,
+      "servesBreakfast": true,
+      "servesLunch": true,
+      "servesVegetarianFood": true,
+      "servesCoffee": true,
+      "servesBeer": true,
+      "servesWine": true,
+      "servesCocktails": true,
+      "menuForChildren": false,
+      "goodForGroups": true,
+      "liveMusic": true,
+      "allowsDogs": true,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "stationnement payant dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Le Wattignies — Restaurant à Nantes",
+    "meta_titre": "Le Wattignies à Nantes : horaires, avis, téléphone",
+    "meta_description": "Le Wattignies, restaurant à Nantes : horaires d'ouverture, note Google 4,6/5 (474 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Le Wattignies, restaurant au 13 Boulevard des Martyrs Nantais de la Résistance, à Nantes. Ouvert tous les jours sauf le dimanche au relevé du 29 novembre 2026. Téléphone : 02 28 49 59 39. Note Google : 4,6 sur 5 pour 474 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Le Wattignies en quelques mots",
+        "paragraphes": [
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 29 novembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Le Wattignies",
+        "paragraphes": [
+          "Proposé : sur place, à emporter, réservation possible, terrasse, petit-déjeuner, déjeuner, plats végétariens, café, bière, vin, cocktails, adapté aux groupes, musique live, chiens acceptés et toilettes.",
+          "Non proposé selon la fiche Google : livraison et menu enfant.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : stationnement payant dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 29 novembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 13 Boulevard des Martyrs Nantais de la Résistance, 44200 Nantes.",
+          "Coordonnées GPS : 47.20422, -1.54625. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Le Wattignies",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 28 49 59 39, ou directement sur place aux horaires d'ouverture.",
+          "La fiche Google indique que la réservation est possible."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Le Wattignies",
+        "paragraphes": [
+          "Note de 4,6 sur 5 pour 474 avis Google au relevé du 29 novembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Le Wattignies ?",
+        "r": "Au relevé du 29 novembre 2026, Le Wattignies était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 10 h à 23 h ; mardi : de 10 h à 0 h ; mercredi : de 10 h à 0 h ; jeudi : de 10 h à 0 h ; vendredi : de 10 h à 0 h ; samedi : de 14 h à 0 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Le Wattignies est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 29 novembre 2026, Le Wattignies est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Le Wattignies ?",
+        "r": "Le Wattignies se trouve 13 Bd des Martyrs Nantais de la Résistance, 44200 Nantes. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Le Wattignies ?",
+        "r": "Par téléphone au 02 28 49 59 39, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez Le Wattignies ?",
+        "r": "Oui, la fiche Google de Le Wattignies indique que la réservation est possible, par téléphone au 02 28 49 59 39."
+      },
+      {
+        "q": "Le Wattignies propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 29 novembre 2026) — vente à emporter : oui ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de Le Wattignies ?",
+        "r": "Google classe Le Wattignies au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "Le Wattignies est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-11-29"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-11-29"
+  }
+}
