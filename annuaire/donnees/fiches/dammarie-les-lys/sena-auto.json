@@ -29,7 +29,7 @@
     "longitude": 2.6422669
   },
   "note": 4,
-  "avis": 177,
+  "avis": 178,
   "horaires": [
     {
       "jour": 0,
@@ -123,15 +123,15 @@
     "Places assises accessibles en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=1024334434828716089&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/garages-automobile/dammarie-les-lys/sena-auto/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-11-09T13:50:08.159Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-11-30T16:49:42.987Z",
+    "derniere_detection": "2026-11-30T16:49:42.987Z",
+    "derniere_verification": "2026-11-30T16:49:42.987Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/garages-automobile/dammarie-les-lys/sena-auto/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -143,7 +143,7 @@
   "dates": {
     "collecte": "2026-11-09",
     "publication": "2026-11-09",
-    "maj": "2026-11-10"
+    "maj": "2026-11-30"
   },
   "source": "google-places",
   "avis_detail": {
@@ -278,13 +278,13 @@
   },
   "statut_google": "OPERATIONAL",
   "audience": {
-    "clics": 39,
-    "impressions": 1478,
+    "clics": 44,
+    "impressions": 1644,
     "position": 2.8,
     "fenetreJours": 90,
-    "clicsRecents": 39,
+    "clicsRecents": 44,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
   }
 }

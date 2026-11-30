@@ -1,0 +1,269 @@
+{
+  "id": "ChIJ99kt3-FjjUcRDc7aOoUHUqo",
+  "slug": "le-palais-des-pains",
+  "nom": "Le Palais des pains",
+  "categorie": "boulangeries-patisseries",
+  "categorie_gmb": "Boulangerie",
+  "type_principal": "bakery",
+  "types": [
+    "bakery",
+    "food_store",
+    "food",
+    "point_of_interest",
+    "store",
+    "establishment"
+  ],
+  "ville": "Besançon",
+  "ville_slug": "besancon",
+  "adresse": {
+    "rue": "69 Rue de Dole",
+    "code_postal": "25000",
+    "departement": "25",
+    "region": "Bourgogne-Franche-Comté",
+    "pays": "France",
+    "complete": "69 Rue de Dole, 25000 Besançon"
+  },
+  "telephone": "03 81 84 26 64",
+  "geo": {
+    "latitude": 47.2304047,
+    "longitude": 5.9940242999999995
+  },
+  "note": 4.4,
+  "avis": 100,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "12:30"
+        ]
+      ]
+    }
+  ],
+  "attributs": [],
+  "lien_google": "https://maps.google.com/?cid=12272880203337485837&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-11-30T16:49:42.987Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-11-30"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-11-30",
+    "publication": "2026-11-30",
+    "maj": "2026-11-30"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-11-30",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Une excellente boulangerie ! Un accueil chaleureux avec le sourire, une équipe agréable, toujours disponible et à l'écoute. Le personnel est accueillant, serviable et de très bon conseil. On apprécie autant la qualité des produits que la gentillesse et le professionnalisme de l'équipe. C'est toujours un plaisir de venir ! Continuez comme ça, je recommande vivement ! 👏🥐🥖",
+        "langue": "fr",
+        "date": "2026-11-04",
+        "auteur": "Rachid Hasnaoui",
+        "auteur_lien": "https://www.google.com/maps/contrib/117966434455020973293/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205bldWUlRXV1ZUZG05M0xVVXRWR0ZJV25kU1RIYxAB!2m1!1s0x478d63e1df2dd9f7:0xaa5207853adace0d"
+      },
+      {
+        "note": 5,
+        "texte": "Toujours aussi bien reçu dans cette boulangerie/pâtisserie, et toujours pas mal de choix, c'est agréable !\nJ'aime beaucoup leur baguette tradition (à la farine de maïs je pense)\nEt j'aime passer commande pour des gâteaux de temps en temps (vive le framboisier aux copeaux de chocolat blanc ♥)",
+        "langue": "fr",
+        "date": "2026-05-11",
+        "auteur": "Villy",
+        "auteur_lien": "https://www.google.com/maps/contrib/112109745162013234952/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205MlgzSlphVGs0VDBGbVFXSkRkR1pqVVhSclNVRRAB!2m1!1s0x478d63e1df2dd9f7:0xaa5207853adace0d"
+      },
+      {
+        "note": 5,
+        "texte": "Boulangerie excellente avec d'excellentes pâtisseries. Je suis venue deux fois pour les trompe-l'œil et ils sont exquis (framboise et cacahouète). De plus ces pâtisseries sont faites à base d'agar-agar et pas de gélatine animale donc c'est super ! Pas trop sucrée malgré la coque en chocolat et la cacahouète était très gourmand mais avec une légère touche de fleur de sel, c'était délicieux ! La vendeuse est très accueillante et chaleureuse. Merci à elle pour ses conseils et explications sur les pâtisseries.",
+        "langue": "fr",
+        "date": "2026-03-09",
+        "auteur": "Inès Aouina",
+        "auteur_lien": "https://www.google.com/maps/contrib/111284046862303694222/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xRemNXbHJhVmhHWkdWeWIwcExjWGhCTkdSbmMwRRAB!2m1!1s0x478d63e1df2dd9f7:0xaa5207853adace0d"
+      },
+      {
+        "note": 5,
+        "texte": "De retour de vacances, nous effectuons une étape  à Besançon.\nAu matin, avant de reprendre la route, on part à la recherche d'une boulangerie pour petit déjeuner.\nNous jetons notre dévolu sur \"Le palais des pains\".\n\nTout d'abord; service au top! Personnel très sympathique et souriant.\n\nOn roule un peu pour trouver un endroit où s'asseoir pour manger tranquillement.\n\nEnsuite donc, les viennoisseries : une tuerie. Une très bonne pâte feuilletée où on ressent bien le bon goût du beurre.\n\nBref, la journée à du coup très bien démarrée !\n\nVraiment, on recommande !",
+        "langue": "fr",
+        "date": "2023-08-29",
+        "auteur": "Stéphanie Marchèse",
+        "auteur_lien": "https://www.google.com/maps/contrib/106305594779018330610/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURwbTVHTk5REAE!2m1!1s0x478d63e1df2dd9f7:0xaa5207853adace0d"
+      },
+      {
+        "note": 5,
+        "texte": "Habitant depuis un peu moins d'un an à Besançon, j'ai tout de suite décidé de tester cette Boulangerie et aucun regret. C'est à ce jour la meilleure boulangerie-Patisserie que j'ai pu trouver, très bon accueil, les patisseries sont si bien présentées et elles sont surtout très bonnes et variées, j'ai hâte de tester le gâteau aux myrtilles vu récemment. Côté sandwich je n'ai testé que le poulet crudités mais j'aime beaucoup aussi. Le jour où je partirais de cette ville, vous perdre sera mon seul regret.",
+        "langue": "fr",
+        "date": "2023-08-02",
+        "auteur": "Ilayda •",
+        "auteur_lien": "https://www.google.com/maps/contrib/104378720901488520092/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNweG9tcVNnEAE!2m1!1s0x478d63e1df2dd9f7:0xaa5207853adace0d"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-11-30",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "delivery": false
+    },
+    "paiement": [
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Le Palais des pains — Boulangerie-pâtisserie à Besançon",
+    "meta_titre": "Le Palais des pains à Besançon : horaires, avis, téléphone",
+    "meta_description": "Le Palais des pains, boulangerie-pâtisserie à Besançon : horaires d'ouverture, note Google 4,4/5 (100 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Le Palais des pains, boulangerie-pâtisserie au 69 Rue de Dole, à Besançon. Fermé le lundi et le mardi au relevé du 30 novembre 2026. Téléphone : 03 81 84 26 64. Note Google : 4,4 sur 5 pour 100 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Le Palais des pains en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Boulangerie », dans notre rubrique Boulangerie-pâtisserie.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 30 novembre 2026, l'établissement est fermé le lundi et le mardi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Le Palais des pains",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : livraison.",
+          "Moyens de paiement déclarés : carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 30 novembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 69 Rue de Dole, 25000 Besançon.",
+          "Coordonnées GPS : 47.23040, 5.99402. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Le Palais des pains",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 81 84 26 64, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Le Palais des pains",
+        "paragraphes": [
+          "Note de 4,4 sur 5 pour 100 avis Google au relevé du 30 novembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Le Palais des pains ?",
+        "r": "Au relevé du 30 novembre 2026, Le Palais des pains était fermé le lundi et le mardi. Dans le détail — lundi : fermé ; mardi : fermé ; mercredi : de 6 h 30 à 19 h ; jeudi : de 6 h 30 à 19 h ; vendredi : de 6 h 30 à 19 h ; samedi : de 6 h 30 à 18 h 30 ; dimanche : de 7 h à 12 h 30. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Le Palais des pains est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Le Palais des pains est ouvert de 7 h à 12 h 30 (horaires relevés le 30 novembre 2026)."
+      },
+      {
+        "q": "Où se trouve Le Palais des pains ?",
+        "r": "Le Palais des pains se trouve 69 Rue de Dole, 25000 Besançon. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Le Palais des pains ?",
+        "r": "Par téléphone au 03 81 84 26 64, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Le Palais des pains propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 30 novembre 2026) — livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de Le Palais des pains ?",
+        "r": "Google classe Le Palais des pains au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      }
+    ],
+    "genere_le": "2026-11-30"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-11-30"
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "id": "ChIJmxD9ays7tRIR0FYwnKQgv-8",
+  "slug": "la-comballe",
+  "nom": "LA COMBALLE",
+  "categorie": "restaurants",
+  "categorie_gmb": "Restaurant",
+  "type_principal": "restaurant",
+  "types": [
+    "restaurant",
+    "bistro",
+    "pizza_restaurant",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Veyras",
+  "ville_slug": "veyras",
+  "adresse": {
+    "rue": "225 Chemin de la Combe",
+    "code_postal": "07000",
+    "departement": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "pays": "France",
+    "complete": "225 Chem. de la Combe, 07000 Veyras"
+  },
+  "telephone": "04 75 29 34 75",
+  "geo": {
+    "latitude": 44.732893999999995,
+    "longitude": 4.564786
+  },
+  "note": 4.6,
+  "avis": 225,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "14:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "14:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "14:30"
+        ],
+        [
+          "18:00",
+          "22:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "14:30"
+        ],
+        [
+          "18:00",
+          "22:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "17:30",
+          "22:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "14:30"
+        ],
+        [
+          "18:00",
+          "21:30"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant",
+    "Places assises accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=17275562586983651024&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-11-30T16:49:42.987Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-11-30"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-11-30",
+    "publication": "2026-11-30",
+    "maj": "2026-11-30"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-11-30",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Restaurateur professionnel, je recommande\nAccueil chaleureux et cuisine de produits frais ,\n2 belles soirées  pour ma part  , du magret de canard aux figues et une pizza de l’été autant savoureux l’un que l’autre !\nQuel bonheur , merci",
+        "langue": "fr",
+        "date": "2026-08-14",
+        "auteur": "Sophie Aubret",
+        "auteur_lien": "https://www.google.com/maps/contrib/107988647424004304959/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pkT1lWOHhXV3BvVjB3MFYwUkxlbmQwWjJsamEzYxAB!2m1!1s0x12b53b2b6bfd109b:0xefbf20a49c3056d0"
+      },
+      {
+        "note": 5,
+        "texte": "Ce restaurant fut une très agréable surprise ! Nous y sommes venu 3 fois durant notre séjour dans la région, les 3 fois étaient parfaites !\n\nLes plats servis étaient délicieux du poisson à la viande en passant par les pizza !\n\nLes propriétaires sont très agréables et n’hésite pas à échanger avec leurs clients !",
+        "langue": "fr",
+        "date": "2026-07-22",
+        "auteur": "Alexis Douannes",
+        "auteur_lien": "https://www.google.com/maps/contrib/110789797762285879515/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s1U05YSkRORk16YUVSVmVtTklOMHBuWmxOWVNsRRAB!2m1!1s0x12b53b2b6bfd109b:0xefbf20a49c3056d0"
+      },
+      {
+        "note": 5,
+        "texte": "Déjeuner avec mes enfants le vendredi de l'ascension. Parking facile et accueil sympa.\nCadre agréable et surtout cuisine française délicieuse. Menu\n- paté croute de canard aux morilles\n- filet de bar rozotto\n- fromages secs\n- tarte à la fraise\n\n33 euros par personne. Sortis sourire aux lèvres, trop biens",
+        "langue": "fr",
+        "date": "2026-05-18",
+        "auteur": "Hervé Blanc",
+        "auteur_lien": "https://www.google.com/maps/contrib/117657452199964229145/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pOWmRsZDZkbGRMZGpSQk5qUnlOVU5OYVRkS2RHYxAB!2m1!1s0x12b53b2b6bfd109b:0xefbf20a49c3056d0"
+      },
+      {
+        "note": 5,
+        "texte": "Nous avons été agréablement surpris .\nProduits de très très bonnes qualités ..\nPlats très bien présenté de l'entrée en passant par le plat ou par le dessert plat copieux .  vraiment petit coin a découvrir sans aucune hésitation .\nRestaurant paisible sans aucun bruit de route.accueil très chaleureux .",
+        "langue": "fr",
+        "date": "2025-08-23",
+        "auteur": "maud Chazelle",
+        "auteur_lien": "https://www.google.com/maps/contrib/108068046709868032782/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21aUWNYVlFUR0pZWVdGeVVVVldkemRCVVhob1dWRRAB!2m1!1s0x12b53b2b6bfd109b:0xefbf20a49c3056d0"
+      },
+      {
+        "note": 5,
+        "texte": "Burger aux cèpes et Salade fraîcheur délicieux parfait pour un repas de midi.\nTerrasse ombragé et calme,\nMerci à Gaëlle et Charly",
+        "langue": "fr",
+        "date": "2025-07-18",
+        "auteur": "Soline Noalhyt",
+        "auteur_lien": "https://www.google.com/maps/contrib/108999057033200878606/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tObWNGVnhWeTFyZGxCUE4xVlpja0ZLVDJFek5uYxAB!2m1!1s0x12b53b2b6bfd109b:0xefbf20a49c3056d0"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-11-30",
+    "prix": "PRICE_LEVEL_MODERATE",
+    "options": {
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "curbsidePickup": false,
+      "reservable": true,
+      "outdoorSeating": true,
+      "servesBreakfast": false,
+      "servesBrunch": false,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesVegetarianFood": true,
+      "servesCoffee": true,
+      "servesBeer": true,
+      "servesWine": true,
+      "servesCocktails": true,
+      "menuForChildren": true,
+      "goodForChildren": true,
+      "goodForGroups": true,
+      "goodForWatchingSports": true,
+      "allowsDogs": true,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "LA COMBALLE — Restaurant à Veyras",
+    "meta_titre": "LA COMBALLE à Veyras : horaires, avis, téléphone",
+    "meta_description": "LA COMBALLE, restaurant à Veyras : horaires d'ouverture, note Google 4,6/5 (225 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente LA COMBALLE, un restaurant au 225 Chemin de la Combe, à Veyras. Ouvert tous les jours sauf le mercredi au relevé du 30 novembre 2026. Téléphone : 04 75 29 34 75. Note Google : 4,6 sur 5 pour 225 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "LA COMBALLE en quelques mots",
+        "paragraphes": [
+          "Niveau de prix indiqué sur la fiche Google : €€ (modéré).",
+          "D'après le relevé du 30 novembre 2026, l'établissement est ouvert tous les jours sauf le mercredi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de LA COMBALLE",
+        "paragraphes": [
+          "Proposé : sur place, à emporter, réservation possible, terrasse, déjeuner, dîner, plats végétariens, café, bière, vin, cocktails, menu enfant, adapté aux enfants, adapté aux groupes, retransmissions sportives, chiens acceptés et toilettes.",
+          "Non proposé selon la fiche Google : livraison, retrait en voiture, petit-déjeuner et brunch.",
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 30 novembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 225 Chemin de la Combe, 07000 Veyras.",
+          "Coordonnées GPS : 44.73289, 4.56479. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter LA COMBALLE",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 04 75 29 34 75, ou directement sur place aux horaires d'ouverture.",
+          "La fiche Google indique que la réservation est possible."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de LA COMBALLE",
+        "paragraphes": [
+          "Note de 4,6 sur 5 pour 225 avis Google au relevé du 30 novembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de LA COMBALLE ?",
+        "r": "Au relevé du 30 novembre 2026, LA COMBALLE était ouvert tous les jours sauf le mercredi. Dans le détail — lundi : de 8 h 30 à 14 h 30 ; mardi : de 8 h 30 à 14 h 30 ; mercredi : fermé ; jeudi : de 8 h 30 à 14 h 30 et de 18 h à 22 h 30 ; vendredi : de 8 h 30 à 14 h 30 et de 18 h à 22 h 30 ; samedi : de 17 h 30 à 22 h 30 ; dimanche : de 8 h 30 à 14 h 30 et de 18 h à 21 h 30. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "LA COMBALLE est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, LA COMBALLE est ouvert de 8 h 30 à 14 h 30 et de 18 h à 21 h 30 (horaires relevés le 30 novembre 2026)."
+      },
+      {
+        "q": "Où se trouve LA COMBALLE ?",
+        "r": "LA COMBALLE se trouve 225 Chem. de la Combe, 07000 Veyras. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter LA COMBALLE ?",
+        "r": "Par téléphone au 04 75 29 34 75, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez LA COMBALLE ?",
+        "r": "Oui, la fiche Google de LA COMBALLE indique que la réservation est possible, par téléphone au 04 75 29 34 75."
+      },
+      {
+        "q": "LA COMBALLE propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 30 novembre 2026) — vente à emporter : oui ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de LA COMBALLE ?",
+        "r": "Google classe LA COMBALLE au niveau de prix €€ (modéré), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "LA COMBALLE est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-11-30"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-11-30"
+  }
+}

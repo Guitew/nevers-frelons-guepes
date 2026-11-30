@@ -32,7 +32,7 @@
     "longitude": -1.6971406
   },
   "note": 4.1,
-  "avis": 963,
+  "avis": 967,
   "horaires": [
     {
       "jour": 0,
@@ -113,8 +113,8 @@
     "etat": "absent",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-11-10T13:25:30.428Z",
-    "echecs": 15,
+    "derniere_verification": "2026-11-30T16:49:42.987Z",
+    "echecs": 16,
     "url_detectee": null
   },
   "suggestion": {
@@ -132,7 +132,7 @@
   "dates": {
     "collecte": "2026-10-03",
     "publication": "2026-10-03",
-    "maj": "2026-11-17"
+    "maj": "2026-11-30"
   },
   "source": "google-places",
   "redaction": {
@@ -225,13 +225,13 @@
   "statut_google": "OPERATIONAL",
   "audience": {
     "clics": 0,
-    "impressions": 134,
+    "impressions": 144,
     "position": 9,
     "fenetreJours": 90,
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
   },
   "avis_detail": {
     "releve": "2026-10-25",

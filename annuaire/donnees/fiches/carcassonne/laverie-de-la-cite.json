@@ -1,0 +1,254 @@
+{
+  "id": "ChIJaRKjj60trhIRjeOvnqc1aPE",
+  "slug": "laverie-de-la-cite",
+  "nom": "Laverie de la cité",
+  "categorie": "nettoyage-hygiene",
+  "categorie_gmb": "Blanchisserie",
+  "type_principal": "laundry",
+  "types": [
+    "laundry",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Carcassonne",
+  "ville_slug": "carcassonne",
+  "adresse": {
+    "rue": "71 Avenue du Général Leclerc",
+    "code_postal": "11000",
+    "departement": "11",
+    "region": "Occitanie",
+    "pays": "France",
+    "complete": "71 Av. du Général Leclerc, 11000 Carcassonne"
+  },
+  "telephone": "04 68 76 88 57",
+  "geo": {
+    "latitude": 43.209460799999995,
+    "longitude": 2.3676537
+  },
+  "note": 4.6,
+  "avis": 50,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "22:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=17395212554756678541&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-11-30T16:49:42.987Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-11-30"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-11-30",
+    "publication": "2026-11-30",
+    "maj": "2026-11-30"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-11-30",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Merci beaucoup pour l'intervention en dehors de vos horaires",
+        "langue": "fr",
+        "date": "2026-09-20",
+        "auteur": "Anthony Le Moel",
+        "auteur_lien": "https://www.google.com/maps/contrib/107461016689963152894/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tsMVVYZEdSakZyTlUxdWEyMU9UVWRJWjJ4S1pWRRAB!2m1!1s0x12ae2dad8fa31269:0xf16835a79eafe38d"
+      },
+      {
+        "note": 5,
+        "texte": "Forgeron à la cité,  j’y passe laver mes vêtements médiévaux et je la trouve accessible en terme de tarifs, pratique d’accès et toujours propre.",
+        "langue": "fr",
+        "date": "2026-07-25",
+        "auteur": "Sergent THUREL",
+        "auteur_lien": "https://www.google.com/maps/contrib/101643186482821038445/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kYU9IQTFTMjlSVUMweVZHUm5hSHBuT0ZoQlpVRRAB!2m1!1s0x12ae2dad8fa31269:0xf16835a79eafe38d"
+      },
+      {
+        "note": 5,
+        "texte": "Très bien, rien à voir avec la laverie de Leclerc à Limoux qui ne lave pas depuis les augmentations de l'électricité.à croire que la lessive incluse n'y est pas et en plus est beaucoup plus chère.",
+        "langue": "fr",
+        "date": "2025-09-16",
+        "auteur": "Christine Sévault",
+        "auteur_lien": "https://www.google.com/maps/contrib/105567319920348613821/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xKeFh5MURNRkJaTkU0d2RqUlZhVEl6ZVd0elUwRRAB!2m1!1s0x12ae2dad8fa31269:0xf16835a79eafe38d"
+      },
+      {
+        "note": 1,
+        "texte": "Pas de lessive comme indiqué sur les machines.\nÉtions 4 personnes ayant le même de soucis, lavage sans lessive.\nAprès contact du responsable, qui devait passer, notre insistance à être remboursé nous a valu des insultes.\nMalhonnête et mal poli.\nA fuir",
+        "langue": "fr",
+        "date": "2024-05-04",
+        "auteur": "Anne-Marie GAYRAUD",
+        "auteur_lien": "https://www.google.com/maps/contrib/106569893505998106367/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURqOGZIdzNnRRAB!2m1!1s0x12ae2dad8fa31269:0xf16835a79eafe38d"
+      },
+      {
+        "note": 4,
+        "texte": "Propre et bonnes heures d’ouverture. En revanche, il n’est possible de sécher le linge qu’à coup de 10 minutes. Conséquemment il est plus difficile de gérer sinon veut se déplacer pendant ledit séchage.",
+        "langue": "fr",
+        "date": "2023-07-10",
+        "auteur": "Alexandre Cousineau",
+        "auteur_lien": "https://www.google.com/maps/contrib/101889128002353986350/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURKNko2X3lRRRAB!2m1!1s0x12ae2dad8fa31269:0xf16835a79eafe38d"
+      }
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Laverie de la cité — Nettoyage et hygiène à Carcassonne",
+    "meta_titre": "Laverie de la cité à Carcassonne : horaires, avis, téléphone",
+    "meta_description": "Laverie de la cité, nettoyage et hygiène à Carcassonne : horaires d'ouverture, note Google 4,6/5 (50 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Laverie de la cité, nettoyage et hygiène au 71 Avenue du Général Leclerc, à Carcassonne. Ouvert sept jours sur sept au relevé du 30 novembre 2026. Téléphone : 04 68 76 88 57. Note Google : 4,6 sur 5 pour 50 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Laverie de la cité en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Blanchisserie », dans notre rubrique Nettoyage et hygiène.",
+          "D'après le relevé du 30 novembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 71 Avenue du Général Leclerc, 11000 Carcassonne.",
+          "Coordonnées GPS : 43.20946, 2.36765. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Laverie de la cité",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 04 68 76 88 57, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Laverie de la cité",
+        "paragraphes": [
+          "Note de 4,6 sur 5 pour 50 avis Google au relevé du 30 novembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Laverie de la cité ?",
+        "r": "Au relevé du 30 novembre 2026, Laverie de la cité était ouvert sept jours sur sept. Dans le détail — lundi : de 6 h à 22 h ; mardi : de 6 h à 22 h ; mercredi : de 6 h à 22 h ; jeudi : de 6 h à 22 h ; vendredi : de 6 h à 22 h ; samedi : de 6 h à 22 h ; dimanche : de 6 h à 22 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Laverie de la cité est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Laverie de la cité est ouvert de 6 h à 22 h (horaires relevés le 30 novembre 2026)."
+      },
+      {
+        "q": "Où se trouve Laverie de la cité ?",
+        "r": "Laverie de la cité se trouve 71 Av. du Général Leclerc, 11000 Carcassonne. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Laverie de la cité ?",
+        "r": "Par téléphone au 04 68 76 88 57, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Laverie de la cité est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-11-30"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-11-30"
+  }
+}
