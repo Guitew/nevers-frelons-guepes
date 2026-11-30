@@ -693,6 +693,96 @@
     "note": ""
   },
   {
+    "url": "https://www.dkmexperts-academie.fr/faq/",
+    "domaine": "dkmexperts-academie.fr",
+    "hote": "dkmexperts-academie.fr",
+    "type": "liste-prestataires",
+    "types": [
+      "liste-prestataires"
+    ],
+    "plateforme": "WordPress",
+    "titre": "FAQ formation 3d désinfection dératisation",
+    "langue": "fr-fr",
+    "scores": {
+      "seo": 94,
+      "ia": 100,
+      "priorite": 87,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "nofollow",
+      "auteurs": "inconnu",
+      "externes": 9
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [
+      "dkmexperts.fr"
+    ],
+    "themes": [
+      "nuisibles",
+      "dératisation"
+    ],
+    "zonesTrouvees": [
+      "Bourgogne",
+      "Grand Est"
+    ],
+    "nbMots": 873,
+    "signaux": [
+      "cite 1 concurrent(s) : dkmexperts.fr",
+      "liste : « entreprises specialisees »",
+      "liens de la liste : dofollow"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "dkmexperts-academie.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:59.269Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "ALLO FRELONS",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr",
+        "ALLO FRELONS Bourgogne"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
     "url": "https://frelons-asiatiques.fr/societe/92-Hauts-de-Seine",
     "domaine": "frelons-asiatiques.fr",
     "hote": "frelons-asiatiques.fr",
@@ -788,6 +878,102 @@
     "note": ""
   },
   {
+    "url": "https://journal.signalnids.fr/arrete-prefectoral-haute-loire-frelon-asiatique-2026-habitants-communes/",
+    "domaine": "signalnids.fr",
+    "hote": "journal.signalnids.fr",
+    "type": "liste-prestataires",
+    "types": [
+      "liste-prestataires"
+    ],
+    "plateforme": "WordPress",
+    "titre": "Frelon asiatique Haute-Loire 2026 : ce que l’arrêté change vraiment — Le Journal SignalNids",
+    "langue": "fr",
+    "scores": {
+      "seo": 93,
+      "ia": 99,
+      "priorite": 86,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 4
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "frelon",
+      "frelons",
+      "frelon asiatique",
+      "nid de frelons",
+      "désinsectisation",
+      "vespa velutina",
+      "insecte",
+      "insectes"
+    ],
+    "zonesTrouvees": [
+      "Rennes",
+      "Bouches-du-Rhône",
+      "Haute-Loire",
+      "Rhône"
+    ],
+    "nbMots": 2861,
+    "signaux": [
+      "liste : « qui appeler »",
+      "2 lien(s) vers des sites du métier",
+      "liens de la liste : dofollow"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "journal.signalnids.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:56:52.208Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/destruction-des-nids-de-guepes-et-frelons-en-haute-loire-43-les-solutions-d-allo-frelons",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr/destruction-des-nids-de-guepes-et-frelons-en-haute-loire-43-les-solutions-d-allo-frelons",
+        "ALLO FRELONS Rennes"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
     "url": "https://journal.signalnids.fr/nid-de-frelon-pres-de-chez-moi/",
     "domaine": "signalnids.fr",
     "hote": "journal.signalnids.fr",
@@ -876,6 +1062,198 @@
         "ALLO FRELONS",
         "allo-frelons.fr/frelon-asiatique-moi-que-faire",
         "frelon asiatique chez moi que faire",
+        "ALLO FRELONS Strasbourg"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://journal.signalnids.fr/nid-frelon-strasbourg-qui-appeler-signaler/",
+    "domaine": "signalnids.fr",
+    "hote": "journal.signalnids.fr",
+    "type": "liste-prestataires",
+    "types": [
+      "liste-prestataires"
+    ],
+    "plateforme": "",
+    "titre": "Nid de frelon à Strasbourg : qui appeler et où le signaler ? — Le Journal SignalNids",
+    "langue": "fr",
+    "scores": {
+      "seo": 93,
+      "ia": 99,
+      "priorite": 86,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 2
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "frelon",
+      "frelons",
+      "frelon asiatique",
+      "frelon européen",
+      "vespa velutina",
+      "insectes",
+      "jardin",
+      "jardinage"
+    ],
+    "zonesTrouvees": [
+      "Rennes",
+      "Strasbourg",
+      "Bas-Rhin"
+    ],
+    "nbMots": 3045,
+    "signaux": [
+      "liste : « qui appeler »",
+      "2 lien(s) vers des sites du métier",
+      "liens de la liste : dofollow"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "journal.signalnids.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:56:59.705Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/elimination-des-nids-de-guepes-et-frelons-a-strasbourg",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "Destruction nid guêpes et frelons à Strasbourg",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr/elimination-des-nids-de-guepes-et-frelons-a-strasbourg",
+        "Destruction nid guêpes et frelons à Strasbourg",
+        "ALLO FRELONS Rennes"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://journal.signalnids.fr/pompiers-nid-de-frelon/",
+    "domaine": "signalnids.fr",
+    "hote": "journal.signalnids.fr",
+    "type": "liste-prestataires",
+    "types": [
+      "liste-prestataires"
+    ],
+    "plateforme": "",
+    "titre": "Pompiers et nid de frelon : faut-il appeler le 18 ou un professionnel ? — Le Journal SignalNids",
+    "langue": "fr",
+    "scores": {
+      "seo": 93,
+      "ia": 99,
+      "priorite": 86,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 5
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "frelon",
+      "frelons",
+      "frelon asiatique",
+      "guêpes",
+      "nid de frelons",
+      "désinsectisation",
+      "destruction de nid",
+      "abeilles"
+    ],
+    "zonesTrouvees": [
+      "Strasbourg",
+      "Creuse",
+      "Haute-Garonne"
+    ],
+    "nbMots": 2316,
+    "signaux": [
+      "liste : « qui contacter »",
+      "4 lien(s) vers des sites du métier",
+      "liens de la liste : dofollow"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "journal.signalnids.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:56:57.108Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/destruction-nids-guepes-frelons-cher-18",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "Destruction des nids de frelons et de guêpes département du Cher",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr/destruction-nids-guepes-frelons-cher-18",
+        "Destruction des nids de frelons et de guêpes département du Cher",
         "ALLO FRELONS Strasbourg"
       ]
     },
@@ -1357,6 +1735,98 @@
         "ALLO FRELONS",
         "allo-frelons.fr/destruction-des-nids-de-guepes-et-frelons-dans-l-aisne-allo-frelons-a-votre-service",
         "ALLO FRELONS Hauts-de-France"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.bas-rhin.gouv.fr/Actions-de-l-Etat/Agriculture-foret-et-developpement-rural/Predation-et-biodiversite/Lutte-contre-le-frelon-a-pattes-jaunes/Aide-2026-pour-lutter-contre-le-frelon-a-pattes-jaunes",
+    "domaine": "bas-rhin.gouv.fr",
+    "hote": "bas-rhin.gouv.fr",
+    "type": "liste-prestataires",
+    "types": [
+      "liste-prestataires"
+    ],
+    "plateforme": "",
+    "titre": "Aide 2026 pour lutter contre le frelon à pattes jaunes - Lutte contre le frelon à pattes jaunes - Prédation et biodiversité - Agriculture,…",
+    "langue": "fr",
+    "scores": {
+      "seo": 93,
+      "ia": 99,
+      "priorite": 86,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 14
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "frelon",
+      "frelons",
+      "frelon asiatique",
+      "biodiversité",
+      "animaux"
+    ],
+    "zonesTrouvees": [
+      "Grand Est",
+      "Bas-Rhin"
+    ],
+    "nbMots": 999,
+    "signaux": [
+      "liste : « destruction des nids »",
+      "4 lien(s) vers des sites du métier",
+      "liens de la liste : dofollow"
+    ],
+    "origine": {
+      "type": "lien-externe",
+      "detail": "depuis journal.signalnids.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:59:12.694Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/entreprise-allo-frelons-guepes-frelons-frelons-asiatiques-dans-le-bas-rhin-67",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "Destruction des nids de guêpes et de frelons dans le Bas-Rhin, 67",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr/entreprise-allo-frelons-guepes-frelons-frelons-asiatiques-dans-le-bas-rhin-67",
+        "Destruction des nids de guêpes et de frelons dans le Bas-Rhin, 67",
+        "ALLO FRELONS Grand Est"
       ]
     },
     "etat": "a-traiter",
@@ -2684,6 +3154,197 @@
     "note": ""
   },
   {
+    "url": "https://www.creuse.gouv.fr/Actions-de-l-Etat/Securite-civile-et-publique/Securite-civile/Les-risques-en-Creuse/La-destruction-des-nids-de-frelons-asiatiques",
+    "domaine": "creuse.gouv.fr",
+    "hote": "creuse.gouv.fr",
+    "type": "liste-prestataires",
+    "types": [
+      "liste-prestataires"
+    ],
+    "plateforme": "",
+    "titre": "La destruction des nids de frelons asiatiques - Les risques en Creuse - Sécurité civile - Sécurité civile et publique - Actions de l'État…",
+    "langue": "fr",
+    "scores": {
+      "seo": 92,
+      "ia": 98,
+      "priorite": 85,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 11
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "frelons",
+      "guêpes",
+      "désinsectisation",
+      "animaux",
+      "dératisation"
+    ],
+    "zonesTrouvees": [
+      "Creuse"
+    ],
+    "nbMots": 714,
+    "signaux": [
+      "liste : « destruction des nids »",
+      "3 lien(s) vers des sites du métier",
+      "liens de la liste : dofollow"
+    ],
+    "origine": {
+      "type": "lien-externe",
+      "detail": "depuis journal.signalnids.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:24.740Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/entreprise-de-destruction-de-nids-de-guepes-et-de-frelons-asiatiques-dans-la-creuse-23",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "Destruction nids de frelons, frelons asiatiques et guêpes en Creuse",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr/entreprise-de-destruction-de-nids-de-guepes-et-de-frelons-asiatiques-dans-la-creuse-23",
+        "Destruction nids de frelons, frelons asiatiques et guêpes en Creuse",
+        "ALLO FRELONS Creuse"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://fredon.fr/idf/liste-des-chartes-frelon/seine-et-marne",
+    "domaine": "fredon.fr",
+    "hote": "fredon.fr",
+    "type": "liste-prestataires",
+    "types": [
+      "liste-prestataires"
+    ],
+    "plateforme": "Drupal",
+    "titre": "Seine et Marne | FREDON Ile de France",
+    "langue": "fr",
+    "scores": {
+      "seo": 89,
+      "ia": 100,
+      "priorite": 84,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "inconnu",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 45
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [
+      "antinuisibles-paris.fr",
+      "guepe-ride.fr"
+    ],
+    "themes": [
+      "frelon",
+      "frelons",
+      "guêpes",
+      "nid de guêpes",
+      "nuisibles",
+      "abeille",
+      "biodiversité",
+      "maison"
+    ],
+    "zonesTrouvees": [
+      "Paris",
+      "Île-de-France",
+      "Marne",
+      "Oise",
+      "Seine-et-Marne",
+      "Yvelines"
+    ],
+    "nbMots": 903,
+    "signaux": [
+      "cite 2 concurrent(s) : antinuisibles-paris.fr, guepe-ride.fr"
+    ],
+    "origine": {
+      "type": "lien-externe",
+      "detail": "depuis gabi77.org"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:16.081Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/entreprise-frelons-guepes-frelon-asiatique-seine-et-marne-77",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "Destruction des nids de guêpes et frelons en Seine-et-Marne 77",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr/entreprise-frelons-guepes-frelon-asiatique-seine-et-marne-77",
+        "Destruction des nids de guêpes et frelons en Seine-et-Marne 77",
+        "ALLO FRELONS Paris"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
     "url": "https://fredon.fr/idf/liste-des-chartes-frelon/val-d-oise",
     "domaine": "fredon.fr",
     "hote": "fredon.fr",
@@ -3049,10 +3710,11 @@
       "url": "https://allo-frelons.fr/faire-detruire-des-nids-de-frelons-et-de-guepes-a-begles",
       "niveau": 1,
       "motif": "spot éditorial : lien direct vers le site",
-      "titre": "",
+      "titre": "Destruction nid guêpes et frelons à Bègles",
       "ancres": [
         "ALLO FRELONS",
         "allo-frelons.fr/faire-detruire-des-nids-de-frelons-et-de-guepes-a-begles",
+        "Destruction nid guêpes et frelons à Bègles",
         "ALLO FRELONS Bouches-du-Rhône"
       ]
     },
@@ -4102,6 +4764,208 @@
     "note": ""
   },
   {
+    "url": "https://www.entreprise-destruction-nid-de-guepes-et-frelons.fr/avis-clients",
+    "domaine": "entreprise-destruction-nid-de-guepes-et-frelons.fr",
+    "hote": "entreprise-destruction-nid-de-guepes-et-frelons.fr",
+    "type": "liste-prestataires",
+    "types": [
+      "liste-prestataires"
+    ],
+    "plateforme": "",
+    "titre": "Avis clients",
+    "langue": "",
+    "scores": {
+      "seo": 88,
+      "ia": 100,
+      "priorite": 83,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "dofollow",
+      "contenu": "inconnu",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 4
+    },
+    "champSiteWeb": false,
+    "captcha": true,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [
+      "dkmexperts.fr"
+    ],
+    "themes": [
+      "frelon",
+      "frelons",
+      "guêpe",
+      "guêpes",
+      "nid de frelons",
+      "nid de guêpes",
+      "nuisibles",
+      "anti-nuisibles"
+    ],
+    "zonesTrouvees": [
+      "Lille",
+      "Nord",
+      "Pas-de-Calais",
+      "Paris",
+      "Lyon",
+      "Marseille"
+    ],
+    "nbMots": 45191,
+    "signaux": [
+      "cite 1 concurrent(s) : dkmexperts.fr",
+      "liste : « destruction des nids »",
+      "captcha détecté sur la page"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "entreprise-destruction-nid-de-guepes-et-frelons.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:32.164Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/guepes",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "Les guêpes, biologie, les différentes espèces, les solutions",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr/guepes",
+        "Les guêpes, biologie, les différentes espèces, les solutions",
+        "ALLO FRELONS Lille"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.entreprise-destruction-nid-de-guepes-ou-frelons.fr/avis-clients",
+    "domaine": "entreprise-destruction-nid-de-guepes-ou-frelons.fr",
+    "hote": "entreprise-destruction-nid-de-guepes-ou-frelons.fr",
+    "type": "liste-prestataires",
+    "types": [
+      "liste-prestataires"
+    ],
+    "plateforme": "",
+    "titre": "Avis clients",
+    "langue": "",
+    "scores": {
+      "seo": 88,
+      "ia": 100,
+      "priorite": 83,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "dofollow",
+      "contenu": "inconnu",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 4
+    },
+    "champSiteWeb": false,
+    "captcha": true,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [
+      "dkmexperts.fr"
+    ],
+    "themes": [
+      "frelon",
+      "frelons",
+      "guêpe",
+      "guêpes",
+      "nid de frelons",
+      "nid de guêpes",
+      "désinsectisation",
+      "nuisibles"
+    ],
+    "zonesTrouvees": [
+      "Lille",
+      "Nord",
+      "Pas-de-Calais",
+      "Paris",
+      "Lyon",
+      "Marseille"
+    ],
+    "nbMots": 45117,
+    "signaux": [
+      "cite 1 concurrent(s) : dkmexperts.fr",
+      "liste : « destruction des nids »",
+      "captcha détecté sur la page"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "entreprise-destruction-nid-de-guepes-ou-frelons.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:59:09.541Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/guepes",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "Les guêpes, biologie, les différentes espèces, les solutions",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr/guepes",
+        "Les guêpes, biologie, les différentes espèces, les solutions",
+        "ALLO FRELONS Lille"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
     "url": "https://www.mesdepanneurs.fr/blog/detruire-nid-fourmis",
     "domaine": "mesdepanneurs.fr",
     "hote": "mesdepanneurs.fr",
@@ -4847,6 +5711,103 @@
         "ALLO FRELONS",
         "allo-frelons.fr/guepes",
         "Les guêpes, biologie, les différentes espèces, les solutions"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://frelons-asiatiques.fr/plan-du-site",
+    "domaine": "frelons-asiatiques.fr",
+    "hote": "frelons-asiatiques.fr",
+    "type": "mention-non-liee",
+    "types": [
+      "mention-non-liee"
+    ],
+    "plateforme": "",
+    "titre": "Site Partenaires",
+    "langue": "fr",
+    "scores": {
+      "seo": 85,
+      "ia": 95,
+      "priorite": 80,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "inconnu",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 25
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "frelon",
+      "frelons",
+      "guêpe",
+      "guêpes",
+      "désinsectisation",
+      "nuisibles",
+      "anti-nuisibles",
+      "vespa velutina"
+    ],
+    "zonesTrouvees": [
+      "Lille",
+      "Nord",
+      "Paris",
+      "Lyon",
+      "Marseille",
+      "Bordeaux"
+    ],
+    "nbMots": 9035,
+    "signaux": [
+      "mention sans lien : « allo frelons »"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "frelons-asiatiques.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:56:52.659Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/guepes",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "Les guêpes, biologie, les différentes espèces, les solutions",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr/guepes",
+        "Les guêpes, biologie, les différentes espèces, les solutions",
+        "ALLO FRELONS Lille"
       ]
     },
     "etat": "a-traiter",
@@ -5826,14 +6787,13 @@
     "derniereVisite": "2026-11-16T13:41:46.821Z",
     "statutHttp": 200,
     "cible": {
-      "url": "https://allo-frelons.fr/frelon-asiatique",
+      "url": "https://allo-frelons.fr/lutte-contre-frelon-asiatique",
       "niveau": 1,
       "motif": "spot éditorial : lien direct vers le site",
-      "titre": "Frelon Asiatique : Identifier, Lutter & Protéger vos Ruches",
+      "titre": "",
       "ancres": [
         "ALLO FRELONS",
-        "allo-frelons.fr/frelon-asiatique",
-        "Frelon Asiatique : Identifier, Lutter & Protéger vos Ruches"
+        "allo-frelons.fr/lutte-contre-frelon-asiatique"
       ]
     },
     "etat": "a-traiter",
@@ -5925,6 +6885,94 @@
         "ALLO FRELONS",
         "allo-frelons.fr/guepes",
         "Les guêpes, biologie, les différentes espèces, les solutions"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.bruxelles.be/piegeage-de-printemps-du-frelon-asiatique",
+    "domaine": "bruxelles.be",
+    "hote": "bruxelles.be",
+    "type": "liste-prestataires",
+    "types": [
+      "liste-prestataires"
+    ],
+    "plateforme": "Drupal",
+    "titre": "Piégeage de printemps du frelon asiatique | Ville de Bruxelles",
+    "langue": "fr",
+    "scores": {
+      "seo": 88,
+      "ia": 91,
+      "priorite": 80,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 21
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "frelon",
+      "frelons",
+      "frelon asiatique",
+      "abeilles",
+      "insectes",
+      "animaux"
+    ],
+    "zonesTrouvees": [],
+    "nbMots": 505,
+    "signaux": [
+      "5 lien(s) vers des sites du métier",
+      "liens de la liste : dofollow"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "bruxelles.be"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:41.766Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/piegeage-frelons-asiatiques-guide-complet",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "Le piégeage des frelons asiatiques: Guide complet",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr/piegeage-frelons-asiatiques-guide-complet",
+        "Le piégeage des frelons asiatiques: Guide complet"
       ]
     },
     "etat": "a-traiter",
@@ -6573,6 +7621,97 @@
     "note": ""
   },
   {
+    "url": "https://www.vienne.gouv.fr/Actions-de-l-Etat/Securite/Defense-et-protection-civile/Le-frelon-asiatique",
+    "domaine": "vienne.gouv.fr",
+    "hote": "vienne.gouv.fr",
+    "type": "liste-prestataires",
+    "types": [
+      "liste-prestataires"
+    ],
+    "plateforme": "",
+    "titre": "Le frelon asiatique - Défense et protection civile - Sécurité - Actions de l'État - Les services de l'État dans la Vienne",
+    "langue": "fr",
+    "scores": {
+      "seo": 88,
+      "ia": 91,
+      "priorite": 80,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 12
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "frelon",
+      "frelons",
+      "frelon asiatique",
+      "guêpes",
+      "nid de frelons",
+      "désinsectisation",
+      "piqûre",
+      "animaux"
+    ],
+    "zonesTrouvees": [],
+    "nbMots": 946,
+    "signaux": [
+      "liste : « faire detruire un nid »",
+      "3 lien(s) vers des sites du métier",
+      "liens de la liste : dofollow"
+    ],
+    "origine": {
+      "type": "lien-externe",
+      "detail": "depuis journal.signalnids.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:57:00.337Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/frelon-asiatique-protection",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "frelon asiatique protection",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr/frelon-asiatique-protection",
+        "frelon asiatique protection"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
     "url": "https://frelons-asiatiques.fr/partenaires",
     "domaine": "frelons-asiatiques.fr",
     "hote": "frelons-asiatiques.fr",
@@ -6835,10 +7974,11 @@
       "url": "https://allo-frelons.fr/faire-detruire-des-nids-de-frelons-et-de-guepes-a-begles",
       "niveau": 1,
       "motif": "spot éditorial : lien direct vers le site",
-      "titre": "",
+      "titre": "Destruction nid guêpes et frelons à Bègles",
       "ancres": [
         "ALLO FRELONS",
-        "allo-frelons.fr/faire-detruire-des-nids-de-frelons-et-de-guepes-a-begles"
+        "allo-frelons.fr/faire-detruire-des-nids-de-frelons-et-de-guepes-a-begles",
+        "Destruction nid guêpes et frelons à Bègles"
       ]
     },
     "etat": "a-traiter",
@@ -7383,14 +8523,13 @@
     "derniereVisite": "2026-09-26T15:46:28.929Z",
     "statutHttp": 200,
     "cible": {
-      "url": "https://allo-frelons.fr/abeilles",
+      "url": "https://allo-frelons.fr/lutte-contre-frelon-asiatique",
       "niveau": 1,
       "motif": "score SEO 71 ≥ 60, liens dofollow",
-      "titre": "Les abeilles. Guide complet et solutions de protection.",
+      "titre": "",
       "ancres": [
         "ALLO FRELONS",
-        "allo-frelons.fr/abeilles",
-        "Les abeilles. Guide complet et solutions de protection.",
+        "allo-frelons.fr/lutte-contre-frelon-asiatique",
         "ALLO FRELONS Aveyron"
       ]
     },
@@ -14281,6 +15420,95 @@
     "note": ""
   },
   {
+    "url": "https://www.vienne-condrieu-agglomeration.fr/plan-du-site",
+    "domaine": "vienne-condrieu-agglomeration.fr",
+    "hote": "vienne-condrieu-agglomeration.fr",
+    "type": "question-reponse",
+    "types": [
+      "question-reponse"
+    ],
+    "plateforme": "TYPO3",
+    "titre": "Plan du site",
+    "langue": "fr-fr",
+    "scores": {
+      "seo": 58,
+      "ia": 83,
+      "priorite": 66,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 18
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "frelon",
+      "frelon asiatique",
+      "jardin",
+      "nature",
+      "biodiversité",
+      "maison"
+    ],
+    "zonesTrouvees": [
+      "Rhône"
+    ],
+    "nbMots": 2194,
+    "signaux": [
+      "questions/réponses : « poser une question »"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "vienne-condrieu-agglomeration.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:01.034Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://observatoire-biodiversite-npdc.fr/especes/frelon-asiatique/",
+      "niveau": 2,
+      "motif": "score SEO 58 < 60",
+      "titre": "Frelon asiatique (Vespa velutina nigrithorax) — Observatoire de la biodiversité du Nord–Pas-de-Calais",
+      "ancres": [
+        "Frelon asiatique (Vespa velutina nigrithorax) — Observatoire de la biodiversité du Nord–Pas-de-Calais",
+        "observatoire-biodiversite-npdc.fr/especes/frelon-asiatique",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
     "url": "https://forum-apiculture.forumactif.org/",
     "domaine": "forum-apiculture.forumactif.org",
     "hote": "forum-apiculture.forumactif.org",
@@ -17941,6 +19169,96 @@
     "note": ""
   },
   {
+    "url": "https://mon-balcon-jardin.com/jardiner-en-juin-au-balcon-jardin/",
+    "domaine": "mon-balcon-jardin.com",
+    "hote": "mon-balcon-jardin.com",
+    "type": "article-invite",
+    "types": [
+      "commentaire",
+      "article-invite"
+    ],
+    "plateforme": "WordPress",
+    "titre": "Jardiner en juin au balcon-jardin... - Mon balcon-jardin",
+    "langue": "fr-fr",
+    "scores": {
+      "seo": 68,
+      "ia": 72,
+      "priorite": 63,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "nofollow",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "nofollow",
+      "externes": 9
+    },
+    "champSiteWeb": true,
+    "captcha": true,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 8,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "insectes",
+      "jardin",
+      "jardinage",
+      "potager"
+    ],
+    "zonesTrouvees": [],
+    "nbMots": 1790,
+    "signaux": [
+      "formulaire de commentaire natif (#commentform)",
+      "champ « site web » dans le formulaire",
+      "8 commentaire(s) déjà publié(s)",
+      "liens des commentaires : nofollow",
+      "contribution proposée : « article invite »",
+      "captcha détecté sur la page"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "mon-balcon-jardin.com"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:59:34.942Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "ALLO FRELONS",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
     "url": "https://vitalsanitation.fr/",
     "domaine": "vitalsanitation.fr",
     "hote": "vitalsanitation.fr",
@@ -19139,6 +20457,388 @@
         "Frelon asiatique (Vespa velutina nigrithorax) — Observatoire de la biodiversité du Nord–Pas-de-Calais",
         "observatoire-biodiversite-npdc.fr/especes/frelon-asiatique",
         "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.societe-des-avis-garantis.fr/gueperide/?agp=12",
+    "domaine": "societe-des-avis-garantis.fr",
+    "hote": "societe-des-avis-garantis.fr",
+    "type": "liste-prestataires",
+    "types": [
+      "liste-prestataires"
+    ],
+    "plateforme": "WordPress",
+    "titre": "Avis GUEPERIDE : Découvrez les avis clients de guepe-ride.fr (Page 12)",
+    "langue": "fr-fr",
+    "scores": {
+      "seo": 52,
+      "ia": 99,
+      "priorite": 63,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": false,
+      "motifs": [
+        "canonique vers https://www.societe-des-avis-garantis.fr/gueperide/"
+      ],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": "https://www.societe-des-avis-garantis.fr/gueperide/"
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "inconnu",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 3
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [
+      "guepe-ride.fr"
+    ],
+    "themes": [
+      "frelon",
+      "frelons",
+      "guêpe",
+      "guêpes",
+      "nid de frelons",
+      "nid de guêpes",
+      "nuisibles"
+    ],
+    "zonesTrouvees": [
+      "Île-de-France"
+    ],
+    "nbMots": 3406,
+    "signaux": [
+      "cite 1 concurrent(s) : guepe-ride.fr"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "societe-des-avis-garantis.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:45.542Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/societe-guepes-et-frelons-a-rodez-12",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr/societe-guepes-et-frelons-a-rodez-12",
+        "ALLO FRELONS Île-de-France"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.societe-des-avis-garantis.fr/gueperide/?agp=2",
+    "domaine": "societe-des-avis-garantis.fr",
+    "hote": "societe-des-avis-garantis.fr",
+    "type": "liste-prestataires",
+    "types": [
+      "liste-prestataires"
+    ],
+    "plateforme": "WordPress",
+    "titre": "Avis GUEPERIDE : Découvrez les avis clients de guepe-ride.fr (Page 2)",
+    "langue": "fr-fr",
+    "scores": {
+      "seo": 52,
+      "ia": 99,
+      "priorite": 63,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": false,
+      "motifs": [
+        "canonique vers https://www.societe-des-avis-garantis.fr/gueperide/"
+      ],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": "https://www.societe-des-avis-garantis.fr/gueperide/"
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "inconnu",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 3
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [
+      "guepe-ride.fr"
+    ],
+    "themes": [
+      "frelons",
+      "guêpe",
+      "guêpes",
+      "nid de frelons",
+      "nid de guêpes",
+      "nuisibles",
+      "maison"
+    ],
+    "zonesTrouvees": [
+      "Île-de-France"
+    ],
+    "nbMots": 1464,
+    "signaux": [
+      "cite 1 concurrent(s) : guepe-ride.fr"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "societe-des-avis-garantis.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:40.088Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/guepes",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "Les guêpes, biologie, les différentes espèces, les solutions",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr/guepes",
+        "Les guêpes, biologie, les différentes espèces, les solutions",
+        "ALLO FRELONS Île-de-France"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.societe-des-avis-garantis.fr/gueperide/?agp=3",
+    "domaine": "societe-des-avis-garantis.fr",
+    "hote": "societe-des-avis-garantis.fr",
+    "type": "liste-prestataires",
+    "types": [
+      "liste-prestataires"
+    ],
+    "plateforme": "WordPress",
+    "titre": "Avis GUEPERIDE : Découvrez les avis clients de guepe-ride.fr (Page 3)",
+    "langue": "fr-fr",
+    "scores": {
+      "seo": 52,
+      "ia": 99,
+      "priorite": 63,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": false,
+      "motifs": [
+        "canonique vers https://www.societe-des-avis-garantis.fr/gueperide/"
+      ],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": "https://www.societe-des-avis-garantis.fr/gueperide/"
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "inconnu",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 3
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [
+      "guepe-ride.fr"
+    ],
+    "themes": [
+      "frelon",
+      "frelons",
+      "guêpe",
+      "guêpes",
+      "nid de frelons",
+      "nid de guêpes",
+      "nuisibles",
+      "abeille"
+    ],
+    "zonesTrouvees": [
+      "Île-de-France"
+    ],
+    "nbMots": 2899,
+    "signaux": [
+      "cite 1 concurrent(s) : guepe-ride.fr"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "societe-des-avis-garantis.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:40.571Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/guepes",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "Les guêpes, biologie, les différentes espèces, les solutions",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr/guepes",
+        "Les guêpes, biologie, les différentes espèces, les solutions",
+        "ALLO FRELONS Île-de-France"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.societe-des-avis-garantis.fr/gueperide/?agp=4",
+    "domaine": "societe-des-avis-garantis.fr",
+    "hote": "societe-des-avis-garantis.fr",
+    "type": "liste-prestataires",
+    "types": [
+      "liste-prestataires"
+    ],
+    "plateforme": "WordPress",
+    "titre": "Avis GUEPERIDE : Découvrez les avis clients de guepe-ride.fr (Page 4)",
+    "langue": "fr-fr",
+    "scores": {
+      "seo": 52,
+      "ia": 99,
+      "priorite": 63,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": false,
+      "motifs": [
+        "canonique vers https://www.societe-des-avis-garantis.fr/gueperide/"
+      ],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": "https://www.societe-des-avis-garantis.fr/gueperide/"
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "inconnu",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 3
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [
+      "guepe-ride.fr"
+    ],
+    "themes": [
+      "frelon",
+      "frelons",
+      "guêpe",
+      "guêpes",
+      "nid de frelons",
+      "nid de guêpes",
+      "nuisibles",
+      "insectes"
+    ],
+    "zonesTrouvees": [
+      "Île-de-France",
+      "Cher"
+    ],
+    "nbMots": 3381,
+    "signaux": [
+      "cite 1 concurrent(s) : guepe-ride.fr"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "societe-des-avis-garantis.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:43.081Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/guepes",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "Les guêpes, biologie, les différentes espèces, les solutions",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr/guepes",
+        "Les guêpes, biologie, les différentes espèces, les solutions",
+        "ALLO FRELONS Île-de-France"
       ]
     },
     "etat": "a-traiter",
@@ -23672,6 +25372,93 @@
     "note": ""
   },
   {
+    "url": "https://www.saintbrice95.fr/accessibilite-109.html",
+    "domaine": "saintbrice95.fr",
+    "hote": "saintbrice95.fr",
+    "type": "question-reponse",
+    "types": [
+      "question-reponse"
+    ],
+    "plateforme": "TYPO3",
+    "titre": "Accessibilité",
+    "langue": "fr",
+    "scores": {
+      "seo": 51,
+      "ia": 75,
+      "priorite": 59,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 7
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "frelons",
+      "nature",
+      "maison",
+      "animaux"
+    ],
+    "zonesTrouvees": [
+      "Paris"
+    ],
+    "nbMots": 2124,
+    "signaux": [
+      "questions/réponses : « poser une question »"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "saintbrice95.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:57:45.247Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://www.entreprisenettoyageparis.fr/top-3-entreprises-destruction-nids-de-guepes-et-frelons-a-paris/",
+      "niveau": 2,
+      "motif": "score SEO 51 < 60",
+      "titre": "Top 3 des entreprises de destruction nids de guêpes et frelons à Paris",
+      "ancres": [
+        "Top 3 des entreprises de destruction nids de guêpes et frelons à Paris",
+        "www.entreprisenettoyageparis.fr/top-3-entreprises-destruction-nids-de-guepes-et-frelons-a-paris",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
     "url": "https://www.vienne-condrieu-agglomeration.fr/connaitre-et-participer/ladministration/je-contacte-lagglo",
     "domaine": "vienne-condrieu-agglomeration.fr",
     "hote": "vienne-condrieu-agglomeration.fr",
@@ -23752,6 +25539,92 @@
       "ancres": [
         "La sarracenia, plante carnivore du frelon asiatique",
         "www.anti-nuisible.com/sarracenia",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.vienne-condrieu-agglomeration.fr/qualite-de-lair",
+    "domaine": "vienne-condrieu-agglomeration.fr",
+    "hote": "vienne-condrieu-agglomeration.fr",
+    "type": "question-reponse",
+    "types": [
+      "question-reponse"
+    ],
+    "plateforme": "TYPO3",
+    "titre": "Qualité de l'air",
+    "langue": "fr-fr",
+    "scores": {
+      "seo": 50,
+      "ia": 75,
+      "priorite": 59,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 14
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "jardin",
+      "biodiversité",
+      "maison"
+    ],
+    "zonesTrouvees": [
+      "Rhône"
+    ],
+    "nbMots": 1268,
+    "signaux": [
+      "questions/réponses : « poser une question »"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "vienne-condrieu-agglomeration.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:57:58.490Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://www.entreprisenettoyageparis.fr/top-3-entreprises-destruction-nids-de-guepes-et-frelons-a-paris/",
+      "niveau": 2,
+      "motif": "score SEO 50 < 60",
+      "titre": "Top 3 des entreprises de destruction nids de guêpes et frelons à Paris",
+      "ancres": [
+        "Top 3 des entreprises de destruction nids de guêpes et frelons à Paris",
+        "www.entreprisenettoyageparis.fr/top-3-entreprises-destruction-nids-de-guepes-et-frelons-a-paris",
         "cet article"
       ]
     },
@@ -23935,6 +25808,96 @@
         "ALLO FRELONS",
         "allo-frelons.fr/souche-arbre-dans-mon-jardin-que-faire",
         "Une souche d'arbre ? Conseils pour l'utiliser ou la détruire au jardin"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://mon-balcon-jardin.com/le-calendrier-phenologique-partie-3-lete/",
+    "domaine": "mon-balcon-jardin.com",
+    "hote": "mon-balcon-jardin.com",
+    "type": "article-invite",
+    "types": [
+      "commentaire",
+      "article-invite"
+    ],
+    "plateforme": "WordPress",
+    "titre": "Le calendrier phénologique (partie 3) : l'été - Mon balcon-jardin",
+    "langue": "fr-fr",
+    "scores": {
+      "seo": 63,
+      "ia": 68,
+      "priorite": 58,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "nofollow",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 9
+    },
+    "champSiteWeb": true,
+    "captcha": true,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "jardin",
+      "jardinage",
+      "potager",
+      "nature",
+      "animaux"
+    ],
+    "zonesTrouvees": [],
+    "nbMots": 1271,
+    "signaux": [
+      "formulaire de commentaire natif (#commentform)",
+      "champ « site web » dans le formulaire",
+      "liens des commentaires : nofollow",
+      "contribution proposée : « article invite »",
+      "captcha détecté sur la page"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "mon-balcon-jardin.com"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:59:37.261Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "ALLO FRELONS",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr"
       ]
     },
     "etat": "a-traiter",
@@ -25020,6 +26983,177 @@
     "note": ""
   },
   {
+    "url": "https://www.vienne-condrieu-agglomeration.fr/acces-aux-documents-administratifs",
+    "domaine": "vienne-condrieu-agglomeration.fr",
+    "hote": "vienne-condrieu-agglomeration.fr",
+    "type": "question-reponse",
+    "types": [
+      "question-reponse"
+    ],
+    "plateforme": "TYPO3",
+    "titre": "Accès aux documents administratifs",
+    "langue": "fr-fr",
+    "scores": {
+      "seo": 50,
+      "ia": 74,
+      "priorite": 58,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 16
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": "https://www.vienne-condrieu-agglomeration.fr/acces-aux-documents-administratifs?tx_powermail_pi1%5Baction%5D=create&tx_powermail_pi1%5Bcontroller%5D=Form&cHash=d67da801b9de1f5a0d545d5357700cd4",
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "biodiversité",
+      "maison"
+    ],
+    "zonesTrouvees": [
+      "Rhône"
+    ],
+    "nbMots": 1583,
+    "signaux": [
+      "questions/réponses : « poser une question »"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "vienne-condrieu-agglomeration.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:12.939Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://www.anti-nuisible.com/sarracenia/",
+      "niveau": 2,
+      "motif": "score SEO 50 < 60",
+      "titre": "La sarracenia, plante carnivore du frelon asiatique",
+      "ancres": [
+        "La sarracenia, plante carnivore du frelon asiatique",
+        "www.anti-nuisible.com/sarracenia",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.vienne-condrieu-agglomeration.fr/accessibilite",
+    "domaine": "vienne-condrieu-agglomeration.fr",
+    "hote": "vienne-condrieu-agglomeration.fr",
+    "type": "question-reponse",
+    "types": [
+      "question-reponse"
+    ],
+    "plateforme": "TYPO3",
+    "titre": "Accessibilité",
+    "langue": "fr-fr",
+    "scores": {
+      "seo": 50,
+      "ia": 74,
+      "priorite": 58,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 16
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "biodiversité",
+      "maison"
+    ],
+    "zonesTrouvees": [
+      "Paris",
+      "Rhône"
+    ],
+    "nbMots": 2476,
+    "signaux": [
+      "questions/réponses : « poser une question »"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "vienne-condrieu-agglomeration.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:06.298Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://www.entreprisenettoyageparis.fr/top-3-entreprises-destruction-nids-de-guepes-et-frelons-a-paris/",
+      "niveau": 2,
+      "motif": "score SEO 50 < 60",
+      "titre": "Top 3 des entreprises de destruction nids de guêpes et frelons à Paris",
+      "ancres": [
+        "Top 3 des entreprises de destruction nids de guêpes et frelons à Paris",
+        "www.entreprisenettoyageparis.fr/top-3-entreprises-destruction-nids-de-guepes-et-frelons-a-paris",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
     "url": "https://www.vienne-condrieu-agglomeration.fr/contact",
     "domaine": "vienne-condrieu-agglomeration.fr",
     "hote": "vienne-condrieu-agglomeration.fr",
@@ -25099,6 +27233,261 @@
       "ancres": [
         "Nid de guêpes : 4 solutions efficaces pour s’en débarrasser",
         "www.habitatpresto.com/mag/renovation/deratisation-desinfection/eliminer-nid-guepes",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.vienne-condrieu-agglomeration.fr/credits",
+    "domaine": "vienne-condrieu-agglomeration.fr",
+    "hote": "vienne-condrieu-agglomeration.fr",
+    "type": "question-reponse",
+    "types": [
+      "question-reponse"
+    ],
+    "plateforme": "TYPO3",
+    "titre": "Crédits",
+    "langue": "fr-fr",
+    "scores": {
+      "seo": 50,
+      "ia": 74,
+      "priorite": 58,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 16
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "biodiversité",
+      "maison"
+    ],
+    "zonesTrouvees": [
+      "Rhône"
+    ],
+    "nbMots": 1248,
+    "signaux": [
+      "questions/réponses : « poser une question »"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "vienne-condrieu-agglomeration.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:03.500Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://observatoire-biodiversite-npdc.fr/especes/frelon-asiatique/",
+      "niveau": 2,
+      "motif": "score SEO 50 < 60",
+      "titre": "Frelon asiatique (Vespa velutina nigrithorax) — Observatoire de la biodiversité du Nord–Pas-de-Calais",
+      "ancres": [
+        "Frelon asiatique (Vespa velutina nigrithorax) — Observatoire de la biodiversité du Nord–Pas-de-Calais",
+        "observatoire-biodiversite-npdc.fr/especes/frelon-asiatique",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.vienne-condrieu-agglomeration.fr/les-offres-demploi",
+    "domaine": "vienne-condrieu-agglomeration.fr",
+    "hote": "vienne-condrieu-agglomeration.fr",
+    "type": "question-reponse",
+    "types": [
+      "question-reponse"
+    ],
+    "plateforme": "TYPO3",
+    "titre": "Les offres d'emploi",
+    "langue": "fr-fr",
+    "scores": {
+      "seo": 50,
+      "ia": 74,
+      "priorite": 58,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 14
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "biodiversité",
+      "maison"
+    ],
+    "zonesTrouvees": [
+      "Rhône"
+    ],
+    "nbMots": 1239,
+    "signaux": [
+      "questions/réponses : « poser une question »"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "vienne-condrieu-agglomeration.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:57:53.713Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://www.habitatpresto.com/mag/renovation/deratisation-desinfection/eliminer-nid-guepes",
+      "niveau": 2,
+      "motif": "score SEO 50 < 60",
+      "titre": "Nid de guêpes : 4 solutions efficaces pour s’en débarrasser",
+      "ancres": [
+        "Nid de guêpes : 4 solutions efficaces pour s’en débarrasser",
+        "www.habitatpresto.com/mag/renovation/deratisation-desinfection/eliminer-nid-guepes",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.vienne-condrieu-agglomeration.fr/protection-des-donnees-personnelles",
+    "domaine": "vienne-condrieu-agglomeration.fr",
+    "hote": "vienne-condrieu-agglomeration.fr",
+    "type": "question-reponse",
+    "types": [
+      "question-reponse"
+    ],
+    "plateforme": "TYPO3",
+    "titre": "Protection des données personnelles",
+    "langue": "fr-fr",
+    "scores": {
+      "seo": 50,
+      "ia": 74,
+      "priorite": 58,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 19
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "biodiversité",
+      "maison"
+    ],
+    "zonesTrouvees": [
+      "Rhône"
+    ],
+    "nbMots": 2350,
+    "signaux": [
+      "questions/réponses : « poser une question »"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "vienne-condrieu-agglomeration.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:10.285Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://www.anti-nuisible.com/sarracenia/",
+      "niveau": 2,
+      "motif": "score SEO 50 < 60",
+      "titre": "La sarracenia, plante carnivore du frelon asiatique",
+      "ancres": [
+        "La sarracenia, plante carnivore du frelon asiatique",
+        "www.anti-nuisible.com/sarracenia",
         "cet article"
       ]
     },
@@ -32021,6 +34410,90 @@
     "note": ""
   },
   {
+    "url": "https://www.saintbrice95.fr/cookies-11.html",
+    "domaine": "saintbrice95.fr",
+    "hote": "saintbrice95.fr",
+    "type": "question-reponse",
+    "types": [
+      "question-reponse"
+    ],
+    "plateforme": "TYPO3",
+    "titre": "Cookies",
+    "langue": "fr",
+    "scores": {
+      "seo": 45,
+      "ia": 67,
+      "priorite": 53,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 11
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "frelons",
+      "maison",
+      "animaux"
+    ],
+    "zonesTrouvees": [],
+    "nbMots": 1673,
+    "signaux": [
+      "questions/réponses : « poser une question »"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "saintbrice95.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:57:48.855Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://www.habitatpresto.com/mag/renovation/deratisation-desinfection/eliminer-nid-guepes",
+      "niveau": 2,
+      "motif": "score SEO 45 < 60",
+      "titre": "Nid de guêpes : 4 solutions efficaces pour s’en débarrasser",
+      "ancres": [
+        "Nid de guêpes : 4 solutions efficaces pour s’en débarrasser",
+        "www.habitatpresto.com/mag/renovation/deratisation-desinfection/eliminer-nid-guepes",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
     "url": "https://www.saintbrice95.fr/demarches-et-services/educationperiscolaire/vie-scolaire/inscription-scolaire-265.html",
     "domaine": "saintbrice95.fr",
     "hote": "saintbrice95.fr",
@@ -32098,6 +34571,174 @@
       "ancres": [
         "Frelon asiatique (Vespa velutina nigrithorax) — Observatoire de la biodiversité du Nord–Pas-de-Calais",
         "observatoire-biodiversite-npdc.fr/especes/frelon-asiatique",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.saintbrice95.fr/espace-presse-984.html",
+    "domaine": "saintbrice95.fr",
+    "hote": "saintbrice95.fr",
+    "type": "question-reponse",
+    "types": [
+      "question-reponse"
+    ],
+    "plateforme": "TYPO3",
+    "titre": "Espace presse",
+    "langue": "fr",
+    "scores": {
+      "seo": 45,
+      "ia": 67,
+      "priorite": 53,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 7
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "frelons",
+      "maison",
+      "animaux"
+    ],
+    "zonesTrouvees": [],
+    "nbMots": 1440,
+    "signaux": [
+      "questions/réponses : « poser une question »"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "saintbrice95.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:57:50.255Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://www.entreprisenettoyageparis.fr/top-3-entreprises-destruction-nids-de-guepes-et-frelons-a-paris/",
+      "niveau": 2,
+      "motif": "score SEO 45 < 60",
+      "titre": "Top 3 des entreprises de destruction nids de guêpes et frelons à Paris",
+      "ancres": [
+        "Top 3 des entreprises de destruction nids de guêpes et frelons à Paris",
+        "www.entreprisenettoyageparis.fr/top-3-entreprises-destruction-nids-de-guepes-et-frelons-a-paris",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.saintbrice95.fr/mentions-legales-7.html",
+    "domaine": "saintbrice95.fr",
+    "hote": "saintbrice95.fr",
+    "type": "question-reponse",
+    "types": [
+      "question-reponse"
+    ],
+    "plateforme": "TYPO3",
+    "titre": "Mentions légales du site internet de la Ville de Saint-Brice-sous-Forêt",
+    "langue": "fr",
+    "scores": {
+      "seo": 45,
+      "ia": 67,
+      "priorite": 53,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 8
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "frelons",
+      "maison",
+      "animaux"
+    ],
+    "zonesTrouvees": [],
+    "nbMots": 2085,
+    "signaux": [
+      "questions/réponses : « poser une question »"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "saintbrice95.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:57:40.262Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://www.entreprisenettoyageparis.fr/top-3-entreprises-destruction-nids-de-guepes-et-frelons-a-paris/",
+      "niveau": 2,
+      "motif": "score SEO 45 < 60",
+      "titre": "Top 3 des entreprises de destruction nids de guêpes et frelons à Paris",
+      "ancres": [
+        "Top 3 des entreprises de destruction nids de guêpes et frelons à Paris",
+        "www.entreprisenettoyageparis.fr/top-3-entreprises-destruction-nids-de-guepes-et-frelons-a-paris",
         "cet article"
       ]
     },
@@ -36594,6 +39235,95 @@
     "note": ""
   },
   {
+    "url": "https://www.naturapi.com/naturapicafe/semer-en-automne-pour-les-abeilles-le-guide-pour-un-rucher-mellifere/",
+    "domaine": "naturapi.com",
+    "hote": "naturapi.com",
+    "type": "commentaire",
+    "types": [
+      "commentaire"
+    ],
+    "plateforme": "WordPress",
+    "titre": "Semer en automne pour les abeilles : créer un rucher mellifère - Naturapi Blog",
+    "langue": "fr",
+    "scores": {
+      "seo": 36,
+      "ia": 58,
+      "priorite": 50,
+      "facilite": "immediate"
+    },
+    "facilite": "immediate",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "inconnu",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 0
+    },
+    "champSiteWeb": false,
+    "captcha": true,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "frelon",
+      "frelon asiatique",
+      "abeilles",
+      "apiculture",
+      "ruche",
+      "jardin",
+      "nature"
+    ],
+    "zonesTrouvees": [],
+    "nbMots": 1023,
+    "signaux": [
+      "formulaire de commentaire natif (#commentform)",
+      "captcha détecté sur la page"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "naturapi.com"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:59:31.078Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://www.habitatpresto.com/mag/renovation/deratisation-desinfection/eliminer-nid-guepes",
+      "niveau": 2,
+      "motif": "spot de masse : renforcer une page relais plutôt que le site principal",
+      "titre": "Nid de guêpes : 4 solutions efficaces pour s’en débarrasser",
+      "ancres": [
+        "Nid de guêpes : 4 solutions efficaces pour s’en débarrasser",
+        "www.habitatpresto.com/mag/renovation/deratisation-desinfection/eliminer-nid-guepes",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
     "url": "https://www.neozone.org/astuces/comment-reconnaitre-et-bien-differencier-un-nid-de-frelons-asiatiques/",
     "domaine": "neozone.org",
     "hote": "neozone.org",
@@ -39703,6 +42433,90 @@
     "note": ""
   },
   {
+    "url": "https://alertemoustique.fr/signaler",
+    "domaine": "alertemoustique.fr",
+    "hote": "alertemoustique.fr",
+    "type": "commentaire",
+    "types": [
+      "commentaire"
+    ],
+    "plateforme": "",
+    "titre": "Signaler un moustique — Alerte Moustique",
+    "langue": "fr",
+    "scores": {
+      "seo": 34,
+      "ia": 51,
+      "priorite": 47,
+      "facilite": "immediate"
+    },
+    "facilite": "immediate",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "inconnu",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 4
+    },
+    "champSiteWeb": true,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "frelons",
+      "nid de frelons"
+    ],
+    "zonesTrouvees": [],
+    "nbMots": 430,
+    "signaux": [
+      "formulaire de commentaire natif (#reportform)",
+      "champ « site web » dans le formulaire"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "alertemoustique.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:56:57.844Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://observatoire-biodiversite-npdc.fr/dossiers/que-faire-nid-frelon-asiatique-signalement/",
+      "niveau": 2,
+      "motif": "spot de masse : renforcer une page relais plutôt que le site principal",
+      "titre": "Que faire face à un nid de frelon asiatique ? Signalement et intervention — Observatoire de la biodiversité du Nord–Pas-de-Calais",
+      "ancres": [
+        "Que faire face à un nid de frelon asiatique ? Signalement et intervention — Observatoire de la biodiversité du Nord–Pas-de-Calais",
+        "observatoire-biodiversite-npdc.fr/dossiers/que-faire-nid-frelon-asiatique-signalement",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
     "url": "https://annuairedujardin.fr/bassins-de-jardin/bassin-de-jardin-koi-prestige-com-s31.html",
     "domaine": "annuairedujardin.fr",
     "hote": "annuairedujardin.fr",
@@ -40904,6 +43718,92 @@
     "note": ""
   },
   {
+    "url": "https://www.aujardin.info/fiches/semer-graines-semer-repiquer-palmiers.php",
+    "domaine": "aujardin.info",
+    "hote": "aujardin.info",
+    "type": "commentaire",
+    "types": [
+      "commentaire"
+    ],
+    "plateforme": "",
+    "titre": "Comment semer et repiquer des palmiers ?",
+    "langue": "fr-fr",
+    "scores": {
+      "seo": 33,
+      "ia": 55,
+      "priorite": 47,
+      "facilite": "immediate"
+    },
+    "facilite": "immediate",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 94
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "nofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 18
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "jardin",
+      "jardinage",
+      "potager",
+      "maison",
+      "animaux"
+    ],
+    "zonesTrouvees": [],
+    "nbMots": 1206,
+    "signaux": [
+      "formulaire de commentaire natif (#postcomment)"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "aujardin.info"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:38.346Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://www.entreprisenettoyageparis.fr/top-3-entreprises-destruction-nids-de-guepes-et-frelons-a-paris/",
+      "niveau": 2,
+      "motif": "spot de masse : renforcer une page relais plutôt que le site principal",
+      "titre": "Top 3 des entreprises de destruction nids de guêpes et frelons à Paris",
+      "ancres": [
+        "Top 3 des entreprises de destruction nids de guêpes et frelons à Paris",
+        "www.entreprisenettoyageparis.fr/top-3-entreprises-destruction-nids-de-guepes-et-frelons-a-paris",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
     "url": "https://www.aujardin.info/jeux/quiz-cactus-nom-commun.php",
     "domaine": "aujardin.info",
     "hote": "aujardin.info",
@@ -41318,6 +44218,90 @@
         "ALLO FRELONS",
         "allo-frelons.fr/entreprise-professionnelle-pour-lutter-contre-les-guepes-et-frelons-dans-le-var-83",
         "ALLO FRELONS Provence"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.le-saviez-vous.fr/comment-est-extrait-le-cbd-de-la-plante-de-chanvre/",
+    "domaine": "le-saviez-vous.fr",
+    "hote": "le-saviez-vous.fr",
+    "type": "commentaire",
+    "types": [
+      "commentaire"
+    ],
+    "plateforme": "WordPress",
+    "titre": "Comment est extrait le CBD de la plante de chanvre ? - Le Saviez-vous ?",
+    "langue": "fr-fr",
+    "scores": {
+      "seo": 34,
+      "ia": 52,
+      "priorite": 47,
+      "facilite": "immediate"
+    },
+    "facilite": "immediate",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 4
+    },
+    "champSiteWeb": true,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [
+      "maison",
+      "animaux"
+    ],
+    "zonesTrouvees": [],
+    "nbMots": 1401,
+    "signaux": [
+      "formulaire de commentaire natif (#commentform)",
+      "champ « site web » dans le formulaire"
+    ],
+    "origine": {
+      "type": "lien-interne",
+      "detail": "le-saviez-vous.fr"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:59:50.951Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://observatoire-biodiversite-npdc.fr/dossiers/que-faire-nid-frelon-asiatique-signalement/",
+      "niveau": 2,
+      "motif": "spot de masse : renforcer une page relais plutôt que le site principal",
+      "titre": "Que faire face à un nid de frelon asiatique ? Signalement et intervention — Observatoire de la biodiversité du Nord–Pas-de-Calais",
+      "ancres": [
+        "Que faire face à un nid de frelon asiatique ? Signalement et intervention — Observatoire de la biodiversité du Nord–Pas-de-Calais",
+        "observatoire-biodiversite-npdc.fr/dossiers/que-faire-nid-frelon-asiatique-signalement",
+        "cet article"
       ]
     },
     "etat": "a-traiter",
@@ -51542,13 +54526,13 @@
     "derniereVisite": "2026-09-28T11:47:25.917Z",
     "statutHttp": 200,
     "cible": {
-      "url": "https://allo-frelons.fr/entreprise-de-destruction-des-nids-de-guepes-et-frelons-a-bain-de-bretagne-35-allo-frelons",
+      "url": "https://allo-frelons.fr/destruction-nid-guepes-frelons-montoir-de-bretagne-44550",
       "niveau": 1,
       "motif": "spot éditorial : lien direct vers le site",
       "titre": "",
       "ancres": [
         "ALLO FRELONS",
-        "allo-frelons.fr/entreprise-de-destruction-des-nids-de-guepes-et-frelons-a-bain-de-bretagne-35-allo-frelons",
+        "allo-frelons.fr/destruction-nid-guepes-frelons-montoir-de-bretagne-44550",
         "ALLO FRELONS Hauts-de-France"
       ]
     },
@@ -51980,10 +54964,11 @@
       "url": "https://allo-frelons.fr/entreprise-guepes-frelons-grand-fougerey-35",
       "niveau": 1,
       "motif": "spot éditorial : lien direct vers le site",
-      "titre": "",
+      "titre": "Destruction nid guêpes et frelons à Grand-Fougeray",
       "ancres": [
         "ALLO FRELONS",
         "allo-frelons.fr/entreprise-guepes-frelons-grand-fougerey-35",
+        "Destruction nid guêpes et frelons à Grand-Fougeray",
         "ALLO FRELONS Hauts-de-France"
       ]
     },
@@ -55893,6 +58878,86 @@
     },
     "decouverte": "2026-09-26",
     "derniereVisite": "2026-09-26T15:20:05.837Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "ALLO FRELONS",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.bruxelles.be/offres-partenaires",
+    "domaine": "bruxelles.be",
+    "hote": "bruxelles.be",
+    "type": "page-liens",
+    "types": [
+      "page-liens"
+    ],
+    "plateforme": "Drupal",
+    "titre": "Offres d'emploi des partenaires de la Ville de Bruxelles | Ville de Bruxelles",
+    "langue": "fr",
+    "scores": {
+      "seo": 44,
+      "ia": 42,
+      "priorite": 39,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 18
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [],
+    "zonesTrouvees": [],
+    "nbMots": 237,
+    "signaux": [
+      "page de liens (18 liens externes)",
+      "liens de la page : dofollow"
+    ],
+    "origine": {
+      "type": "utile",
+      "detail": "page-liens"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:23.691Z",
     "statutHttp": 200,
     "cible": {
       "url": "https://allo-frelons.fr/",
@@ -61038,6 +64103,90 @@
     "note": ""
   },
   {
+    "url": "https://www.physicsforums.com/forums/biology-and-medical.82/",
+    "domaine": "physicsforums.com",
+    "hote": "physicsforums.com",
+    "type": "forum",
+    "types": [
+      "commentaire",
+      "forum"
+    ],
+    "plateforme": "XenForo",
+    "titre": "Biology and Medical Forum • Physics Forums",
+    "langue": "en-us",
+    "scores": {
+      "seo": 20,
+      "ia": 53,
+      "priorite": 35,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "inconnu",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 1
+    },
+    "champSiteWeb": false,
+    "captcha": false,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": "https://www.physicsforums.com/login/",
+    "concurrentsCites": [],
+    "themes": [],
+    "zonesTrouvees": [
+      "Essonne"
+    ],
+    "nbMots": 2338,
+    "signaux": [
+      "formulaire de commentaire natif",
+      "forum XenForo"
+    ],
+    "origine": {
+      "type": "lien-externe",
+      "detail": "depuis phys.org"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:27.224Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://www.entreprisenettoyageparis.fr/top-3-entreprises-destruction-nids-de-guepes-et-frelons-a-paris/",
+      "niveau": 2,
+      "motif": "score SEO 20 < 60",
+      "titre": "Top 3 des entreprises de destruction nids de guêpes et frelons à Paris",
+      "ancres": [
+        "Top 3 des entreprises de destruction nids de guêpes et frelons à Paris",
+        "www.entreprisenettoyageparis.fr/top-3-entreprises-destruction-nids-de-guepes-et-frelons-a-paris",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
     "url": "https://www.zeleur.com/inscription",
     "domaine": "zeleur.com",
     "hote": "zeleur.com",
@@ -62113,6 +65262,92 @@
     "note": ""
   },
   {
+    "url": "https://www.physicsforums.com/threads/detailed-model-of-fruit-fly-mimics-behavior.1086752/",
+    "domaine": "physicsforums.com",
+    "hote": "physicsforums.com",
+    "type": "forum",
+    "types": [
+      "commentaire",
+      "forum"
+    ],
+    "plateforme": "XenForo",
+    "titre": "Detailed Model of Fruit Fly Mimics Behavior • Physics Forums",
+    "langue": "en-us",
+    "scores": {
+      "seo": 17,
+      "ia": 47,
+      "priorite": 31,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "nofollow",
+      "contenu": "inconnu",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 11
+    },
+    "champSiteWeb": false,
+    "captcha": true,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": "https://www.physicsforums.com/login/",
+    "concurrentsCites": [],
+    "themes": [
+      "nature"
+    ],
+    "zonesTrouvees": [],
+    "nbMots": 1280,
+    "signaux": [
+      "formulaire de commentaire natif",
+      "liens des commentaires : nofollow",
+      "forum XenForo",
+      "captcha détecté sur la page"
+    ],
+    "origine": {
+      "type": "lien-externe",
+      "detail": "depuis phys.org"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:17.171Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://observatoire-biodiversite-npdc.fr/especes/frelon-asiatique/",
+      "niveau": 2,
+      "motif": "score SEO 17 < 60",
+      "titre": "Frelon asiatique (Vespa velutina nigrithorax) — Observatoire de la biodiversité du Nord–Pas-de-Calais",
+      "ancres": [
+        "Frelon asiatique (Vespa velutina nigrithorax) — Observatoire de la biodiversité du Nord–Pas-de-Calais",
+        "observatoire-biodiversite-npdc.fr/especes/frelon-asiatique",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
     "url": "https://lefrelon.com/inscription/desinsectiseur",
     "domaine": "lefrelon.com",
     "hote": "lefrelon.com",
@@ -62458,6 +65693,426 @@
       "ancres": [
         "Top 3 des entreprises de destruction nids de guêpes et frelons à Paris",
         "www.entreprisenettoyageparis.fr/top-3-entreprises-destruction-nids-de-guepes-et-frelons-a-paris",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.physicsforums.com/threads/how-did-meiosis-and-mitosis-evolve-in-the-course-of-evolution.1086688/",
+    "domaine": "physicsforums.com",
+    "hote": "physicsforums.com",
+    "type": "forum",
+    "types": [
+      "commentaire",
+      "forum"
+    ],
+    "plateforme": "XenForo",
+    "titre": "How did meiosis and mitosis evolve in the course of evolution? • Physics Forums",
+    "langue": "en-us",
+    "scores": {
+      "seo": 14,
+      "ia": 45,
+      "priorite": 28,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "nofollow",
+      "contenu": "inconnu",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 7
+    },
+    "champSiteWeb": false,
+    "captcha": true,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": "https://www.physicsforums.com/login/",
+    "concurrentsCites": [],
+    "themes": [],
+    "zonesTrouvees": [],
+    "nbMots": 4061,
+    "signaux": [
+      "formulaire de commentaire natif",
+      "liens des commentaires : nofollow",
+      "forum XenForo",
+      "captcha détecté sur la page"
+    ],
+    "origine": {
+      "type": "lien-externe",
+      "detail": "depuis phys.org"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:22.231Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://www.anti-nuisible.com/sarracenia/",
+      "niveau": 2,
+      "motif": "score SEO 14 < 60",
+      "titre": "La sarracenia, plante carnivore du frelon asiatique",
+      "ancres": [
+        "La sarracenia, plante carnivore du frelon asiatique",
+        "www.anti-nuisible.com/sarracenia",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.physicsforums.com/threads/how-does-sodium-draw-water-out-of-cells.1086794/",
+    "domaine": "physicsforums.com",
+    "hote": "physicsforums.com",
+    "type": "forum",
+    "types": [
+      "commentaire",
+      "forum"
+    ],
+    "plateforme": "XenForo",
+    "titre": "How does sodium draw water out of cells? • Physics Forums",
+    "langue": "en-us",
+    "scores": {
+      "seo": 14,
+      "ia": 45,
+      "priorite": 28,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "nofollow",
+      "contenu": "inconnu",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 11
+    },
+    "champSiteWeb": false,
+    "captcha": true,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": "https://www.physicsforums.com/login/",
+    "concurrentsCites": [],
+    "themes": [],
+    "zonesTrouvees": [],
+    "nbMots": 1898,
+    "signaux": [
+      "formulaire de commentaire natif",
+      "liens des commentaires : nofollow",
+      "forum XenForo",
+      "captcha détecté sur la page"
+    ],
+    "origine": {
+      "type": "lien-externe",
+      "detail": "depuis phys.org"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:12.228Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://observatoire-biodiversite-npdc.fr/dossiers/que-faire-nid-frelon-asiatique-signalement/",
+      "niveau": 2,
+      "motif": "score SEO 14 < 60",
+      "titre": "Que faire face à un nid de frelon asiatique ? Signalement et intervention — Observatoire de la biodiversité du Nord–Pas-de-Calais",
+      "ancres": [
+        "Que faire face à un nid de frelon asiatique ? Signalement et intervention — Observatoire de la biodiversité du Nord–Pas-de-Calais",
+        "observatoire-biodiversite-npdc.fr/dossiers/que-faire-nid-frelon-asiatique-signalement",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.physicsforums.com/threads/my-glasses-are-giving-me-a-neck-cramp.1084788/",
+    "domaine": "physicsforums.com",
+    "hote": "physicsforums.com",
+    "type": "forum",
+    "types": [
+      "commentaire",
+      "forum"
+    ],
+    "plateforme": "XenForo",
+    "titre": "My glasses are giving me a neck cramp • Physics Forums",
+    "langue": "en-us",
+    "scores": {
+      "seo": 14,
+      "ia": 45,
+      "priorite": 28,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "nofollow",
+      "contenu": "inconnu",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 7
+    },
+    "champSiteWeb": false,
+    "captcha": true,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": "https://www.physicsforums.com/login/",
+    "concurrentsCites": [],
+    "themes": [],
+    "zonesTrouvees": [],
+    "nbMots": 2073,
+    "signaux": [
+      "formulaire de commentaire natif",
+      "liens des commentaires : nofollow",
+      "forum XenForo",
+      "captcha détecté sur la page"
+    ],
+    "origine": {
+      "type": "lien-externe",
+      "detail": "depuis phys.org"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:19.692Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://observatoire-biodiversite-npdc.fr/dossiers/que-faire-nid-frelon-asiatique-signalement/",
+      "niveau": 2,
+      "motif": "score SEO 14 < 60",
+      "titre": "Que faire face à un nid de frelon asiatique ? Signalement et intervention — Observatoire de la biodiversité du Nord–Pas-de-Calais",
+      "ancres": [
+        "Que faire face à un nid de frelon asiatique ? Signalement et intervention — Observatoire de la biodiversité du Nord–Pas-de-Calais",
+        "observatoire-biodiversite-npdc.fr/dossiers/que-faire-nid-frelon-asiatique-signalement",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.physicsforums.com/threads/podcast-summary-of-the-origin-of-life-field.1086724/",
+    "domaine": "physicsforums.com",
+    "hote": "physicsforums.com",
+    "type": "forum",
+    "types": [
+      "commentaire",
+      "forum"
+    ],
+    "plateforme": "XenForo",
+    "titre": "Podcast Summary of the Origin of Life Field • Physics Forums",
+    "langue": "en-us",
+    "scores": {
+      "seo": 14,
+      "ia": 45,
+      "priorite": 28,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "nofollow",
+      "contenu": "inconnu",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 6
+    },
+    "champSiteWeb": false,
+    "captcha": true,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": "https://www.physicsforums.com/login/",
+    "concurrentsCites": [],
+    "themes": [],
+    "zonesTrouvees": [],
+    "nbMots": 813,
+    "signaux": [
+      "formulaire de commentaire natif",
+      "liens des commentaires : nofollow",
+      "forum XenForo",
+      "captcha détecté sur la page"
+    ],
+    "origine": {
+      "type": "lien-externe",
+      "detail": "depuis phys.org"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:24.653Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://www.anti-nuisible.com/sarracenia/",
+      "niveau": 2,
+      "motif": "score SEO 14 < 60",
+      "titre": "La sarracenia, plante carnivore du frelon asiatique",
+      "ancres": [
+        "La sarracenia, plante carnivore du frelon asiatique",
+        "www.anti-nuisible.com/sarracenia",
+        "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://www.physicsforums.com/threads/squirrel-eating-maple-tree-seeds.1086780/",
+    "domaine": "physicsforums.com",
+    "hote": "physicsforums.com",
+    "type": "forum",
+    "types": [
+      "commentaire",
+      "forum"
+    ],
+    "plateforme": "XenForo",
+    "titre": "Squirrel Eating Maple Tree Seeds • Physics Forums",
+    "langue": "en-us",
+    "scores": {
+      "seo": 14,
+      "ia": 45,
+      "priorite": 28,
+      "facilite": "inscription"
+    },
+    "facilite": "inscription",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "GPTBot",
+        "OAI-SearchBot",
+        "ClaudeBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [],
+      "taux": 100
+    },
+    "liens": {
+      "commentaires": "nofollow",
+      "contenu": "inconnu",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 5
+    },
+    "champSiteWeb": false,
+    "captcha": true,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": "https://www.physicsforums.com/login/",
+    "concurrentsCites": [],
+    "themes": [],
+    "zonesTrouvees": [],
+    "nbMots": 771,
+    "signaux": [
+      "formulaire de commentaire natif",
+      "liens des commentaires : nofollow",
+      "forum XenForo",
+      "captcha détecté sur la page"
+    ],
+    "origine": {
+      "type": "lien-externe",
+      "detail": "depuis phys.org"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:14.620Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://observatoire-biodiversite-npdc.fr/dossiers/que-faire-nid-frelon-asiatique-signalement/",
+      "niveau": 2,
+      "motif": "score SEO 14 < 60",
+      "titre": "Que faire face à un nid de frelon asiatique ? Signalement et intervention — Observatoire de la biodiversité du Nord–Pas-de-Calais",
+      "ancres": [
+        "Que faire face à un nid de frelon asiatique ? Signalement et intervention — Observatoire de la biodiversité du Nord–Pas-de-Calais",
+        "observatoire-biodiversite-npdc.fr/dossiers/que-faire-nid-frelon-asiatique-signalement",
         "cet article"
       ]
     },
@@ -63488,6 +67143,88 @@
         "Frelon asiatique (Vespa velutina nigrithorax) — Observatoire de la biodiversité du Nord–Pas-de-Calais",
         "observatoire-biodiversite-npdc.fr/especes/frelon-asiatique",
         "cet article"
+      ]
+    },
+    "etat": "a-traiter",
+    "note": ""
+  },
+  {
+    "url": "https://phys.org/partners/cornell-university/",
+    "domaine": "phys.org",
+    "hote": "phys.org",
+    "type": "page-liens",
+    "types": [
+      "page-liens"
+    ],
+    "plateforme": "",
+    "titre": "Phys.org - Cornell University",
+    "langue": "en",
+    "scores": {
+      "seo": 28,
+      "ia": 22,
+      "priorite": 23,
+      "facilite": "contact"
+    },
+    "facilite": "contact",
+    "indexabilite": {
+      "indexable": true,
+      "motifs": [],
+      "googlebot": true,
+      "bingbot": true,
+      "canonique": null
+    },
+    "indexee": "inconnu",
+    "ia": {
+      "autorises": [
+        "OAI-SearchBot",
+        "PerplexityBot",
+        "Google-Extended"
+      ],
+      "bloques": [
+        "GPTBot",
+        "ClaudeBot"
+      ],
+      "taux": 72
+    },
+    "liens": {
+      "commentaires": "inconnu",
+      "contenu": "dofollow",
+      "signatures": "inconnu",
+      "auteurs": "inconnu",
+      "externes": 50
+    },
+    "champSiteWeb": false,
+    "captcha": true,
+    "connexionRequise": false,
+    "moderation": false,
+    "commentairesExistants": 0,
+    "widget": "",
+    "contact": null,
+    "lienInscription": null,
+    "concurrentsCites": [],
+    "themes": [],
+    "zonesTrouvees": [],
+    "nbMots": 1003,
+    "signaux": [
+      "page de liens (50 liens externes)",
+      "liens de la page : dofollow",
+      "captcha détecté sur la page"
+    ],
+    "origine": {
+      "type": "utile",
+      "detail": "page-liens"
+    },
+    "decouverte": "2026-11-30",
+    "derniereVisite": "2026-11-30T16:58:11.054Z",
+    "statutHttp": 200,
+    "cible": {
+      "url": "https://allo-frelons.fr/",
+      "niveau": 1,
+      "motif": "spot éditorial : lien direct vers le site",
+      "titre": "ALLO FRELONS",
+      "ancres": [
+        "ALLO FRELONS",
+        "allo-frelons.fr"
       ]
     },
     "etat": "a-traiter",
