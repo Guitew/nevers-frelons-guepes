@@ -1,0 +1,262 @@
+{
+  "id": "ChIJnb7tV1fJlkcRPpYgrRXlAcs",
+  "slug": "societe-lavage-de-l-est",
+  "nom": "SOCIETE LAVAGE DE L EST",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Station de lavage automobile",
+  "type_principal": "car_wash",
+  "types": [
+    "car_wash",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Strasbourg",
+  "ville_slug": "strasbourg",
+  "adresse": {
+    "rue": "9A Rue de Cherbourg",
+    "code_postal": "67100",
+    "departement": "67",
+    "region": "Grand Est",
+    "pays": "France",
+    "complete": "Lavage de l'est, 9A Rue de Cherbourg, 67100 Strasbourg"
+  },
+  "telephone": "03 88 39 68 43",
+  "geo": {
+    "latitude": 48.5403102,
+    "longitude": 7.784468100000001
+  },
+  "note": 4.8,
+  "avis": 136,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=14628224945937749566&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-01T23:44:52.399Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-02"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-02",
+    "publication": "2026-12-02",
+    "maj": "2026-12-02"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-02",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Personnel très sympa et très consciencieux qui fait un très bon travail. Je recommande et je reviendrai.",
+        "langue": "fr",
+        "date": "2026-11-12",
+        "auteur": "Luc Hervé",
+        "auteur_lien": "https://www.google.com/maps/contrib/111961705324825427408/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT214aFJXcHVUbXBIVGxkWlR6aE9UVlZzWXpWbFlVRRAB!2m1!1s0x4796c95757edbe9d:0xcb01e515ad20963e"
+      },
+      {
+        "note": 5,
+        "texte": "Super lavage rien à redire acceuil très bien très gentil la petite dame et les personnes qui lavage font très bien leur travail je recommande sens problème",
+        "langue": "fr",
+        "date": "2026-09-17",
+        "auteur": "Paulo Pires",
+        "auteur_lien": "https://www.google.com/maps/contrib/108415405849350660861/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tWU05EY3ljakZoYjBWdWJVTmlVV3RsZG5kM1lVRRAB!2m1!1s0x4796c95757edbe9d:0xcb01e515ad20963e"
+      },
+      {
+        "note": 5,
+        "texte": "Toujours très satisfait de leurs prestations...travail soigné...véhicule bien lavé.... Propre\nPatronne et employés au top.....continuez ainsi",
+        "langue": "fr",
+        "date": "2026-09-10",
+        "auteur": "Jacques Rahm",
+        "auteur_lien": "https://www.google.com/maps/contrib/103868129019580174536/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xGVWVXb3pSMGhLWjB0amIyZEZXVXB0UVVsdlkwRRAB!2m1!1s0x4796c95757edbe9d:0xcb01e515ad20963e"
+      },
+      {
+        "note": 5,
+        "texte": "bonjour\nles 2 personnes qui m'ont nettoyé mon camion d'expedition neuf ont été d'une grande précision pour éviter toute rayure.\ntravail soigneux et très appliqué\nMerci",
+        "langue": "fr",
+        "date": "2026-06-10",
+        "auteur": "frederic perez",
+        "auteur_lien": "https://www.google.com/maps/contrib/112735156059282873847/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xaVE1UWjJObGRSTW13dFJYWTVXamg1V0dSd0xXYxAB!2m1!1s0x4796c95757edbe9d:0xcb01e515ad20963e"
+      },
+      {
+        "note": 5,
+        "texte": "Employés sympa et bosseurs ce qui est rare patronne top douche café top et lavage propre soigner et lave des endroits sur le camion ou beaucoup ne font pas moi je suis très propre en général je le fais chez moi au top mais la c'est un des rares lavage que je vais car ailleurs a part prendre l argent c'est tout ce qu ils savent faire au top restez comme vous êtes bon courage a bientôt",
+        "langue": "fr",
+        "date": "2024-02-06",
+        "auteur": "Jerome Degrotte",
+        "auteur_lien": "https://www.google.com/maps/contrib/102365672606772648204/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUR0by1hRUtBEAE!2m1!1s0x4796c95757edbe9d:0xcb01e515ad20963e"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-02",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "SOCIETE LAVAGE DE L EST — Garage et automobile à Strasbourg",
+    "meta_titre": "SOCIETE LAVAGE DE L EST à Strasbourg : horaires, avis",
+    "meta_description": "SOCIETE LAVAGE DE L EST, garage et automobile à Strasbourg : horaires d'ouverture, note Google 4,8/5 (136 avis), téléphone, adresse et itinéraire.",
+    "chapo": "SOCIETE LAVAGE DE L EST exerce l'activité de garage et automobile au 9A Rue de Cherbourg, à Strasbourg. Fermé le samedi et le dimanche au relevé du 2 décembre 2026. Téléphone : 03 88 39 68 43. Note Google : 4,8 sur 5 pour 136 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "SOCIETE LAVAGE DE L EST en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Station de lavage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 2 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de SOCIETE LAVAGE DE L EST",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 2 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 9A Rue de Cherbourg, 67100 Strasbourg.",
+          "Coordonnées GPS : 48.54031, 7.78447. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter SOCIETE LAVAGE DE L EST",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 88 39 68 43, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de SOCIETE LAVAGE DE L EST",
+        "paragraphes": [
+          "Note de 4,8 sur 5 pour 136 avis Google au relevé du 2 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de SOCIETE LAVAGE DE L EST ?",
+        "r": "Au relevé du 2 décembre 2026, SOCIETE LAVAGE DE L EST était fermé le samedi et le dimanche. Dans le détail — lundi : de 8 h à 17 h ; mardi : de 8 h à 17 h ; mercredi : de 8 h à 17 h ; jeudi : de 8 h à 17 h ; vendredi : de 8 h à 17 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "SOCIETE LAVAGE DE L EST est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 2 décembre 2026, SOCIETE LAVAGE DE L EST est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve SOCIETE LAVAGE DE L EST ?",
+        "r": "SOCIETE LAVAGE DE L EST se trouve Lavage de l'est, 9A Rue de Cherbourg, 67100 Strasbourg. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter SOCIETE LAVAGE DE L EST ?",
+        "r": "Par téléphone au 03 88 39 68 43, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "SOCIETE LAVAGE DE L EST est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-02"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-02"
+  }
+}

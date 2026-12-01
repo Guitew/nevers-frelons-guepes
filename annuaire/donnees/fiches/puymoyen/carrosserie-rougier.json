@@ -1,0 +1,285 @@
+{
+  "id": "ChIJ432erJAy_kcRzun6JJ3Wdic",
+  "slug": "carrosserie-rougier",
+  "nom": "CARROSSERIE ROUGIER",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_repair",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Puymoyen",
+  "ville_slug": "puymoyen",
+  "adresse": {
+    "rue": "4 Zone Artisanale des Brandeaux",
+    "code_postal": "16400",
+    "departement": "16",
+    "region": "Nouvelle-Aquitaine",
+    "pays": "France",
+    "complete": "4 ZA des Brandeaux, 16400 Puymoyen"
+  },
+  "telephone": "05 45 61 05 99",
+  "geo": {
+    "latitude": 45.6244659,
+    "longitude": 0.1616733
+  },
+  "note": 4.7,
+  "avis": 45,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "11:00"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "16:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=2843696185149680078&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-01T23:44:52.399Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-02"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-02",
+    "publication": "2026-12-02",
+    "maj": "2026-12-02"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-02",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "M Rougier est très professionnel et efficace. Je recommande cette carrosserie dans laquelle le client est considéré,  le travail bien fait et les délais tenus.",
+        "langue": "fr",
+        "date": "2026-03-07",
+        "auteur": "jocelyne glemet",
+        "auteur_lien": "https://www.google.com/maps/contrib/110496752374780035330/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pZeGNHMUZXakJtVERsMVNERXRPVE5JZFVKMlJsRRAB!2m1!1s0x47fe3290ac9e7de3:0x2776d69d24fae9ce"
+      },
+      {
+        "note": 5,
+        "texte": "Très satisfaite de l'accueil, du délai d’intervention et de sa qualité. Je recommande vivement ce professionnel !",
+        "langue": "fr",
+        "date": "2025-12-01",
+        "auteur": "Catherine Dupuis",
+        "auteur_lien": "https://www.google.com/maps/contrib/100844291426246397492/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5WE5sUndSRVJwUXpOeVdGOUpjbFV4Wm5kM1ZsRRAB!2m1!1s0x47fe3290ac9e7de3:0x2776d69d24fae9ce"
+      },
+      {
+        "note": 5,
+        "texte": "Un excellent travail accompli dans les délais annoncés. Ma voiture m'a été rendue comme neuve, et nettoyée qui plus est. L'accueil par téléphone et sur place a également été très bon.",
+        "langue": "fr",
+        "date": "2025-05-22",
+        "auteur": "Kévin Tran",
+        "auteur_lien": "https://www.google.com/maps/contrib/101961962854412314020/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VKZlotZGF5ejdiQ3VnRRAB!2m1!1s0x47fe3290ac9e7de3:0x2776d69d24fae9ce"
+      },
+      {
+        "note": 5,
+        "texte": "Suite à un sinistre, j'ai choisi de confier mon véhicule à la carrosserie ROUGIER. J'ai récupéré mon véhicule dans le délais annoncé et le travail effectué est impeccable et cerise sur le gâteau, ils ont eu la gentillesse de nettoyer intérieur et extérieur. Je dirai sortie d'usine. Je recommande +++++\nJe me suis fié aux avis et je ne le regrette absolument pas\nMerci encore",
+        "langue": "fr",
+        "date": "2025-03-20",
+        "auteur": "Fredy Recl",
+        "auteur_lien": "https://www.google.com/maps/contrib/113661165964271172586/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTUN3bFluUE5nEAE!2m1!1s0x47fe3290ac9e7de3:0x2776d69d24fae9ce"
+      },
+      {
+        "note": 5,
+        "texte": "Très bon accueil autant par téléphone que sur place. Travaux très bien réalisés et dans le respect du temps. J'ai eu droit à un véhicule de prêt pendant les 3 jours de réparation. J'ai récupéré ma voiture aussi propre que quand je l'avais achetée, vraiment ravis de cette carrosserie. Je vous conseille d'y aller les yeux fermés.",
+        "langue": "fr",
+        "date": "2024-09-14",
+        "auteur": "Vellia A",
+        "auteur_lien": "https://www.google.com/maps/contrib/115801048728858505108/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURIeXE2cGF3EAE!2m1!1s0x47fe3290ac9e7de3:0x2776d69d24fae9ce"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-02",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "CARROSSERIE ROUGIER — Garage et automobile à Puymoyen",
+    "meta_titre": "CARROSSERIE ROUGIER à Puymoyen : horaires, avis, téléphone",
+    "meta_description": "CARROSSERIE ROUGIER, garage et automobile à Puymoyen : horaires d'ouverture, note Google 4,7/5 (45 avis), téléphone, adresse et itinéraire.",
+    "chapo": "CARROSSERIE ROUGIER, garage et automobile au 4 Zone Artisanale des Brandeaux, à Puymoyen. Fermé le samedi et le dimanche au relevé du 2 décembre 2026. Téléphone : 05 45 61 05 99. Note Google : 4,7 sur 5 pour 45 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "CARROSSERIE ROUGIER en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 2 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de CARROSSERIE ROUGIER",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 2 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 4 Zone Artisanale des Brandeaux, 16400 Puymoyen.",
+          "Coordonnées GPS : 45.62447, 0.16167. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter CARROSSERIE ROUGIER",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 05 45 61 05 99, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de CARROSSERIE ROUGIER",
+        "paragraphes": [
+          "Note de 4,7 sur 5 pour 45 avis Google au relevé du 2 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de CARROSSERIE ROUGIER ?",
+        "r": "Au relevé du 2 décembre 2026, CARROSSERIE ROUGIER était fermé le samedi et le dimanche. Dans le détail — lundi : de 6 h 30 à 11 h et de 13 h 30 à 17 h ; mardi : de 6 h à 12 h et de 13 h 30 à 17 h ; mercredi : de 6 h 30 à 12 h et de 13 h 30 à 17 h ; jeudi : de 6 h 30 à 12 h et de 13 h 30 à 17 h ; vendredi : de 6 h 30 à 12 h et de 13 h 30 à 16 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "CARROSSERIE ROUGIER est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 2 décembre 2026, CARROSSERIE ROUGIER est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve CARROSSERIE ROUGIER ?",
+        "r": "CARROSSERIE ROUGIER se trouve 4 ZA des Brandeaux, 16400 Puymoyen. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter CARROSSERIE ROUGIER ?",
+        "r": "Par téléphone au 05 45 61 05 99, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "CARROSSERIE ROUGIER est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-02"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-02"
+  }
+}
