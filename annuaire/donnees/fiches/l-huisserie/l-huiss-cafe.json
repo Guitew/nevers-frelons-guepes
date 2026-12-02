@@ -1,0 +1,301 @@
+{
+  "id": "ChIJG1QNyj78CEgRTAzNEPFtHQU",
+  "slug": "l-huiss-cafe",
+  "nom": "L'Huiss Café",
+  "categorie": "cafes-bars",
+  "categorie_gmb": "Bar",
+  "type_principal": "bar",
+  "types": [
+    "bar",
+    "point_of_interest",
+    "store",
+    "establishment"
+  ],
+  "ville": "L'Huisserie",
+  "ville_slug": "l-huisserie",
+  "adresse": {
+    "rue": "4 Rue d'Anjou",
+    "code_postal": "53970",
+    "departement": "53",
+    "region": "Pays de la Loire",
+    "pays": "France",
+    "complete": "4 Rue d'Anjou, 53970 L'Huisserie"
+  },
+  "telephone": "02 43 64 23 04",
+  "geo": {
+    "latitude": 48.0230426,
+    "longitude": -0.7701454
+  },
+  "note": 4.4,
+  "avis": 194,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=368571626650668108&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-02T07:56:21.048Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-02"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-02",
+    "publication": "2026-12-02",
+    "maj": "2026-12-02"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-02",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Propriétaires très sympathique ,accueillant et serviable.👍",
+        "langue": "fr",
+        "date": "2026-07-26",
+        "auteur": "Hdg dvGd",
+        "auteur_lien": "https://www.google.com/maps/contrib/117083832626562759530/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KNllVRm1ialZ5UjJRMFNEVTNaR3BTU0ZSMk0wRRAB!2m1!1s0x4808fc3eca0d541b:0x51d6df110cd0c4c"
+      },
+      {
+        "note": 1,
+        "texte": "Les 2 personnes derrière le comptoir devrait songer à changer de métier, le commerce n’est pas fait pour eux.\nUn \"bonjour\" du bout des lèvres quand il y en a un...\nLa remise des colis on en parle même pas... et quand on veut dire quelque chose qui ne leur plait pas, ils haussent le ton devant tous les clients du bar...\nExpérience déplorable, je n’y reviendrais plus",
+        "langue": "fr",
+        "date": "2026-07-10",
+        "auteur": "A",
+        "auteur_lien": "https://www.google.com/maps/contrib/112211117895751051735/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25GdE5WRmFjMjloTVZSUmRtTnFhM3B5WTNKQlRYYxAB!2m1!1s0x4808fc3eca0d541b:0x51d6df110cd0c4c"
+      },
+      {
+        "note": 2,
+        "texte": "Si l'accueil est sympathique faire attention  lorsque vous avez gagné aux loto ou euromillions car ils oublient de compter tous vos jeux gagnants ! Soyez vigilant !",
+        "langue": "fr",
+        "date": "2026-05-28",
+        "auteur": "Claude&Jacqueline Gougeon",
+        "auteur_lien": "https://www.google.com/maps/contrib/106840184440022538824/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xSMWEyaDBTbWRXVmxkU1lWVkpWMjlEVVY5SVEwRRAB!2m1!1s0x4808fc3eca0d541b:0x51d6df110cd0c4c"
+      },
+      {
+        "note": 5,
+        "texte": "Les patrons sont super sympa. Endroit convivial.",
+        "langue": "fr",
+        "date": "2025-09-18",
+        "auteur": "Jordan Langlois",
+        "auteur_lien": "https://www.google.com/maps/contrib/113459902937281718212/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2taaWFVUkRTbEl3WmtjeGFWOXhNRXRqUVdKeWNIYxAB!2m1!1s0x4808fc3eca0d541b:0x51d6df110cd0c4c"
+      },
+      {
+        "note": 4,
+        "texte": "J'ai pris un café dans cet établissement afin de pouvoir travailler et prendre une pause à la fois. Les gérants sont très polis. L'atmosphère est plutôt sympathique et calme (pratique pour se détendre). Je recommande cette entreprise.",
+        "langue": "fr",
+        "date": "2023-11-22",
+        "auteur": "Alexis B",
+        "auteur_lien": "https://www.google.com/maps/contrib/107936326346885610386/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNsdWFLbWhnRRAB!2m1!1s0x4808fc3eca0d541b:0x51d6df110cd0c4c"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-02",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "takeout": false,
+      "delivery": false,
+      "reservable": false,
+      "outdoorSeating": true,
+      "servesBeer": true,
+      "servesWine": true,
+      "servesCocktails": true,
+      "goodForChildren": false,
+      "goodForGroups": true,
+      "goodForWatchingSports": true,
+      "liveMusic": false,
+      "allowsDogs": true,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "L'Huiss Café — Café ou bar à L'Huisserie",
+    "meta_titre": "L'Huiss Café à L'Huisserie : horaires, avis, téléphone",
+    "meta_description": "L'Huiss Café, café ou bar à L'Huisserie : horaires d'ouverture, note Google 4,4/5 (194 avis), téléphone, adresse et itinéraire.",
+    "chapo": "L'Huiss Café est un café ou bar au 4 Rue d'Anjou, à L'Huisserie. Ouvert tous les jours sauf le dimanche au relevé du 2 décembre 2026. Téléphone : 02 43 64 23 04. Note Google : 4,4 sur 5 pour 194 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "L'Huiss Café en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Bar », dans notre rubrique Café ou bar.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 2 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de L'Huiss Café",
+        "paragraphes": [
+          "Proposé : terrasse, bière, vin, cocktails, adapté aux groupes, retransmissions sportives, chiens acceptés et toilettes.",
+          "Non proposé selon la fiche Google : à emporter, livraison, réservation possible, adapté aux enfants et musique live.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 2 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 4 Rue d'Anjou, 53970 L'Huisserie.",
+          "Coordonnées GPS : 48.02304, -0.77015. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter L'Huiss Café",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 43 64 23 04, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de L'Huiss Café",
+        "paragraphes": [
+          "Note de 4,4 sur 5 pour 194 avis Google au relevé du 2 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de L'Huiss Café ?",
+        "r": "Au relevé du 2 décembre 2026, L'Huiss Café était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 6 h 30 à 20 h ; mardi : de 6 h 30 à 20 h ; mercredi : de 6 h 30 à 20 h ; jeudi : de 6 h 30 à 20 h ; vendredi : de 6 h 30 à 20 h ; samedi : de 7 h à 20 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "L'Huiss Café est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 2 décembre 2026, L'Huiss Café est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve L'Huiss Café ?",
+        "r": "L'Huiss Café se trouve 4 Rue d'Anjou, 53970 L'Huisserie. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter L'Huiss Café ?",
+        "r": "Par téléphone au 02 43 64 23 04, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez L'Huiss Café ?",
+        "r": "La fiche Google de L'Huiss Café indique que la réservation n'est pas proposée."
+      },
+      {
+        "q": "L'Huiss Café propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 2 décembre 2026) — vente à emporter : non ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de L'Huiss Café ?",
+        "r": "Google classe L'Huiss Café au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "L'Huiss Café est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-02"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-02"
+  }
+}

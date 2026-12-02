@@ -1,0 +1,298 @@
+{
+  "id": "ChIJW7CEGl0L4kcRt8B5Lx4BRYc",
+  "slug": "le-do-re-mi",
+  "nom": "Le Do Ré Mi",
+  "categorie": "cafes-bars",
+  "categorie_gmb": "Bar",
+  "type_principal": "bar",
+  "types": [
+    "bar",
+    "french_restaurant",
+    "european_restaurant",
+    "restaurant",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Saint-Germain-du-Corbéis",
+  "ville_slug": "saint-germain-du-corbeis",
+  "adresse": {
+    "rue": "49 Route de Fresnay",
+    "code_postal": "61000",
+    "departement": "61",
+    "region": "Normandie",
+    "pays": "France",
+    "complete": "49 Rte de Fresnay, 61000 Saint-Germain-du-Corbéis"
+  },
+  "telephone": "02 33 26 07 85",
+  "geo": {
+    "latitude": 48.4167671,
+    "longitude": 0.07557069999999999
+  },
+  "note": 4.4,
+  "avis": 118,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=9747198197670461623&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-02T07:56:21.048Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-02"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-02",
+    "publication": "2026-12-02",
+    "maj": "2026-12-02"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-02",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "acceuil parfait\nrepas très bon et servi rapidement\nje recommande",
+        "langue": "fr",
+        "date": "2026-11-03",
+        "auteur": "Didier ROBLOT",
+        "auteur_lien": "https://www.google.com/maps/contrib/117501415395251324794/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCS1oyTnJMV2R6VWs5dVlUTmxOWFZIYVU0NVZsRRAB!2m1!1s0x47e20b5d1a84b05b:0x8745011e2f79c0b7"
+      },
+      {
+        "note": 5,
+        "texte": "Très bon restaurant\nLa patronne est très sympathique\nLa serveuse aussi\nLa salade de fruits érotic est excellente",
+        "langue": "fr",
+        "date": "2026-10-01",
+        "auteur": "Fabrice Toullelan",
+        "auteur_lien": "https://www.google.com/maps/contrib/103048682479165689568/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xreVkxTktaM05wWkRGcVRsWmZkVU53Y0U1aVFtYxAB!2m1!1s0x47e20b5d1a84b05b:0x8745011e2f79c0b7"
+      },
+      {
+        "note": 1,
+        "texte": "tabac jamais ouvert même quand internet dit « ouvert », et quand c’est ouvert personne désagréable et refus de service à 5min de la fermeture.",
+        "langue": "fr",
+        "date": "2026-08-18",
+        "auteur": "Alicia Rousseau",
+        "auteur_lien": "https://www.google.com/maps/contrib/106616294258552340150/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2kxRFVrWkplSHBSUzB0WlRrMUtVVzFzVTBGNlJWRRAB!2m1!1s0x47e20b5d1a84b05b:0x8745011e2f79c0b7"
+      },
+      {
+        "note": 5,
+        "texte": "Je me suis juste acheté un paquet de tabac donc je noterai pas la cuisine",
+        "langue": "fr",
+        "date": "2026-06-09",
+        "auteur": "Fabien Adnet",
+        "auteur_lien": "https://www.google.com/maps/contrib/114210337682483140136/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t0Vk1sWk1Vbmh2T0RKR2NsaG9iekJ3U1RCR1lsRRAB!2m1!1s0x47e20b5d1a84b05b:0x8745011e2f79c0b7"
+      },
+      {
+        "note": 5,
+        "texte": "Un restaurant bar comme il n'en existe plus beaucoup : avec un menu ''ouvrier'' à 12.50 ou 14€50 avec entrée plat fromage dessert et une boisson.. accueil et service sympathique... On recommande très largement...\nPs : il est prudent de réserver peut-être 😉",
+        "langue": "fr",
+        "date": "2026-04-18",
+        "auteur": "Thierry",
+        "auteur_lien": "https://www.google.com/maps/contrib/115978057061297899321/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2psWFVUaEtSbFZYVjFGTlRIQnVObTVuTm5vMlJIYxAB!2m1!1s0x47e20b5d1a84b05b:0x8745011e2f79c0b7"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-02",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "curbsidePickup": false,
+      "reservable": true,
+      "servesBeer": true,
+      "servesWine": true,
+      "servesCocktails": true,
+      "goodForGroups": true,
+      "liveMusic": false,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Le Do Ré Mi — Café ou bar à Saint-Germain-du-Corbéis",
+    "meta_titre": "Le Do Ré Mi à Saint-Germain-du-Corbéis : horaires, avis",
+    "meta_description": "Le Do Ré Mi, café ou bar à Saint-Germain-du-Corbéis : horaires d'ouverture, note Google 4,4/5 (118 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Le Do Ré Mi est un café ou bar au 49 Route de Fresnay, à Saint-Germain-du-Corbéis. Fermé le samedi et le dimanche au relevé du 2 décembre 2026. Téléphone : 02 33 26 07 85. Note Google : 4,4 sur 5 pour 118 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Le Do Ré Mi en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Bar », dans notre rubrique Café ou bar.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 2 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Le Do Ré Mi",
+        "paragraphes": [
+          "Proposé : sur place, à emporter, réservation possible, bière, vin, cocktails, adapté aux groupes et toilettes.",
+          "Non proposé selon la fiche Google : livraison, retrait en voiture et musique live.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 2 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 49 Route de Fresnay, 61000 Saint-Germain-du-Corbéis.",
+          "Coordonnées GPS : 48.41677, 0.07557. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Le Do Ré Mi",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 33 26 07 85, ou directement sur place aux horaires d'ouverture.",
+          "La fiche Google indique que la réservation est possible."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Le Do Ré Mi",
+        "paragraphes": [
+          "Note de 4,4 sur 5 pour 118 avis Google au relevé du 2 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Le Do Ré Mi ?",
+        "r": "Au relevé du 2 décembre 2026, Le Do Ré Mi était fermé le samedi et le dimanche. Dans le détail — lundi : de 7 h 30 à 19 h 30 ; mardi : de 7 h 30 à 19 h 30 ; mercredi : de 7 h 30 à 19 h 30 ; jeudi : de 7 h 30 à 19 h 30 ; vendredi : de 7 h 30 à 19 h 30 ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Le Do Ré Mi est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 2 décembre 2026, Le Do Ré Mi est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Le Do Ré Mi ?",
+        "r": "Le Do Ré Mi se trouve 49 Rte de Fresnay, 61000 Saint-Germain-du-Corbéis. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Le Do Ré Mi ?",
+        "r": "Par téléphone au 02 33 26 07 85, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez Le Do Ré Mi ?",
+        "r": "Oui, la fiche Google de Le Do Ré Mi indique que la réservation est possible, par téléphone au 02 33 26 07 85."
+      },
+      {
+        "q": "Le Do Ré Mi propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 2 décembre 2026) — vente à emporter : oui ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de Le Do Ré Mi ?",
+        "r": "Google classe Le Do Ré Mi au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "Le Do Ré Mi est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Parking accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-02"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-02"
+  }
+}

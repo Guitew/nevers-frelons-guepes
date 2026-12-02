@@ -1,0 +1,275 @@
+{
+  "id": "ChIJA6vWYoxP7kcRfXXFHtDXC0g",
+  "slug": "onur-market",
+  "nom": "Onur Market",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Boucherie",
+  "type_principal": "butcher_shop",
+  "types": [
+    "butcher_shop",
+    "manufacturer",
+    "food_store",
+    "food",
+    "point_of_interest",
+    "store",
+    "service",
+    "establishment"
+  ],
+  "ville": "Auxerre",
+  "ville_slug": "auxerre",
+  "adresse": {
+    "rue": "7 Rue Charles de Foucault",
+    "code_postal": "89000",
+    "departement": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "pays": "France",
+    "complete": "7 Rue Charles de Foucault, 89000 Auxerre"
+  },
+  "telephone": "07 55 89 53 82",
+  "geo": {
+    "latitude": 47.795512699999996,
+    "longitude": 3.5884867
+  },
+  "note": 4.2,
+  "avis": 22,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "20:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=5191480284344055165&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-02T07:56:21.048Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-02"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-02",
+    "publication": "2026-12-02",
+    "maj": "2026-12-02"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-02",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Produits carnés frais du jour Honor Market, avec son personnel accueillant et souriant.",
+        "langue": "fr",
+        "date": "2026-10-10",
+        "auteur": "Suat Bayram",
+        "auteur_lien": "https://www.google.com/maps/contrib/103870693464204857827/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25wbVNWUnlOVzVEVmtGMldFVnJjV1JYYjNkMk0xRRAB!2m1!1s0x47ee4f8c62d6ab03:0x480bd7d01ec5757d"
+      },
+      {
+        "note": 5,
+        "texte": "Super accueil très pro\n\nMerci onur",
+        "langue": "fr",
+        "date": "2026-09-28",
+        "auteur": "Ahmet Sarier",
+        "auteur_lien": "https://www.google.com/maps/contrib/110178734811992152954/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xsalV6VTNUMUI1TlZSRFFVVXpWVUpqWjFaTlVYYxAB!2m1!1s0x47ee4f8c62d6ab03:0x480bd7d01ec5757d"
+      },
+      {
+        "note": 2,
+        "texte": "Faut vraiment soigner l acceuil et la politesse. Vous dites bonjour en regardant droit dans les yeux aucune reaction de leur part. Vs avez l impression de les deranger. Sinon produit convenable",
+        "langue": "fr",
+        "date": "2026-07-03",
+        "auteur": "Ishak",
+        "auteur_lien": "https://www.google.com/maps/contrib/111880776056689992126/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pGU1lubG9kelZ5VkVOdU0yVkxSME10TURWTlRuYxAB!2m1!1s0x47ee4f8c62d6ab03:0x480bd7d01ec5757d"
+      },
+      {
+        "note": 5,
+        "texte": "Tres bien la viande est délicieuse et des produits tres bon avec des personnes a l'écoute de vos attentes avec toujours le sourire est surtout ils se souvienne de vous",
+        "langue": "fr",
+        "date": "2025-08-10",
+        "auteur": "claire archimbal",
+        "auteur_lien": "https://www.google.com/maps/contrib/115513253108619746110/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25WdU1HOW9NVk5yYzFGTmN6SmxjbXR0TmxaRk0xRRAB!2m1!1s0x47ee4f8c62d6ab03:0x480bd7d01ec5757d"
+      },
+      {
+        "note": 5,
+        "texte": "Premier Barbecue avec la viande de la boucherie et franchement tout le monde a apprécié la viande, fraîche et tendre. Les brochettes sont vraiment bien généreuses.  Boucherie propre et organisé avec un coin épicerie également. Service de proximité bienvenue.",
+        "langue": "fr",
+        "date": "2024-08-25",
+        "auteur": "Aysha Chibat",
+        "auteur_lien": "https://www.google.com/maps/contrib/111004478632213076243/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUQ3aWJUZWJREAE!2m1!1s0x47ee4f8c62d6ab03:0x480bd7d01ec5757d"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-02",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Onur Market — Commerce d'alimentation à Auxerre",
+    "meta_titre": "Onur Market à Auxerre : horaires, avis, téléphone",
+    "meta_description": "Onur Market, commerce d'alimentation à Auxerre : horaires d'ouverture, note Google 4,2/5 (22 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Onur Market, un commerce d'alimentation au 7 Rue Charles de Foucault, à Auxerre. Ouvert sept jours sur sept au relevé du 2 décembre 2026. Téléphone : 07 55 89 53 82. Note Google : 4,2 sur 5 pour 22 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Onur Market en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Boucherie », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 2 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Onur Market",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 2 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 7 Rue Charles de Foucault, 89000 Auxerre.",
+          "Coordonnées GPS : 47.79551, 3.58849. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Onur Market",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 07 55 89 53 82, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Onur Market",
+        "paragraphes": [
+          "Note de 4,2 sur 5 pour 22 avis Google au relevé du 2 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Onur Market ?",
+        "r": "Au relevé du 2 décembre 2026, Onur Market était ouvert sept jours sur sept. Dans le détail — lundi : de 8 h 30 à 20 h ; mardi : de 8 h 30 à 20 h ; mercredi : de 8 h 30 à 20 h ; jeudi : de 8 h 30 à 20 h ; vendredi : de 8 h 30 à 20 h ; samedi : de 8 h 30 à 20 h ; dimanche : de 8 h 30 à 20 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Onur Market est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Onur Market est ouvert de 8 h 30 à 20 h (horaires relevés le 2 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Onur Market ?",
+        "r": "Onur Market se trouve 7 Rue Charles de Foucault, 89000 Auxerre. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Onur Market ?",
+        "r": "Par téléphone au 07 55 89 53 82, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Onur Market est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Parking accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-02"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-02"
+  }
+}

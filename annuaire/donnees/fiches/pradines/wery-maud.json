@@ -120,15 +120,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=11657345199429312663&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/veterinaires-animaux/pradines/wery-maud/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-11-10T13:25:30.428Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-02T07:56:21.048Z",
+    "derniere_detection": "2026-12-02T07:56:21.048Z",
+    "derniere_verification": "2026-12-02T07:56:21.048Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/veterinaires-animaux/pradines/wery-maud/"
   },
   "suggestion": {
     "etat": "en-attente",
@@ -140,7 +140,7 @@
   "dates": {
     "collecte": "2026-11-10",
     "publication": "2026-11-10",
-    "maj": "2026-11-10"
+    "maj": "2026-12-02"
   },
   "source": "google-places",
   "avis_detail": {

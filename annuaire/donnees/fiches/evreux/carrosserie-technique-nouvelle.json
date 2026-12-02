@@ -1,0 +1,285 @@
+{
+  "id": "ChIJpWn7lhhH4UcR4iRrHom8OB0",
+  "slug": "carrosserie-technique-nouvelle",
+  "nom": "Carrosserie Technique Nouvelle",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_repair",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Évreux",
+  "ville_slug": "evreux",
+  "adresse": {
+    "rue": "Rue d'Avrilly",
+    "code_postal": "27000",
+    "departement": "27",
+    "region": "Normandie",
+    "pays": "France",
+    "complete": "Rue d'Avrilly, 27000 Évreux"
+  },
+  "telephone": "02 32 23 14 43",
+  "geo": {
+    "latitude": 49.001521,
+    "longitude": 1.151482
+  },
+  "note": 4.2,
+  "avis": 70,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=2105640122902586594&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-02T07:56:21.048Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-02"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-02",
+    "publication": "2026-12-02",
+    "maj": "2026-12-02"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-02",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Je suis extrêmement satisfaite du travail effectué sur mon véhicule, qui a en plus de ce qui était prévu, eu droit à de l’efface rayure et du polish , et plus , sans que j’ai rien demandé.\nDe plus , ils ont reussi à abaisser le prix du devis initialement proposé d’1/4 et m’ont prêté gracieusement un véhicule pendant la durée d’intervention sur ma voiture.\nJe recommande et je reviendrai si besoin.\nMerci à toute l’équipe.",
+        "langue": "fr",
+        "date": "2026-07-14",
+        "auteur": "delphine martinache",
+        "auteur_lien": "https://www.google.com/maps/contrib/115002135239640546610/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t3eFYxWjFWRWhVWVhGSVExaExaMFY2UWpKNk0yYxAB!2m1!1s0x47e1471896fb69a5:0x1d38bc891e6b24e2"
+      },
+      {
+        "note": 1,
+        "texte": "Très déçu de cette carrosserie,partie pour une réparation de rayure et enfoncement sur porte arrière gauche  récupération de la voiture avec rayures sur le capot et porte avant gauche abîmé, personne assume cette erreur employés  comme patron !!\nConclusion porte à refaire à nos frais une vraie honte !!  Pas de geste commercial rien à fuite",
+        "langue": "fr",
+        "date": "2025-08-07",
+        "auteur": "Aziz Hachemi",
+        "auteur_lien": "https://www.google.com/maps/contrib/103266875116682851263/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pob2RWWlZjVFJ6ZG14dldFOVNYMjVWZVZNNVlYYxAB!2m1!1s0x47e1471896fb69a5:0x1d38bc891e6b24e2"
+      },
+      {
+        "note": 1,
+        "texte": "Je ne conseille pas ce garage, \"à banir\"\nSuite à un sinistre non responsable, mon assurance m'a envoyé dans ce garage.\nIl a fallu deux mois pour que je puisse récupérer mon véhicule.\nJ'ai récupérer ma voiture sale avec une coulure de peinture, sièges tachés.\nPour infos : La voiture a été  à peu près nettoyée devant moi, après mettre fâchée.\n\nBien moyen pour nous clients.\n\nLe bas de caisse à même était abîmé avec un cric, personnes de très mauvaises fois, en plus,\n\nGrosse déception, vraiment zéro!!!!",
+        "langue": "fr",
+        "date": "2024-08-12",
+        "auteur": "Laëtitia Froissard",
+        "auteur_lien": "https://www.google.com/maps/contrib/103490791989717864191/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUM3eEpyMnJnRRAB!2m1!1s0x47e1471896fb69a5:0x1d38bc891e6b24e2"
+      },
+      {
+        "note": 5,
+        "texte": "Très satisfaite de l'intervention de ce garage, vers lequel mon assurance m'a orienté. Tout était parfait. Sérieux, ponctualité, amabilité, travail de carrosserie très bien fait, tout s'est déroulé au mieux. Mon véhicule m'a même été rendu nettoyé intérieur et extérieur , alors que je ne m'y attendais pas.\nVraiment un établissement à recommander, comme on en voit rarement de nos jours.",
+        "langue": "fr",
+        "date": "2024-07-20",
+        "auteur": "Françoise Faure",
+        "auteur_lien": "https://www.google.com/maps/contrib/111402159496988867466/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURyLTU3OFRnEAE!2m1!1s0x47e1471896fb69a5:0x1d38bc891e6b24e2"
+      },
+      {
+        "note": 5,
+        "texte": "Je suis extrêmement satisfaite. Mon assurance m’a orienté vers ce garage pour des travaux de carrosserie.\nLa dame qui vous accueille est adorable et le travail est soigné.\nPetit plus, mon véhicule tout sale en ressort tout propre ☺️ Merci beaucoup.\nJe recommande totalement ce garage.\nJe retournerais vers eux sans aucun doute pour des travaux futurs.",
+        "langue": "fr",
+        "date": "2024-02-07",
+        "auteur": "Marion",
+        "auteur_lien": "https://www.google.com/maps/contrib/114559361996881697203/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUR0LTh5cGx3RRAB!2m1!1s0x47e1471896fb69a5:0x1d38bc891e6b24e2"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-02",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Carrosserie Technique Nouvelle — Garage et automobile à Évreux",
+    "meta_titre": "Carrosserie Technique Nouvelle à Évreux : horaires, avis",
+    "meta_description": "Carrosserie Technique Nouvelle, garage et automobile à Évreux : horaires d'ouverture, note Google 4,2/5 (70 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Carrosserie Technique Nouvelle, garage et automobile au Rue d'Avrilly, à Évreux. Fermé le samedi et le dimanche au relevé du 2 décembre 2026. Téléphone : 02 32 23 14 43. Note Google : 4,2 sur 5 pour 70 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Carrosserie Technique Nouvelle en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 2 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Carrosserie Technique Nouvelle",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 2 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au Rue d'Avrilly, 27000 Évreux.",
+          "Coordonnées GPS : 49.00152, 1.15148. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Carrosserie Technique Nouvelle",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 32 23 14 43, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Carrosserie Technique Nouvelle",
+        "paragraphes": [
+          "Note de 4,2 sur 5 pour 70 avis Google au relevé du 2 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Carrosserie Technique Nouvelle ?",
+        "r": "Au relevé du 2 décembre 2026, Carrosserie Technique Nouvelle était fermé le samedi et le dimanche. Dans le détail — lundi : de 8 h 30 à 12 h et de 13 h 30 à 18 h ; mardi : de 8 h 30 à 12 h et de 13 h 30 à 18 h ; mercredi : de 8 h 30 à 12 h et de 13 h 30 à 18 h ; jeudi : de 8 h 30 à 12 h et de 13 h 30 à 18 h ; vendredi : de 8 h 30 à 12 h et de 13 h 30 à 18 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Carrosserie Technique Nouvelle est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 2 décembre 2026, Carrosserie Technique Nouvelle est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Carrosserie Technique Nouvelle ?",
+        "r": "Carrosserie Technique Nouvelle se trouve Rue d'Avrilly, 27000 Évreux. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Carrosserie Technique Nouvelle ?",
+        "r": "Par téléphone au 02 32 23 14 43, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Carrosserie Technique Nouvelle est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-02"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-02"
+  }
+}
