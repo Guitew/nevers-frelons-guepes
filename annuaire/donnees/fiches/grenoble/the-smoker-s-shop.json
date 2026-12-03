@@ -106,8 +106,8 @@
     "etat": "absent",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-11-11T12:40:13.640Z",
-    "echecs": 1,
+    "derniere_verification": "2026-12-03T04:52:53.464Z",
+    "echecs": 2,
     "url_detectee": null
   },
   "suggestion": {
@@ -120,7 +120,7 @@
   "dates": {
     "collecte": "2026-11-11",
     "publication": "2026-11-11",
-    "maj": "2026-11-12"
+    "maj": "2026-12-03"
   },
   "source": "google-places",
   "avis_detail": {
@@ -275,6 +275,6 @@
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-02"
+    "date": "2026-12-03"
   }
 }

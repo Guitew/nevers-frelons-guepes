@@ -1,5 +1,142 @@
 [
   {
+    "date": "2026-12-03T04:53:25.000Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJG1QNyj78CEgRTAzNEPFtHQU",
+    "nom": "L'Huiss Café",
+    "url": "/cafes-bars/l-huisserie/l-huiss-cafe/"
+  },
+  {
+    "date": "2026-12-03T04:53:24.947Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJpWn7lhhH4UcR4iRrHom8OB0",
+    "nom": "Carrosserie Technique Nouvelle",
+    "url": "/garages-automobile/evreux/carrosserie-technique-nouvelle/"
+  },
+  {
+    "date": "2026-12-03T04:53:24.894Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJW7CEGl0L4kcRt8B5Lx4BRYc",
+    "nom": "Le Do Ré Mi",
+    "url": "/cafes-bars/saint-germain-du-corbeis/le-do-re-mi/"
+  },
+  {
+    "date": "2026-12-03T04:53:24.840Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJy966MDX1ikcRLqnyIdT07x4",
+    "nom": "Laverie automatique 7j/7j - VIP Wash",
+    "url": "/nettoyage-hygiene/meylan/laverie-automatique-7j-7j-vip-wash/"
+  },
+  {
+    "date": "2026-12-03T04:53:24.769Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJA6vWYoxP7kcRfXXFHtDXC0g",
+    "nom": "Onur Market",
+    "url": "/commerces-alimentation/auxerre/onur-market/"
+  },
+  {
+    "date": "2026-12-03T04:53:23.918Z",
+    "type": "republication",
+    "id": "ChIJDeSRjKsG50cRgyGwdJTZNVs",
+    "nom": "Eco pneus",
+    "url": "/garages-automobile/beauvais/eco-pneus/",
+    "motif": "la page performe encore (4 clic(s) Google sur 28 jours)"
+  },
+  {
+    "date": "2026-12-03T04:53:23.922Z",
+    "type": "retrait-410",
+    "id": "ChIJtapUgD2Y7kcRkRuejz7PA3c",
+    "nom": "Huynh Dan PHUOC LOC",
+    "url": "/commerces-alimentation/la-chapelle-saint-luc/huynh-dan-phuoc-loc/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-03T04:52:53.596Z",
+    "type": "backlink-absent",
+    "id": "ChIJC0FgA7DG9EcRdQ2WA14A_u8",
+    "nom": "Brit Hotel Le Beaulieu Poitiers",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-03T04:52:53.742Z",
+    "type": "backlink-absent",
+    "id": "ChIJswKkOskWrxIRUkVGwm-XKIM",
+    "nom": "Garage automobile de cadirac",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-03T04:52:53.819Z",
+    "type": "backlink-absent",
+    "id": "ChIJubdvY2XL_kcRt6ggyu_EwRU",
+    "nom": "Gymnase Henri Normand",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-03T04:52:53.915Z",
+    "type": "backlink-absent",
+    "id": "ChIJNYzHdOovBEgRdeSxINkBZww",
+    "nom": "Roche Vendée Basket Club",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-03T04:52:53.981Z",
+    "type": "backlink-absent",
+    "id": "ChIJzXvkPZrnrRIRquDG_GwGwb0",
+    "nom": "SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-03T04:52:52.925Z",
+    "type": "publication",
+    "id": "ChIJC0FgA7DG9EcRdQ2WA14A_u8",
+    "nom": "Brit Hotel Le Beaulieu Poitiers",
+    "url": "/hebergement/poitiers/brit-hotel-le-beaulieu-poitiers/",
+    "categorie": "hebergement",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-03T04:52:53.015Z",
+    "type": "publication",
+    "id": "ChIJubdvY2XL_kcRt6ggyu_EwRU",
+    "nom": "Gymnase Henri Normand",
+    "url": "/loisirs-sport-culture/limoges/gymnase-henri-normand/",
+    "categorie": "loisirs-sport-culture",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-03T04:52:53.122Z",
+    "type": "publication",
+    "id": "ChIJzXvkPZrnrRIRquDG_GwGwb0",
+    "nom": "SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE",
+    "url": "/garages-automobile/puygouzon/sas-dilmi-automobiles-service-carte-grise-rapide/",
+    "categorie": "garages-automobile",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-03T04:52:53.214Z",
+    "type": "publication",
+    "id": "ChIJswKkOskWrxIRUkVGwm-XKIM",
+    "nom": "Garage automobile de cadirac",
+    "url": "/garages-automobile/foix/garage-automobile-de-cadirac/",
+    "categorie": "garages-automobile",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-03T04:52:53.311Z",
+    "type": "publication",
+    "id": "ChIJNYzHdOovBEgRdeSxINkBZww",
+    "nom": "Roche Vendée Basket Club",
+    "url": "/loisirs-sport-culture/la-roche-sur-yon/roche-vendee-basket-club/",
+    "categorie": "loisirs-sport-culture",
+    "source": "google-places"
+  },
+  {
     "date": "2026-12-02T07:56:21.144Z",
     "type": "backlink-absent",
     "id": "ChIJpWn7lhhH4UcR4iRrHom8OB0",

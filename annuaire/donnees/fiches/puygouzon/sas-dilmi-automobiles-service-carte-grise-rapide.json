@@ -1,0 +1,297 @@
+{
+  "id": "ChIJzXvkPZrnrRIRquDG_GwGwb0",
+  "slug": "sas-dilmi-automobiles-service-carte-grise-rapide",
+  "nom": "SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Concessionnaire automobile",
+  "type_principal": "car_dealer",
+  "types": [
+    "car_dealer",
+    "car_repair",
+    "local_government_office",
+    "store",
+    "government_office",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Puygouzon",
+  "ville_slug": "puygouzon",
+  "adresse": {
+    "rue": "42 Rue François Thermes",
+    "code_postal": "81990",
+    "departement": "81",
+    "region": "Occitanie",
+    "pays": "France",
+    "complete": "42 Rue François Thermes, 81990 Puygouzon"
+  },
+  "telephone": "07 49 40 93 13",
+  "geo": {
+    "latitude": 43.895626899999996,
+    "longitude": 2.1562696999999997
+  },
+  "note": 4.2,
+  "avis": 165,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "16:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=13673217008840663210&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-03T04:52:53.464Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-03"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-03",
+    "publication": "2026-12-03",
+    "maj": "2026-12-03"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-03",
+    "liste": [
+      {
+        "note": 1,
+        "texte": "Nous avons fait 3h de route pour une voiture soit disant « état carrosserie et intérieur irréprochable ». Arrivé devant, une toute autre histoire, voiture grêlée, repeinte, factures douteuses. Un professionnel se doit d’être respectueux de sa clientèle. Repartis bredouille et honnêtement très déçus.",
+        "langue": "fr",
+        "date": "2026-11-28",
+        "auteur": "Jorhan CDS",
+        "auteur_lien": "https://www.google.com/maps/contrib/107049881669345860807/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s5UGVUQmlhRmx5TjJSVlNraHJZbTlvYUVOVldrRRAB!2m1!1s0x12ade79a3de47bcd:0xbdc1066cfcc6e0aa"
+      },
+      {
+        "note": 5,
+        "texte": "Je suis très satisfait de l'achat de mon véhicule (Clio V pour ma fille) chez Dilmi Automobiles à Albi ! Toute l'équipe a fait preuve d'un grand professionnalisme et s'est montrée très arrangeante du début à la fin. Ils sont même venus me livrer la voiture directement devant mon domicile, un service vraiment appréciable ! Aucun souci non plus pour les démarches administratives, tous les papiers ont été gérés rapidement et avec sérieux. Je suis ravi de leur travail et je recommande cette agence les yeux fermés !\nRégis B",
+        "langue": "fr",
+        "date": "2026-11-13",
+        "auteur": "Rv Bg",
+        "auteur_lien": "https://www.google.com/maps/contrib/117125835461270435232/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT210TFNtcFRVSE40UjFCV01GcFFaM2xWWW5oR1dVRRAB!2m1!1s0x12ade79a3de47bcd:0xbdc1066cfcc6e0aa"
+      },
+      {
+        "note": 5,
+        "texte": "Bonjours\nJ’ai acheté une clio 4 il y a un an pour ma fille comme première voiture (1 an ou 15000km de garantie )et nous étions déjà satisfaits du professionnalisme et de la gentillesse de cette équipe dans ce magasin .\nAprès 1 an d utilisation il s’est avéré qu’elle ne roulait pas assez pour un diesel et donc son FAP s’est colmaté , après les avoir appelés je me suis rendu au magasin qui dispose également d un garage pour le suivi des véhicules ils m’ont pris de suite et en 2 heures le problème était réglé\n\nJe recommande ce magasin de voiture pour toutes les personnes qui cherchent  une voiture à budget raisonnable avec un bon suivi",
+        "langue": "fr",
+        "date": "2026-10-06",
+        "auteur": "Christophe Vargas",
+        "auteur_lien": "https://www.google.com/maps/contrib/112425351744908354765/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2twWFJqZzBWVzVJV2tjeVdtSnphak5oYlRCYVVWRRAB!2m1!1s0x12ade79a3de47bcd:0xbdc1066cfcc6e0aa"
+      },
+      {
+        "note": 1,
+        "texte": "Très mauvaise expérience avec ce garage.\n\nJe déconseille fortement de faire une réservation chez eux : une fois la réservation effectuée, une partie de la somme est conservée, alors même que le véhicule n’était pas prêt dans les délais annoncés.\n\nNous avions réservé un véhicule avec la promesse que les travaux de carrosserie seraient réalisés avant la date prévue pour sa remise. Le jour où nous devions récupérer la voiture, tout devait être terminé et le véhicule devait être impeccable.\n\nOr, après avoir effectué la réservation, nous avons appris qu’ils n’avaient finalement aucun carrossier disponible pour effectuer les travaux prévus. Le problème est que cette information nous a été donnée alors que la réservation était déjà faite, alors qu’à la base, la carrosserie devait être réparée et/ou les éléments concernés changés pour le jour convenu de récupération du véhicule.\n\nConcernant la voiture que nous devions acheter, les délais n’ont cessé d’être repoussés. À chaque fois, une nouvelle date nous était donnée, mais elle n’était finalement pas respectée. Nous avons donc dû revenir régulièrement pour simplement constater l’avancement des travaux.\n\nLe patron s’est également montré très arrogant et nous a fait des réflexions comme quoi « nous venions tous les jours » et que nous les empêchions de travailler ce qui est faux nous étions dans la parc en permanence puis il n’y avais personne dans le garage à ce moment là …\n\nPourtant, lorsqu’on s’apprête à acheter une voiture, il me semble tout à fait normal de vouloir suivre l’avancement des travaux et de vérifier que ce qui a été annoncé est bien réalisé. Une voiture représente un budget important, ce n’est pas un simple achat anodin.\n\nNous avons également ressenti une forte pression pour acheter le véhicule ce qui semble pas correct au niveau des techniques de vente ils cherchent juste à vendre leurs véhicules.\n\nJe rajoute également que le contrôle technique a été effectué par quelqu’un présenté comme un professionnel. Pourtant, au vu de la proximité qu’il semble y avoir entre lui et le garage, on peut légitimement se poser des questions sur son impartialité. Le fait que le véhicule passe au contrôle technique malgré un défaut de pollution rend la situation particulièrement douteuse.\n\nEn résumé : manque de respect des engagements annoncés, délais constamment repoussés, pression pour acheter et attitude du patron que nous avons trouvée particulièrement désagréable. Nous ne recommandons pas ce garage et nous n’y retournerons pas.\n\nEt je ne souhaite surtout pas avoir en réponse un discours visant à vous dédouaner ou à vous faire passer pour une victime en expliquant que vous n’y êtes pour rien. Il suffit de regarder les nombreux commentaires négatifs : plusieurs clients se plaignent de problèmes très similaires.\n\nÀ un moment donné, il faut peut-être se remettre en question et prendre en compte les retours des clients. Si vous n’êtes pas capables de fournir un travail sérieux et professionnel, alors changez de métier.",
+        "langue": "fr",
+        "date": "2026-08-13",
+        "auteur": "Lolitaa lll",
+        "auteur_lien": "https://www.google.com/maps/contrib/117741890625020060293/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25FME9VeDVOemRDVkZSd1NXazNUbmRZVFY5dmNFRRAB!2m1!1s0x12ade79a3de47bcd:0xbdc1066cfcc6e0aa"
+      },
+      {
+        "note": 5,
+        "texte": "Très satisfait de mon achat. Le véhicule correspond parfaitement à la description et était en excellent état lors de la livraison. Le professionnel a été accueillant, disponible et transparent tout au long de la vente. Les démarches administratives ont été rapides et bien expliquées. Je recommande ce garage pour son sérieux et son professionnalisme.\nJe reviendrai comme convenu pour changer les pneus fin juillet.\n\nBonne continuation 😃",
+        "langue": "fr",
+        "date": "2026-07-07",
+        "auteur": "Mélissa Champenois",
+        "auteur_lien": "https://www.google.com/maps/contrib/103873983747595364976/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2poUFNFUjVNR1pPTjNwNlRFOVphMDlhVUZGSWNWRRAB!2m1!1s0x12ade79a3de47bcd:0xbdc1066cfcc6e0aa"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-03",
+    "options": {
+      "delivery": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE — Garage et automobile à Puygouzon",
+    "meta_titre": "SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE à…",
+    "meta_description": "SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE, garage et automobile à Puygouzon : horaires d'ouverture, téléphone, adresse et itinéraire.",
+    "chapo": "SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE, garage et automobile au 42 Rue François Thermes, à Puygouzon. Ouvert tous les jours sauf le dimanche au relevé du 3 décembre 2026. Téléphone : 07 49 40 93 13. Note Google : 4,2 sur 5 pour 165 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Concessionnaire automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 3 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE",
+        "paragraphes": [
+          "Proposé : livraison.",
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 3 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 42 Rue François Thermes, 81990 Puygouzon.",
+          "Coordonnées GPS : 43.89563, 2.15627. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 07 49 40 93 13, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE",
+        "paragraphes": [
+          "Note de 4,2 sur 5 pour 165 avis Google au relevé du 3 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE ?",
+        "r": "Au relevé du 3 décembre 2026, SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 9 h à 12 h 30 et de 14 h à 18 h ; mardi : de 9 h à 12 h 30 et de 14 h à 18 h ; mercredi : de 9 h à 12 h 30 et de 14 h à 18 h ; jeudi : de 9 h à 12 h 30 et de 14 h à 18 h ; vendredi : de 9 h à 12 h et de 14 h à 18 h ; samedi : de 10 h à 16 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 3 décembre 2026, SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE ?",
+        "r": "SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE se trouve 42 Rue François Thermes, 81990 Puygouzon. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE ?",
+        "r": "Par téléphone au 07 49 40 93 13, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 3 décembre 2026) — livraison : oui."
+      },
+      {
+        "q": "SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-03"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-03"
+  }
+}
