@@ -1,5 +1,152 @@
 [
   {
+    "date": "2026-12-04T05:53:17.570Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJswKkOskWrxIRUkVGwm-XKIM",
+    "nom": "Garage automobile de cadirac",
+    "url": "/garages-automobile/foix/garage-automobile-de-cadirac/"
+  },
+  {
+    "date": "2026-12-04T05:53:17.517Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJubdvY2XL_kcRt6ggyu_EwRU",
+    "nom": "Gymnase Henri Normand",
+    "url": "/loisirs-sport-culture/limoges/gymnase-henri-normand/"
+  },
+  {
+    "date": "2026-12-04T05:53:17.464Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJNYzHdOovBEgRdeSxINkBZww",
+    "nom": "Roche Vendée Basket Club",
+    "url": "/loisirs-sport-culture/la-roche-sur-yon/roche-vendee-basket-club/"
+  },
+  {
+    "date": "2026-12-04T05:53:17.389Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJzXvkPZrnrRIRquDG_GwGwb0",
+    "nom": "SAS DILMI & AUTOMOBILES / SERVICE CARTE GRISE RAPIDE",
+    "url": "/garages-automobile/puygouzon/sas-dilmi-automobiles-service-carte-grise-rapide/"
+  },
+  {
+    "date": "2026-12-04T05:53:16.619Z",
+    "type": "retrait-410",
+    "id": "ChIJZxN-S7nByRIRZ-20AVW9nVw",
+    "nom": "ECLECTIQUE MARSEILLE",
+    "url": "/cafes-bars/marseille/eclectique-marseille/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-04T05:53:16.626Z",
+    "type": "retrait-410",
+    "id": "ChIJZzv8OSd-shIRViBqdB1auy0",
+    "nom": "Selarl Pharmacie de Druelle",
+    "url": "/pharmacies-opticiens/druelle-balsac/selarl-pharmacie-de-druelle/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-04T05:52:41.633Z",
+    "type": "backlink-absent",
+    "id": "ChIJP4R5o4OQyxIRpzsV8yVRfGc",
+    "nom": "La Jardinerie de Provence - Interflora",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-04T05:52:41.681Z",
+    "type": "backlink-absent",
+    "id": "ChIJfaEqGN-Z7kcRrcMv8OANDO4",
+    "nom": "Le Mustang",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-04T05:52:41.733Z",
+    "type": "backlink-absent",
+    "id": "ChIJo3Q_6n2L-EcRF5AmrgggaLI",
+    "nom": "Manoir de Chantemerle",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-04T05:52:41.805Z",
+    "type": "backlink-absent",
+    "id": "ChIJ2QPah97d5UcRH1rlKFqpsNU",
+    "nom": "Tabac Presse Librairie",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-04T05:52:41.877Z",
+    "type": "backlink-absent",
+    "id": "ChIJdb0SOUZw5kcRlr-ugIp0fZI",
+    "nom": "Tang Frères",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-04T05:52:42.667Z",
+    "type": "backlink-present",
+    "id": "ChIJx8jY8nepi0cR1JbEkyUlfSw",
+    "nom": "2G CARROSSERIE PEINTURE",
+    "url": "https://andpro.fr/vitrine-locale/garages-automobile/cognin/2g-carrosserie-peinture/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-04T05:52:42.826Z",
+    "type": "backlink-present",
+    "id": "ChIJ8841rJJvsxIRkISq6aDYcHw",
+    "nom": "Camping de SIRVENS",
+    "url": "https://andpro.fr/vitrine-locale/hebergement/mende/camping-de-sirvens/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-04T05:52:40.920Z",
+    "type": "publication",
+    "id": "ChIJfaEqGN-Z7kcRrcMv8OANDO4",
+    "nom": "Le Mustang",
+    "url": "/restaurants/troyes/le-mustang/",
+    "categorie": "restaurants",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-04T05:52:41.025Z",
+    "type": "publication",
+    "id": "ChIJo3Q_6n2L-EcRF5AmrgggaLI",
+    "nom": "Manoir de Chantemerle",
+    "url": "/hebergement/sainte-fortunade/manoir-de-chantemerle/",
+    "categorie": "hebergement",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-04T05:52:41.133Z",
+    "type": "publication",
+    "id": "ChIJdb0SOUZw5kcRlr-ugIp0fZI",
+    "nom": "Tang Frères",
+    "url": "/commerces-alimentation/paris/tang-freres-2/",
+    "categorie": "commerces-alimentation",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-04T05:52:41.224Z",
+    "type": "publication",
+    "id": "ChIJ2QPah97d5UcRH1rlKFqpsNU",
+    "nom": "Tabac Presse Librairie",
+    "url": "/loisirs-sport-culture/lisses/tabac-presse-librairie/",
+    "categorie": "loisirs-sport-culture",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-04T05:52:41.332Z",
+    "type": "publication",
+    "id": "ChIJP4R5o4OQyxIRpzsV8yVRfGc",
+    "nom": "La Jardinerie de Provence - Interflora",
+    "url": "/mode-equipement-maison/digne-les-bains/la-jardinerie-de-provence-interflora/",
+    "categorie": "mode-equipement-maison",
+    "source": "google-places"
+  },
+  {
     "date": "2026-12-03T04:53:25.000Z",
     "type": "suggestion-soumise",
     "id": "ChIJG1QNyj78CEgRTAzNEPFtHQU",
