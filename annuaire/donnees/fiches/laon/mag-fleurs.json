@@ -1,0 +1,279 @@
+{
+  "id": "ChIJ6QT1GEtL6EcRiIGs9izIId4",
+  "slug": "mag-fleurs",
+  "nom": "MAG FLEURS",
+  "categorie": "mode-equipement-maison",
+  "categorie_gmb": "Fleuriste",
+  "type_principal": "florist",
+  "types": [
+    "florist",
+    "store",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Laon",
+  "ville_slug": "laon",
+  "adresse": {
+    "rue": "47 Avenue Charles de Gaulle",
+    "code_postal": "02000",
+    "departement": "02",
+    "region": "Hauts-de-France",
+    "pays": "France",
+    "complete": "47 Av. Charles de Gaulle, 02000 Laon"
+  },
+  "telephone": "03 59 61 08 88",
+  "geo": {
+    "latitude": 49.56978910000001,
+    "longitude": 3.6403885999999996
+  },
+  "note": 4.2,
+  "avis": 106,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "18:30"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=16006294646094070152&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-05T14:15:35.769Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-05"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-05",
+    "publication": "2026-12-05",
+    "maj": "2026-12-05"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-05",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Je me rend chez ce fleuriste depuis un petit moment.\nJe prends toujours des bouquets pour les déposer au cimetière, qui tiennent assez longtemps pour des fleurs coupés, malgré les fortes chaleurs ainsi qu’en hiver.\nLes deux fleuristes que j’ai pu croiser ces derniers mois sont toujours très gentilles.",
+        "langue": "fr",
+        "date": "2026-08-02",
+        "auteur": "Clara JOVENIAUX",
+        "auteur_lien": "https://www.google.com/maps/contrib/111975559062774025731/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pKTldua3RNMDl2YWxSNlFVcFllazlTTmxsb2FYYxAB!2m1!1s0x47e84b4b18f504e9:0xde21c82cf6ac8188"
+      },
+      {
+        "note": 1,
+        "texte": "J’ai acheté des fleurs pour la fête des mères la veille le lendemain elle était déjà morte..\ntrès déçu et les personnes la dedans sont pas très aimable  et donne pas envie d’y aller !",
+        "langue": "fr",
+        "date": "2026-06-05",
+        "auteur": "Noopy Didi",
+        "auteur_lien": "https://www.google.com/maps/contrib/100607209182977649737/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4SFVUVTBUbmR1UkhJemJrc3hlR3haZWswd1NWRRAB!2m1!1s0x47e84b4b18f504e9:0xde21c82cf6ac8188"
+      },
+      {
+        "note": 2,
+        "texte": "Décevant ai acheté un bouquet pour l’offrir à ma grand mère celui ci montrait déjà des signe de faiblesse le dimanche soir soit 24h après et le mardi poubelle je suis étudiante et donc déçue d’avoir dépensé mes sous dans cette boutique pour rien",
+        "langue": "fr",
+        "date": "2025-12-24",
+        "auteur": "Juliette Dhermy-potez",
+        "auteur_lien": "https://www.google.com/maps/contrib/101759131513481849471/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCSVIwSkNUREZoU2xFdFZYSmZZa05aTm5SZmFGRRAB!2m1!1s0x47e84b4b18f504e9:0xde21c82cf6ac8188"
+      },
+      {
+        "note": 5,
+        "texte": "J'ai trouvé une infinie gentillesse et une réactivité et une volonté (commande tardive en fin de soirée,  un lundi...)pas simple... Mag fleurs à répondu présente...car il y a des moments de vie à ne surtout pas rater et ce bouquet est une vrai réussite pour ce jour spécial de confirmation. Je vous le recommande et encore merci pour ce partenariat de joie",
+        "langue": "fr",
+        "date": "2024-12-09",
+        "auteur": "Christ",
+        "auteur_lien": "https://www.google.com/maps/contrib/101994123066842552647/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUN2OHZMXzJnRRAB!2m1!1s0x47e84b4b18f504e9:0xde21c82cf6ac8188"
+      },
+      {
+        "note": 5,
+        "texte": "Un immense merci à Mag Fleurs pour la magnifique composition florale qui est venue orner un panneau decoratif pour un mariage. Le résultat était au delà de nos esperances (commande passée la veille pour le lendemain) et à un prix vraiment très raisonnable. Fleuriste sympathique et souriante, à l'écoute, force de proposition...Nous les recommandons chaleureusement !",
+        "langue": "fr",
+        "date": "2024-07-15",
+        "auteur": "Saliha Ghozal",
+        "auteur_lien": "https://www.google.com/maps/contrib/113201427898141054243/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURybE42blR3EAE!2m1!1s0x47e84b4b18f504e9:0xde21c82cf6ac8188"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-05",
+    "options": {
+      "delivery": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "MAG FLEURS — Mode et équipement de la maison à Laon",
+    "meta_titre": "MAG FLEURS à Laon : horaires, avis, téléphone",
+    "meta_description": "MAG FLEURS, mode et équipement de la maison à Laon : horaires d'ouverture, note Google 4,2/5 (106 avis), téléphone, adresse et itinéraire.",
+    "chapo": "MAG FLEURS est une mode et équipement de la maison au 47 Avenue Charles de Gaulle, à Laon. Ouvert sept jours sur sept au relevé du 5 décembre 2026. Téléphone : 03 59 61 08 88. Note Google : 4,2 sur 5 pour 106 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "MAG FLEURS en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Fleuriste », dans notre rubrique Mode et équipement de la maison.",
+          "D'après le relevé du 5 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de MAG FLEURS",
+        "paragraphes": [
+          "Proposé : livraison.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 5 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 47 Avenue Charles de Gaulle, 02000 Laon.",
+          "Coordonnées GPS : 49.56979, 3.64039. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter MAG FLEURS",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 59 61 08 88, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de MAG FLEURS",
+        "paragraphes": [
+          "Note de 4,2 sur 5 pour 106 avis Google au relevé du 5 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de MAG FLEURS ?",
+        "r": "Au relevé du 5 décembre 2026, MAG FLEURS était ouvert sept jours sur sept. Dans le détail — lundi : de 9 h à 20 h ; mardi : de 8 h à 20 h ; mercredi : de 8 h à 20 h ; jeudi : de 8 h à 20 h ; vendredi : de 8 h à 20 h ; samedi : de 8 h à 20 h ; dimanche : de 9 h à 18 h 30. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "MAG FLEURS est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, MAG FLEURS est ouvert de 9 h à 18 h 30 (horaires relevés le 5 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve MAG FLEURS ?",
+        "r": "MAG FLEURS se trouve 47 Av. Charles de Gaulle, 02000 Laon. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter MAG FLEURS ?",
+        "r": "Par téléphone au 03 59 61 08 88, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "MAG FLEURS propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 5 décembre 2026) — livraison : oui."
+      },
+      {
+        "q": "MAG FLEURS est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-05"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-05"
+  }
+}

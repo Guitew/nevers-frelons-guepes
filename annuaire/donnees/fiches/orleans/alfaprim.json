@@ -1,0 +1,283 @@
+{
+  "id": "ChIJU1xvZU_75EcRy2c_igXszBY",
+  "slug": "alfaprim",
+  "nom": "Alfaprim",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Supermarché",
+  "type_principal": "supermarket",
+  "types": [
+    "supermarket",
+    "grocery_store",
+    "food_store",
+    "food",
+    "point_of_interest",
+    "store",
+    "establishment"
+  ],
+  "ville": "Orléans",
+  "ville_slug": "orleans",
+  "adresse": {
+    "rue": "9 Avenue de la Marne",
+    "code_postal": "45000",
+    "departement": "45",
+    "region": "Centre-Val de Loire",
+    "pays": "France",
+    "complete": "9 Av. de la Marne, 45000 Orléans"
+  },
+  "telephone": "",
+  "geo": {
+    "latitude": 47.915176699999996,
+    "longitude": 1.9289059
+  },
+  "note": 3.9,
+  "avis": 564,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "13:00"
+        ],
+        [
+          "14:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "13:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=1642947472621791179&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-05T14:15:35.769Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-05"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-05",
+    "publication": "2026-12-05",
+    "maj": "2026-12-05"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-05",
+    "liste": [
+      {
+        "note": 4,
+        "texte": "De bon produits frais avec une boucherie halal.\nUn seul bémol, ils n’acceptent pas la carte restaurant pluxee",
+        "langue": "fr",
+        "date": "2026-11-07",
+        "auteur": "Ahmed Seddik",
+        "auteur_lien": "https://www.google.com/maps/contrib/102260002936146294451/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s5aVpqZDZlWGx3UWxkdlpHcFJkbnBCYWpWV1RWRRAB!2m1!1s0x47e4fb4f656f5c53:0x16ccec058a3f67cb"
+      },
+      {
+        "note": 4,
+        "texte": "Dans l'ensemble, ce magasin offre un large choix et se distingue par sa propreté. La caissière se montre amicale et engageante avec les clients. Néanmoins, un petit point négatif concerne le département des fruits et légumes : il arrive de trouver des produits frais bien présentés, mais également, à d'autres moments, des articles en quantité insuffisante ou en mauvais état, ce qui varie selon les jours. À part cela, les prix restent généralement abordables. En résumé, c'est une expérience positive.",
+        "langue": "fr",
+        "date": "2026-09-02",
+        "auteur": "Tatown",
+        "auteur_lien": "https://www.google.com/maps/contrib/115930407343706227000/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pkQ1lrbEpaVzVUTjI1VmRHZ3lXR0V5WlU1UlQzYxAB!2m1!1s0x47e4fb4f656f5c53:0x16ccec058a3f67cb"
+      },
+      {
+        "note": 1,
+        "texte": "Je suis passé Cet après-midi, si je pouvais mettre aucune étoile, je l’aurais fait du côté boucherie c’est n’importe quoi, pas de gants, le serveur me donnait la viande hachée avec ses mains qu’il touchait partout. La viande était noire avec une odeur désagréable. Je me suis dit que je vais quand même la cuire au final la viande est détestable. Un contrôle d’hygiène serait plutôt pas mal. Si vous voulez faire une intoxication alimentaire, allez-allez y",
+        "langue": "fr",
+        "date": "2026-07-16",
+        "auteur": "Anissa Terbadji",
+        "auteur_lien": "https://www.google.com/maps/contrib/106896819494313116006/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25jNU55MXBZVGN6TXkxS04yZHliWGxGUW1GaGVXYxAB!2m1!1s0x47e4fb4f656f5c53:0x16ccec058a3f67cb"
+      },
+      {
+        "note": 5,
+        "texte": "Cel fait des années que je me rends dans ce magasin, les responsables et les salariés sont très gentils, à l’écoute lorsqu’on leur demande un renseignement. Leurs fruits et légumes sont bons et très bien en terme de qualité/ prix par rapport aux autres enseignes ou primeurs. Lorsque je vois des commentaires négatifs je pense qu’ils n’ont jamais travaillé en tant que caissier ou autre car il faut voir aussi comment les clients considèrent les salariés dans ce type de magasin, que ce soit enseignes, épiceries ou autres. Je n’ai jamais rencontré de soucis avec les caissières ou autre salarié.\n\nMagasin de proximité, on y trouve tout ce qu’il faut à prix très correct, ils ont même élargis leur choix de produit et je trouve ça d’autant plus intéressant. Sachant qu’ils ont que des produits certifiés avs ou achahada ce qui est un plus pour ma part.\n\nJe ne peux que recommander cette épicerie que je fréquente maintenant depuis presque 10 ans.",
+        "langue": "fr",
+        "date": "2026-04-29",
+        "auteur": "Safiyyah UH",
+        "auteur_lien": "https://www.google.com/maps/contrib/103957365703332516610/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xoamNEZHFkelF5Wm1OdVJEWTJXRkpGWVZGQ1lVRRAB!2m1!1s0x47e4fb4f656f5c53:0x16ccec058a3f67cb"
+      },
+      {
+        "note": 1,
+        "texte": "J’ai payé 49€ pour 5 msemen, 700g de zlabia et 400g de baklawas.\nLe prix m’a paru très cher, mais bon, passons. Je précise qu’il s’agissait des tentes devant le magasin pendant le Ramadan.\n\nJe trouve que la qualité des produits ne vaut pas du tout son prix, surtout pour les msemen.\n\nÇa reste MON avis, je ne veux pas nuire à ce commerce mais je donne mon avis, s’il peut aider des gens.",
+        "langue": "fr",
+        "date": "2026-03-17",
+        "auteur": "Sarah L",
+        "auteur_lien": "https://www.google.com/maps/contrib/113911505984633057345/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xGcU1IZERXVk14UzB4WWNEbDVVVjlSTnpSbVpHYxAB!2m1!1s0x47e4fb4f656f5c53:0x16ccec058a3f67cb"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-05",
+    "options": {
+      "delivery": false,
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Alfaprim — Commerce d'alimentation à Orléans",
+    "meta_titre": "Alfaprim à Orléans : horaires, avis",
+    "meta_description": "Alfaprim, commerce d'alimentation à Orléans : horaires d'ouverture, note Google 3,9/5 (564 avis), adresse et itinéraire.",
+    "chapo": "Alfaprim exerce l'activité de commerce d'alimentation au 9 Avenue de la Marne, à Orléans. Ouvert sept jours sur sept au relevé du 5 décembre 2026. Note Google : 3,9 sur 5 pour 564 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Alfaprim en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Supermarché », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 5 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Alfaprim",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : livraison et toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 5 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 9 Avenue de la Marne, 45000 Orléans.",
+          "Coordonnées GPS : 47.91518, 1.92891. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Alfaprim",
+        "paragraphes": [
+          "Aucun numéro de téléphone n'est déclaré sur la fiche Google de l'établissement : le contact se fait sur place, aux horaires indiqués."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Alfaprim",
+        "paragraphes": [
+          "Note de 3,9 sur 5 pour 564 avis Google au relevé du 5 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Alfaprim ?",
+        "r": "Au relevé du 5 décembre 2026, Alfaprim était ouvert sept jours sur sept. Dans le détail — lundi : de 8 h à 20 h ; mardi : de 8 h à 20 h ; mercredi : de 8 h 30 à 20 h ; jeudi : de 8 h à 20 h ; vendredi : de 8 h à 13 h et de 14 h à 20 h ; samedi : de 8 h à 20 h ; dimanche : de 8 h à 13 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Alfaprim est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Alfaprim est ouvert de 8 h à 13 h (horaires relevés le 5 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Alfaprim ?",
+        "r": "Alfaprim se trouve 9 Av. de la Marne, 45000 Orléans. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Alfaprim propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 5 décembre 2026) — livraison : non."
+      },
+      {
+        "q": "Alfaprim est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-05"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-05"
+  }
+}

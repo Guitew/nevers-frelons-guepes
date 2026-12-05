@@ -1,0 +1,275 @@
+{
+  "id": "ChIJhWjs42s_yxIRq9x3UK2TEUw",
+  "slug": "l-entre-mondes",
+  "nom": "L’Entre-Mondes",
+  "categorie": "mode-equipement-maison",
+  "categorie_gmb": "Magasin de vêtements",
+  "type_principal": "clothing_store",
+  "types": [
+    "clothing_store",
+    "point_of_interest",
+    "store",
+    "establishment"
+  ],
+  "ville": "Gap",
+  "ville_slug": "gap",
+  "adresse": {
+    "rue": "42 Rue des Boutons d'Or",
+    "code_postal": "05000",
+    "departement": "05",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "pays": "France",
+    "complete": "42 Rue des Boutons d'Or, 05000 Gap"
+  },
+  "telephone": "07 63 70 56 03",
+  "geo": {
+    "latitude": 44.5475005,
+    "longitude": 6.0561004
+  },
+  "note": 4.3,
+  "avis": 57,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "14:30",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Places assises accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=5481324594075262123&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-05T14:15:35.769Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-05"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-05",
+    "publication": "2026-12-05",
+    "maj": "2026-12-05"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-05",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Bravo et un grand merci les filles pour le concept de vide grenier permanent, une idée géniale où tout le monde y trouve son compte, l'acheteur peut dénicher de rares pépites et le vendeur redonne une seconde vie à des objets qui dormaient dans les placards, le tout dans une super ambiance musicale.\nLes filles s'investissent pleinement pour satisfaire aux besoins de chacun et sont d'une rare sympathie de nos jours.\nJe leur souhaite plein de réussite et longue vie à leur vide grenier car elles le mérite très sincèrement.\nFélicitations, continuez les filles vous êtes au top 👍",
+        "langue": "fr",
+        "date": "2026-11-08",
+        "auteur": "Véronique Noyes",
+        "auteur_lien": "https://www.google.com/maps/contrib/116081278893050266302/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21sbWNrUjZNelZmYTFONGFWWXpVemcwYm1wSWJXYxAB!2m1!1s0x12cb3f6be3ec6885:0x4c1193ad5077dcab"
+      },
+      {
+        "note": 5,
+        "texte": "Plutôt sympa d'avoir un endroit où l'on peut acheter moins cher. C'est encore mieux d'acheter d'occasion pour donner une seconde vie à des objets qui peuvent encore servir de longues années.\nTrop cher ? Pas toujours vrai. Eh bien, il suffit dans ce cas d'aller dans une ressourcerie (la Petite Ourse, etc...).\nMais il y aura toujours des mécontents...\nContinuez ce concept, svp 😊",
+        "langue": "fr",
+        "date": "2026-11-06",
+        "auteur": "Philippe Sempere",
+        "auteur_lien": "https://www.google.com/maps/contrib/111489298568999667485/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pJelVYVlpUVlZ5V0hSQlVucFRTbHBEV25Wc1lsRRAB!2m1!1s0x12cb3f6be3ec6885:0x4c1193ad5077dcab"
+      },
+      {
+        "note": 4,
+        "texte": "Endroit très agréable,  les filles sont très sympathiques.\nDéposé sur dressing des vêtements,  chaussures,  sacs, tout s’est très bien vendu.\nA un prix qui correspond à du déjà utilisé,  ou neuf ou déjà mis.\nPour la location d’un dressing ou d’une étagère au mois, c'est très abordable.\nEt en plus, Ils prennent 30% sur ce que vous vendez.\nLa, vous déposez et vous laissez se vendre vos articles ou objets, ou meubles ......\nFranchement plus besoin de passer des heures à une brocante a attendre un client qui va vous faire baisser votre vente de 1euros à 20cts d'euros.\nPour certains commentaires lus.\nRéfléchissez, les personnes qui vendent ,  ne peuvent pas vendre tout comme un vide grenier non plus!!!!\nIls ont des frais......\nMais ...\nLe concepte est très bien .\nChacun y trouve son avantage.\nMoi, je suis très satisfaite autant en tant que vendeuse, qu’acheteuse.❤️",
+        "langue": "fr",
+        "date": "2026-08-24",
+        "auteur": "Chantal Peltier",
+        "auteur_lien": "https://www.google.com/maps/contrib/108662445574515670731/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCSVUyWjVXbWwwWTNoUVpWWkxOM1IxZGprelFrRRAB!2m1!1s0x12cb3f6be3ec6885:0x4c1193ad5077dcab"
+      },
+      {
+        "note": 4,
+        "texte": "le principe est top car en période hivernale, plus de vide-grenier ! Malheureusement, ce ne sont pas les mêmes tarifs qu'en vide-greniers. Les vendeurs ne sont pas présents donc aucun marchandage possible. La seule solution est de revenir voir si ça a baissé. C'est ce que je ferais pour 2 articles. Il n'empêche que c'est sympa car il y a de quoi faire. Bref, j'y reviendrais, en tout cas, en attendant la reprise des vide-greniers 😉.",
+        "langue": "fr",
+        "date": "2026-03-18",
+        "auteur": "Arwen BLOOM",
+        "auteur_lien": "https://www.google.com/maps/contrib/102578372503447943585/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25WRlVqRndiek5XU0ZJelJGOTNUSEpxY3podFdWRRAB!2m1!1s0x12cb3f6be3ec6885:0x4c1193ad5077dcab"
+      },
+      {
+        "note": 5,
+        "texte": "Très bon vide grenier permanent, très grand, j'y fais toujours de belles trouvailles et c'est tjrs très varié, ça convient à tous les gouts. Je recommande à 100% en plus les vendeuses sont très sympathiques",
+        "langue": "fr",
+        "date": "2026-03-14",
+        "auteur": "Baptiste AdR",
+        "auteur_lien": "https://www.google.com/maps/contrib/109086207364024239437/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2treFVVcDNSVlpTUzNWS2VIQTRXVFpwUVhCdlNVRRAB!2m1!1s0x12cb3f6be3ec6885:0x4c1193ad5077dcab"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-05",
+    "options": {
+      "delivery": false,
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "L’Entre-Mondes — Mode et équipement de la maison à Gap",
+    "meta_titre": "L’Entre-Mondes à Gap : horaires, avis, téléphone",
+    "meta_description": "L’Entre-Mondes, mode et équipement de la maison à Gap : horaires d'ouverture, note Google 4,3/5 (57 avis), téléphone, adresse et itinéraire.",
+    "chapo": "L’Entre-Mondes est une mode et équipement de la maison au 42 Rue des Boutons d'Or, à Gap. Ouvert tous les jours sauf le dimanche au relevé du 5 décembre 2026. Téléphone : 07 63 70 56 03. Note Google : 4,3 sur 5 pour 57 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "L’Entre-Mondes en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Magasin de vêtements », dans notre rubrique Mode et équipement de la maison.",
+          "D'après le relevé du 5 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de L’Entre-Mondes",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : livraison et toilettes.",
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 5 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 42 Rue des Boutons d'Or, 05000 Gap.",
+          "Coordonnées GPS : 44.54750, 6.05610. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter L’Entre-Mondes",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 07 63 70 56 03, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de L’Entre-Mondes",
+        "paragraphes": [
+          "Note de 4,3 sur 5 pour 57 avis Google au relevé du 5 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de L’Entre-Mondes ?",
+        "r": "Au relevé du 5 décembre 2026, L’Entre-Mondes était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 14 h 30 à 18 h 30 ; mardi : de 10 h à 18 h 30 ; mercredi : de 10 h à 18 h 30 ; jeudi : de 10 h à 18 h 30 ; vendredi : de 10 h à 18 h 30 ; samedi : de 10 h à 18 h 30 ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "L’Entre-Mondes est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 5 décembre 2026, L’Entre-Mondes est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve L’Entre-Mondes ?",
+        "r": "L’Entre-Mondes se trouve 42 Rue des Boutons d'Or, 05000 Gap. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter L’Entre-Mondes ?",
+        "r": "Par téléphone au 07 63 70 56 03, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "L’Entre-Mondes propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 5 décembre 2026) — livraison : non."
+      },
+      {
+        "q": "L’Entre-Mondes est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-05"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-05"
+  }
+}

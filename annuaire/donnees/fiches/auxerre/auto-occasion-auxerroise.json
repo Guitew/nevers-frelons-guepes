@@ -27,7 +27,7 @@
     "longitude": 3.5931271999999996
   },
   "note": 4.9,
-  "avis": 58,
+  "avis": 60,
   "horaires": [
     {
       "jour": 0,
@@ -99,15 +99,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=10811258139279615644&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/garages-automobile/auxerre/auto-occasion-auxerroise/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-11-14T12:07:15.447Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-05T14:15:35.769Z",
+    "derniere_detection": "2026-12-05T14:15:35.769Z",
+    "derniere_verification": "2026-12-05T14:15:35.769Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/garages-automobile/auxerre/auto-occasion-auxerroise/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -119,7 +119,7 @@
   "dates": {
     "collecte": "2026-11-14",
     "publication": "2026-11-14",
-    "maj": "2026-11-15"
+    "maj": "2026-12-05"
   },
   "source": "google-places",
   "avis_detail": {
@@ -236,13 +236,13 @@
   },
   "statut_google": "OPERATIONAL",
   "audience": {
-    "clics": 37,
-    "impressions": 1202,
+    "clics": 42,
+    "impressions": 1344,
     "position": 3.3,
     "fenetreJours": 90,
-    "clicsRecents": 37,
+    "clicsRecents": 42,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-04"
+    "date": "2026-12-05"
   }
 }

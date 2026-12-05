@@ -1,0 +1,267 @@
+{
+  "id": "ChIJJ6_86VnfDkgRaKFyphP3XGY",
+  "slug": "afg-automobiles",
+  "nom": "AFG AUTOMOBILES",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_repair",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Noyal-Châtillon-sur-Seiche",
+  "ville_slug": "noyal-chatillon-sur-seiche",
+  "adresse": {
+    "rue": "17 La Bintinais",
+    "code_postal": "35230",
+    "departement": "35",
+    "region": "Bretagne",
+    "pays": "France",
+    "complete": "17 La Bintinais, 35230 Noyal-Châtillon-sur-Seiche"
+  },
+  "telephone": "02 21 07 42 08",
+  "geo": {
+    "latitude": 48.0763015,
+    "longitude": -1.6641407000000001
+  },
+  "note": 4.5,
+  "avis": 113,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=7376041953494999400&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-05T14:15:35.769Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-05"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-05",
+    "publication": "2026-12-05",
+    "maj": "2026-12-05"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-05",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Très bonne expérience avec le garage AFG et en particulier avec Zarif, ma voiture a été réparée rapidement, avec un très bon rapport qualité/prix. Je recommande !",
+        "langue": "fr",
+        "date": "2026-08-25",
+        "auteur": "Eva Potin",
+        "auteur_lien": "https://www.google.com/maps/contrib/105199633086677231611/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2poMmNXbExSblJzUVVSTVpHRm9URTF6ZFc0eWMzYxAB!2m1!1s0x480edf59e9fcaf27:0x665cf713a672a168"
+      },
+      {
+        "note": 5,
+        "texte": "Je fais réviser voire réparer les 9 véhicules de l’entreprise avec Zarif depuis des années. Zarif est très professionnel ! Réactif, flexible et sérieux ! Merci à lui et toute son équipe",
+        "langue": "fr",
+        "date": "2026-07-25",
+        "auteur": "Pascale Belgnaoui",
+        "auteur_lien": "https://www.google.com/maps/contrib/104777122256174068190/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT214RU5Hc3RWRmxyYmpKSVVUZEhXR3hMU1ZkU2NGRRAB!2m1!1s0x480edf59e9fcaf27:0x665cf713a672a168"
+      },
+      {
+        "note": 1,
+        "texte": "Propriétaire d’un van VW, j’ai demandé un devis pour le remplacement du collecteur d’échappement. Le devis m’a été facturé, mais la personne m’a ensuite fait venir à quatre reprises. À chaque fois, elle m’a dit qu’elle allait me rappeler, mais je n’ai jamais reçu d’appel.\n\nJe trouve ce manque de suivi peu professionnel, surtout après avoir payé le devis. Cela m’a fait perdre beaucoup de temps. Expérience très décevante.",
+        "langue": "fr",
+        "date": "2026-07-07",
+        "auteur": "Alvaro MALDONADO",
+        "auteur_lien": "https://www.google.com/maps/contrib/103849395556070032618/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pkWlZuWnVOa3hHT0ROdmRuTmpjMTk1TjJzeFgwRRAB!2m1!1s0x480edf59e9fcaf27:0x665cf713a672a168"
+      },
+      {
+        "note": 5,
+        "texte": "Excellent garage, honnête et professionnel.\nUn mécanicien de confiance avec un très bon rapport qualité-prix. Le diagnostic est transparent et le travail est bien fait, sans chercher à vous facturer des réparations inutiles. Je recommande vivement cet établissement, vous pouvez y aller les yeux fermés !",
+        "langue": "fr",
+        "date": "2026-06-06",
+        "auteur": "Mohamed Guirreh",
+        "auteur_lien": "https://www.google.com/maps/contrib/107459414141201175640/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xoMVNXdENkWEV4Wkc5UFRXZHVVR1pyUTNkUlYyYxAB!2m1!1s0x480edf59e9fcaf27:0x665cf713a672a168"
+      },
+      {
+        "note": 3,
+        "texte": "La panne a été vite détectée et réparée. Par contre il a fallu y retourner puisque la clim ne fonctionnait plus et j'ai récupéré la voiture avec la portière arrière complètement rayée. En résumé, le mécanicien est efficace et propose un prix raisonnable. Par contre on peut attendre un peu d'amélioration sur le soin et sur les contrôles avant de rendre le véhicule",
+        "langue": "fr",
+        "date": "2026-06-01",
+        "auteur": "Anne PAYEN",
+        "auteur_lien": "https://www.google.com/maps/contrib/110733862375296451019/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pZNVdreEVObXg2T1ZscmMxVjRkRmN4WDFGNGEzYxAB!2m1!1s0x480edf59e9fcaf27:0x665cf713a672a168"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-05",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "AFG AUTOMOBILES — Garage et automobile à Noyal-Châtillon-sur-Seiche",
+    "meta_titre": "AFG AUTOMOBILES : horaires, avis, téléphone",
+    "meta_description": "AFG AUTOMOBILES, garage et automobile à Noyal-Châtillon-sur-Seiche : horaires d'ouverture, note Google 4,5/5 (113 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente AFG AUTOMOBILES, un garage et automobile au 17 La Bintinais, à Noyal-Châtillon-sur-Seiche. Ouvert tous les jours sauf le dimanche au relevé du 5 décembre 2026. Téléphone : 02 21 07 42 08. Note Google : 4,5 sur 5 pour 113 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "AFG AUTOMOBILES en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 5 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de AFG AUTOMOBILES",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 5 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 17 La Bintinais, 35230 Noyal-Châtillon-sur-Seiche.",
+          "Coordonnées GPS : 48.07630, -1.66414. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter AFG AUTOMOBILES",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 21 07 42 08, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de AFG AUTOMOBILES",
+        "paragraphes": [
+          "Note de 4,5 sur 5 pour 113 avis Google au relevé du 5 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de AFG AUTOMOBILES ?",
+        "r": "Au relevé du 5 décembre 2026, AFG AUTOMOBILES était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 9 h à 19 h 30 ; mardi : de 9 h à 19 h 30 ; mercredi : de 9 h à 19 h 30 ; jeudi : de 9 h à 19 h 30 ; vendredi : de 9 h à 19 h 30 ; samedi : de 9 h à 19 h 30 ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "AFG AUTOMOBILES est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 5 décembre 2026, AFG AUTOMOBILES est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve AFG AUTOMOBILES ?",
+        "r": "AFG AUTOMOBILES se trouve 17 La Bintinais, 35230 Noyal-Châtillon-sur-Seiche. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter AFG AUTOMOBILES ?",
+        "r": "Par téléphone au 02 21 07 42 08, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "AFG AUTOMOBILES est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-05"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-05"
+  }
+}
