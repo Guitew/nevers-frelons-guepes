@@ -1,0 +1,292 @@
+{
+  "id": "ChIJ607rbeFh7UcRN8b6htDNbq0",
+  "slug": "garage-alis-auto",
+  "nom": "Garage ALIS AUTO",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_dealer",
+    "car_repair",
+    "store",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Saint-Apollinaire",
+  "ville_slug": "saint-apollinaire",
+  "adresse": {
+    "rue": "20 Rue de la Redoute",
+    "code_postal": "21850",
+    "departement": "21",
+    "region": "Bourgogne-Franche-Comté",
+    "pays": "France",
+    "complete": "20 Rue de la Redoute, 21850 Saint-Apollinaire"
+  },
+  "telephone": "07 83 11 26 52",
+  "geo": {
+    "latitude": 47.339835799999996,
+    "longitude": 5.0768969
+  },
+  "note": 4.8,
+  "avis": 407,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "13:45",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "13:45",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "13:45",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "13:45",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "13:45",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "17:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=12497152311501178423&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-06T14:20:18.463Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-06"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-06",
+    "publication": "2026-12-06",
+    "maj": "2026-12-06"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-06",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Contacté ce matin pour une panne de vitre arrière, j'ai obtenu un rendez-vous l'après-midi même.\nTrès réactif. Et tarif très correct. Je recommande. Je suis déjà venue et je reviendrai.",
+        "langue": "fr",
+        "date": "2026-11-14",
+        "auteur": "Justine Lala",
+        "auteur_lien": "https://www.google.com/maps/contrib/116450829921757465547/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT214eWQyaGlSbFJxUVhNMVJUTjRSM0Z5Tm5abVNuYxAB!2m1!1s0x47ed61e16deb4eeb:0xad6ecdd086fac637"
+      },
+      {
+        "note": 5,
+        "texte": "Gérant au top, très accueillant, humain et à l’écoute !\nRéparation de ma Citroën C4 Cactus de 2019, moteur diesel 1.5 HDi, suite à la rupture de la chaîne d’arbre à cames. Depuis, aucun problème, tout fonctionne parfaitement !\nPrix très corrects et travail sérieux.\nMerci Alis Auto !\nJe recommande vivement !",
+        "langue": "fr",
+        "date": "2026-11-07",
+        "auteur": "antonios gemayel",
+        "auteur_lien": "https://www.google.com/maps/contrib/102622378059741934481/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KV1pFSlVlR2RzZFdKU1RIaGxka1ZOUzNSVWVYYxAB!2m1!1s0x47ed61e16deb4eeb:0xad6ecdd086fac637"
+      },
+      {
+        "note": 5,
+        "texte": "Garage exceptionnel ! Je recommande à 100 % ! J’y ai même acheté une voiture et tout s’est parfaitement passé. Une personne très gentille, honnête, de bonne foi, toujours disponible et de très bon conseil. Très compétent, réactif et rapide dans les réparations. Un vrai professionnel passionné et sérieux, à qui on peut faire confiance les yeux fermés !",
+        "langue": "fr",
+        "date": "2026-10-29",
+        "auteur": "Tia Gemayel",
+        "auteur_lien": "https://www.google.com/maps/contrib/110208383333503849369/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21sUGR6WkZSMHMzTmxOYU0yTXpNVk5zUXpZdE0zYxAB!2m1!1s0x47ed61e16deb4eeb:0xad6ecdd086fac637"
+      },
+      {
+        "note": 5,
+        "texte": "Un garagiste honnête ! Et accessible en terme de budget. Ultra rapide en prise en charge du véhicule en 24h problème réglé. Un SAV au top ! Je recommande ce garage.",
+        "langue": "fr",
+        "date": "2026-09-08",
+        "auteur": "Flavie Gras-Poix",
+        "auteur_lien": "https://www.google.com/maps/contrib/106272285320385932922/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s5Q1dqZHhha2hDUjFSVWREQkNVMWhFYkhkdVFVRRAB!2m1!1s0x47ed61e16deb4eeb:0xad6ecdd086fac637"
+      },
+      {
+        "note": 5,
+        "texte": "Merci à Alis Auto pour le dépannage rapide et en urgence de mon véhicule, ils ont été très efficace et a l'écoute concernant le problème sur mon véhicule. Ils ont su trouvé rapidement la solution et ont bien tout expliqué. Je vous recommande ce garage !",
+        "langue": "fr",
+        "date": "2026-08-29",
+        "auteur": "Vincent",
+        "auteur_lien": "https://www.google.com/maps/contrib/112058795921042432925/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pkQ2VGZEtOVGRPTjFWU1QyWldaME5qUmxkdlMyYxAB!2m1!1s0x47ed61e16deb4eeb:0xad6ecdd086fac637"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-06",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Garage ALIS AUTO — Garage et automobile à Saint-Apollinaire",
+    "meta_titre": "Garage ALIS AUTO à Saint-Apollinaire : horaires, avis",
+    "meta_description": "Garage ALIS AUTO, garage et automobile à Saint-Apollinaire : horaires d'ouverture, note Google 4,8/5 (407 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Garage ALIS AUTO est un garage et automobile au 20 Rue de la Redoute, à Saint-Apollinaire. Ouvert tous les jours sauf le dimanche au relevé du 6 décembre 2026. Téléphone : 07 83 11 26 52. Note Google : 4,8 sur 5 pour 407 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Garage ALIS AUTO en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 6 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Garage ALIS AUTO",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 6 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 20 Rue de la Redoute, 21850 Saint-Apollinaire.",
+          "Coordonnées GPS : 47.33984, 5.07690. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Garage ALIS AUTO",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 07 83 11 26 52, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Garage ALIS AUTO",
+        "paragraphes": [
+          "Note de 4,8 sur 5 pour 407 avis Google au relevé du 6 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Garage ALIS AUTO ?",
+        "r": "Au relevé du 6 décembre 2026, Garage ALIS AUTO était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 9 h à 12 h et de 13 h 45 à 19 h 30 ; mardi : de 9 h à 12 h et de 13 h 45 à 19 h 30 ; mercredi : de 9 h à 12 h et de 13 h 45 à 19 h 30 ; jeudi : de 9 h à 12 h et de 13 h 45 à 19 h 30 ; vendredi : de 9 h à 12 h et de 13 h 45 à 19 h 30 ; samedi : de 9 h à 17 h 30 ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Garage ALIS AUTO est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 6 décembre 2026, Garage ALIS AUTO est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Garage ALIS AUTO ?",
+        "r": "Garage ALIS AUTO se trouve 20 Rue de la Redoute, 21850 Saint-Apollinaire. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Garage ALIS AUTO ?",
+        "r": "Par téléphone au 07 83 11 26 52, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Garage ALIS AUTO est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-06"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-06"
+  }
+}

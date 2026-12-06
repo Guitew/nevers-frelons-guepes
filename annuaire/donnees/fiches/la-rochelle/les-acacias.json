@@ -1,0 +1,300 @@
+{
+  "id": "ChIJaV-a1jRSAUgRYJvdsVOuTYs",
+  "slug": "les-acacias",
+  "nom": "Les Acacias",
+  "categorie": "cafes-bars",
+  "categorie_gmb": "Bar",
+  "type_principal": "bar",
+  "types": [
+    "bar",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "La Rochelle",
+  "ville_slug": "la-rochelle",
+  "adresse": {
+    "rue": "145 Rue Emile Normandin",
+    "code_postal": "17000",
+    "departement": "17",
+    "region": "Nouvelle-Aquitaine",
+    "pays": "France",
+    "complete": "145 Rue Emile Normandin, 17000 La Rochelle"
+  },
+  "telephone": "05 46 45 30 03",
+  "geo": {
+    "latitude": 46.143548599999995,
+    "longitude": -1.1413914
+  },
+  "note": 3.9,
+  "avis": 159,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "21:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "21:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "21:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=10037870818968312672&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-06T14:20:18.463Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-06"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-06",
+    "publication": "2026-12-06",
+    "maj": "2026-12-06"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-06",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Une belle équipe sympa qui donne envie de venir tous les jours.\nOn se sent comme à la maison aux acacias.\nL'équipe est la même depuis plus de 6 mois c'est tellement agréable de voir les mêmes têtes.\nIci c'est la joie et la bonne humeur, n'hésitez pas à vous arrêter boire un verre.",
+        "langue": "fr",
+        "date": "2026-11-21",
+        "auteur": "Eldi Mara",
+        "auteur_lien": "https://www.google.com/maps/contrib/110380585161748753492/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xaYU5FbHFORGgyVlRabU16QXdSSEJTTTFwRWFFRRAB!2m1!1s0x48015234d69a5f69:0x8b4dae53b1dd9b60"
+      },
+      {
+        "note": 1,
+        "texte": "Quatre jeux à gratter avec gains, 2 euros manquants en rendu de monnaie. Les tickets se retrouvent vite à la poubelle sauf un qui comblera le trou de la caisse du jour. A lire un précédent commentaire, c'est fréquent de voler les clients. Ambiance et service ne peut être que médiocres",
+        "langue": "fr",
+        "date": "2026-09-01",
+        "auteur": "Mas “NoemieMas” Noem",
+        "auteur_lien": "https://www.google.com/maps/contrib/100333192608586964605/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25NeFJsbFhMWEpmU1VoUVF6UkxkRGRQVHpJMWRVRRAB!2m1!1s0x48015234d69a5f69:0x8b4dae53b1dd9b60"
+      },
+      {
+        "note": 5,
+        "texte": "Personnels toujours souriant et avenant je suis une nouvelle arrivante j aime beaucoup venir boire un verre et chercher mes cigarettes merci a vous tous",
+        "langue": "fr",
+        "date": "2026-09-01",
+        "auteur": "Virginie Debant",
+        "auteur_lien": "https://www.google.com/maps/contrib/117426951528291516121/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21oeVNscHpWMnBpYlhrMWR6aEVaMkp5UTNKSmVHYxAB!2m1!1s0x48015234d69a5f69:0x8b4dae53b1dd9b60"
+      },
+      {
+        "note": 5,
+        "texte": "Bonjour , ma femme est venue ce dimanche acheté des recharges de cigarette électronique met malheureusement pas les bonnes. On est revenue ce mardi et ce jeune homme m'a très bien conseiller sur une cigarette électronique  avec les bonnes recharges je suis très satisfaite.  Jeune homme très souriant et qui a prit le temps de m'expliqué . Je recommande 5étoiles . On n'y a pas manger met on essayeras , Est ce que font ils les pizza à emporter ??",
+        "langue": "fr",
+        "date": "2025-10-01",
+        "auteur": "Thomas Mes",
+        "auteur_lien": "https://www.google.com/maps/contrib/100925112098361736227/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pOS2VUVmlVamRUVDFaS2RrNXJUbUpNVEZobWJrRRAB!2m1!1s0x48015234d69a5f69:0x8b4dae53b1dd9b60"
+      },
+      {
+        "note": 5,
+        "texte": "Bar tabac qui fait des pizza ! Ils sont pas pizzaiolo mais les pizza sont pas mauvaises, manque de tomate mais elles sont pas mal, c'est pas les meilleures du monde mais j'ai passé un bon moment.",
+        "langue": "fr",
+        "date": "2024-12-08",
+        "auteur": "Thunder Aero",
+        "auteur_lien": "https://www.google.com/maps/contrib/111829182262084962885/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUN2M1BpNndnRRAB!2m1!1s0x48015234d69a5f69:0x8b4dae53b1dd9b60"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-06",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "dineIn": true,
+      "delivery": false,
+      "curbsidePickup": false,
+      "reservable": false,
+      "servesBeer": true,
+      "servesWine": true,
+      "servesCocktails": true,
+      "goodForChildren": true,
+      "goodForGroups": true,
+      "goodForWatchingSports": true,
+      "liveMusic": false,
+      "allowsDogs": true,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Les Acacias — Café ou bar à La Rochelle",
+    "meta_titre": "Les Acacias à La Rochelle : horaires, avis, téléphone",
+    "meta_description": "Les Acacias, café ou bar à La Rochelle : horaires d'ouverture, note Google 3,9/5 (159 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Les Acacias, café ou bar au 145 Rue Emile Normandin, à La Rochelle. Ouvert tous les jours sauf le jeudi au relevé du 6 décembre 2026. Téléphone : 05 46 45 30 03. Note Google : 3,9 sur 5 pour 159 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Les Acacias en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Bar », dans notre rubrique Café ou bar.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 6 décembre 2026, l'établissement est ouvert tous les jours sauf le jeudi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Les Acacias",
+        "paragraphes": [
+          "Proposé : sur place, bière, vin, cocktails, adapté aux enfants, adapté aux groupes, retransmissions sportives, chiens acceptés et toilettes.",
+          "Non proposé selon la fiche Google : livraison, retrait en voiture, réservation possible et musique live.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 6 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 145 Rue Emile Normandin, 17000 La Rochelle.",
+          "Coordonnées GPS : 46.14355, -1.14139. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Les Acacias",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 05 46 45 30 03, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Les Acacias",
+        "paragraphes": [
+          "Note de 3,9 sur 5 pour 159 avis Google au relevé du 6 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Les Acacias ?",
+        "r": "Au relevé du 6 décembre 2026, Les Acacias était ouvert tous les jours sauf le jeudi. Dans le détail — lundi : de 7 h à 20 h ; mardi : de 7 h à 20 h ; mercredi : de 7 h à 20 h ; jeudi : fermé ; vendredi : de 7 h à 21 h 30 ; samedi : de 7 h à 21 h 30 ; dimanche : de 8 h à 21 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Les Acacias est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Les Acacias est ouvert de 8 h à 21 h (horaires relevés le 6 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Les Acacias ?",
+        "r": "Les Acacias se trouve 145 Rue Emile Normandin, 17000 La Rochelle. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Les Acacias ?",
+        "r": "Par téléphone au 05 46 45 30 03, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez Les Acacias ?",
+        "r": "La fiche Google de Les Acacias indique que la réservation n'est pas proposée."
+      },
+      {
+        "q": "Les Acacias propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 6 décembre 2026) — livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de Les Acacias ?",
+        "r": "Google classe Les Acacias au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "Les Acacias est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-06"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-06"
+  }
+}

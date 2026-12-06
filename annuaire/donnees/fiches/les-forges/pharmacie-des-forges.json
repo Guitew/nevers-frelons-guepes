@@ -1,0 +1,298 @@
+{
+  "id": "ChIJK7haYFMKk0cRzioECBNOHB4",
+  "slug": "pharmacie-des-forges",
+  "nom": "Pharmacie Des Forges",
+  "categorie": "pharmacies-opticiens",
+  "categorie_gmb": "Pharmacie",
+  "type_principal": "pharmacy",
+  "types": [
+    "pharmacy",
+    "health_food_store",
+    "shoe_store",
+    "veterinary_care",
+    "food_store",
+    "pet_care",
+    "health",
+    "food",
+    "point_of_interest",
+    "store",
+    "establishment"
+  ],
+  "ville": "Les Forges",
+  "ville_slug": "les-forges",
+  "adresse": {
+    "rue": "13 ter Rue du 8 Mai",
+    "code_postal": "88390",
+    "departement": "88",
+    "region": "Grand Est",
+    "pays": "France",
+    "complete": "13 ter Rue du 8 Mai, 88390 Les Forges"
+  },
+  "telephone": "03 29 82 41 14",
+  "geo": {
+    "latitude": 48.1763,
+    "longitude": 6.3923385999999995
+  },
+  "note": 4.8,
+  "avis": 44,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:15"
+        ],
+        [
+          "14:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:15"
+        ],
+        [
+          "14:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:15"
+        ],
+        [
+          "14:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:15"
+        ],
+        [
+          "14:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:15"
+        ],
+        [
+          "14:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=2169694964131572430&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-06T14:20:18.463Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-06"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-06",
+    "publication": "2026-12-06",
+    "maj": "2026-12-06"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-06",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Personne très  agréable. Commandé un produit important pour ma chatte la veille arrivera demain.",
+        "langue": "fr",
+        "date": "2026-11-28",
+        "auteur": "Agnes Gareau",
+        "auteur_lien": "https://www.google.com/maps/contrib/103458894825117083012/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tRNWMwaFpWbkpDY2pGWFVVcFVXbGRpVUU1NVRtYxAB!2m1!1s0x47930a53605ab82b:0x1e1c4e1308042ace"
+      },
+      {
+        "note": 5,
+        "texte": "Personnel très à l écoute, sympathique et professionnel.\nIci aucun jugement, mais accueil bienveillant.\nMerci à l équipe.",
+        "langue": "fr",
+        "date": "2023-07-21",
+        "auteur": "Anne Pierre",
+        "auteur_lien": "https://www.google.com/maps/contrib/109271469376803287969/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURKOWF5d2t3RRAB!2m1!1s0x47930a53605ab82b:0x1e1c4e1308042ace"
+      },
+      {
+        "note": 5,
+        "texte": "Super sympa. Disponible et à l’écoute des patients. Cela faisait longtemps que je n’avais pas vu une pharmacienne aussi attentionnée. Un grand merci.",
+        "langue": "fr",
+        "date": "2023-07-19",
+        "auteur": "Philippe HAREUX",
+        "auteur_lien": "https://www.google.com/maps/contrib/110441670272214566242/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURKcWJPMWNnEAE!2m1!1s0x47930a53605ab82b:0x1e1c4e1308042ace"
+      },
+      {
+        "note": 5,
+        "texte": "Le pharmacien et le personnel sont toujours accueillant et de bon conseil malgré la période très intense actuelle. Rapidité ET convivialité donc me convient complètement. Nouvel aménagement de la pharmacie pour que l'activité des tests n'encombre plus les autres activités. C est vraiment un plus en tant que cliente habituelle. Merci pour vos sourires et bon courage à tous",
+        "langue": "fr",
+        "date": "2022-01-30",
+        "auteur": "Audrey Tonnerieux",
+        "auteur_lien": "https://www.google.com/maps/contrib/110464098687633153850/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURtX3NmcjBRRRAB!2m1!1s0x47930a53605ab82b:0x1e1c4e1308042ace"
+      },
+      {
+        "note": 5,
+        "texte": "J'ai un traitement qui m'oblige à me rendre à la pharmacie tous les mois. A chaque fois je suis servis par une pharmacienne souriante et polie. Et c'est très bien d'avoir une pharmacie à proximité pour les habitants du village.",
+        "langue": "fr",
+        "date": "2019-11-15",
+        "auteur": "Leonnis Venom",
+        "auteur_lien": "https://www.google.com/maps/contrib/113387335919952133237/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUQwcmNuSzNRRRAB!2m1!1s0x47930a53605ab82b:0x1e1c4e1308042ace"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-06",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Pharmacie Des Forges — Pharmacie ou opticien à Les Forges",
+    "meta_titre": "Pharmacie Des Forges à Les Forges : horaires, avis",
+    "meta_description": "Pharmacie Des Forges, pharmacie ou opticien à Les Forges : horaires d'ouverture, note Google 4,8/5 (44 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Pharmacie Des Forges exerce l'activité de pharmacie ou opticien au 13 ter Rue du 8 Mai, à Les Forges. Ouvert tous les jours sauf le dimanche au relevé du 6 décembre 2026. Téléphone : 03 29 82 41 14. Note Google : 4,8 sur 5 pour 44 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Pharmacie Des Forges en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Pharmacie », dans notre rubrique Pharmacie ou opticien.",
+          "D'après le relevé du 6 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Pharmacie Des Forges",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 6 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 13 ter Rue du 8 Mai, 88390 Les Forges.",
+          "Coordonnées GPS : 48.17630, 6.39234. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Pharmacie Des Forges",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 29 82 41 14, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Pharmacie Des Forges",
+        "paragraphes": [
+          "Note de 4,8 sur 5 pour 44 avis Google au relevé du 6 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Pharmacie Des Forges ?",
+        "r": "Au relevé du 6 décembre 2026, Pharmacie Des Forges était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 8 h 30 à 12 h 15 et de 14 h à 19 h 30 ; mardi : de 8 h 30 à 12 h 15 et de 14 h à 19 h 30 ; mercredi : de 8 h 30 à 12 h 15 et de 14 h à 19 h 30 ; jeudi : de 8 h 30 à 12 h 15 et de 14 h à 19 h 30 ; vendredi : de 8 h 30 à 12 h 15 et de 14 h à 19 h 30 ; samedi : de 8 h 30 à 12 h et de 14 h à 18 h 30 ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Pharmacie Des Forges est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 6 décembre 2026, Pharmacie Des Forges est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Pharmacie Des Forges ?",
+        "r": "Pharmacie Des Forges se trouve 13 ter Rue du 8 Mai, 88390 Les Forges. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Pharmacie Des Forges ?",
+        "r": "Par téléphone au 03 29 82 41 14, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Pharmacie Des Forges est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-06"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-06"
+  }
+}
