@@ -39,7 +39,7 @@
     "longitude": 5.760692499999999
   },
   "note": 4.1,
-  "avis": 847,
+  "avis": 869,
   "horaires": [
     {
       "jour": 0,
@@ -118,15 +118,15 @@
     "Places assises accessibles en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=14922459266290913447&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://lanoisette.fr/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
+    "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-11-15T12:41:36.283Z",
-    "echecs": 1,
-    "url_detectee": null
+    "derniere_verification": "2026-12-07T16:53:56.940Z",
+    "echecs": 2,
+    "url_detectee": "https://lanoisette.fr/"
   },
   "suggestion": {
     "etat": "en-attente",
@@ -138,7 +138,7 @@
   "dates": {
     "collecte": "2026-11-15",
     "publication": "2026-11-15",
-    "maj": "2026-11-15"
+    "maj": "2026-12-07"
   },
   "source": "google-places",
   "avis_detail": {
@@ -304,6 +304,6 @@
     "clicsRecents": 1,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   }
 }

@@ -1,0 +1,288 @@
+{
+  "id": "ChIJl3Re7ba7rhIREKOGNrgp2Aw",
+  "slug": "eden-market",
+  "nom": "Eden Market",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Supermarché",
+  "type_principal": "supermarket",
+  "types": [
+    "supermarket",
+    "discount_store",
+    "grocery_store",
+    "food_store",
+    "store",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Toulouse",
+  "ville_slug": "toulouse",
+  "adresse": {
+    "rue": "33 Rue de la Touraine",
+    "code_postal": "31100",
+    "departement": "31",
+    "region": "Occitanie",
+    "pays": "France",
+    "complete": "33 Rue de la Touraine, 31100 Toulouse"
+  },
+  "telephone": "09 54 88 06 42",
+  "geo": {
+    "latitude": 43.574205899999995,
+    "longitude": 1.4107475999999999
+  },
+  "note": 4.1,
+  "avis": 811,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "14:00"
+        ],
+        [
+          "15:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=925535594590151440&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-07T16:53:56.940Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-07"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-07",
+    "publication": "2026-12-07",
+    "maj": "2026-12-07"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-07",
+    "liste": [
+      {
+        "note": 1,
+        "texte": "Lors de ma précédente visite, j'ai attendu 1h45 pour acheter un peu de charcuterie, alors qu'il n'y avait qu'une dizaine de clients devant moi.\n\nAujourd'hui, je suis revenu et j'ai retrouvé exactement le même problème. J'ai fini par repartir sans rien acheter.\n\nSur quatre employés présents, seuls deux servent les clients.\n\nC'est dommage, car je suis un client régulier, mais les temps d'attente deviennent insupportables.\n\nUne meilleure organisation est vraiment nécessaire !",
+        "langue": "fr",
+        "date": "2026-11-07",
+        "auteur": "Hennia Ahmed",
+        "auteur_lien": "https://www.google.com/maps/contrib/107460386313853672934/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xKRGFGZ3RRbkpMWmtOMWRsZElkR3h3WHpBemRVRRAB!2m1!1s0x12aebbb6ed5e7497:0xcd829b83686a310"
+      },
+      {
+        "note": 5,
+        "texte": "J'étais passé à l'ouverture au matin et j'ai pu faire mes courses en toute tranquillité, un peu de Quran en fond, les employés très accueillant. Allahumabarik, il y a de tout. J'aurais aimé avoir ça à côté de chez moi.",
+        "langue": "fr",
+        "date": "2026-11-05",
+        "auteur": "Mohamed Belfodil",
+        "auteur_lien": "https://www.google.com/maps/contrib/117931590856163398275/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kV2EyeGFSVXhaVWxoVlYzZFBOemxtVDNkT1RGRRAB!2m1!1s0x12aebbb6ed5e7497:0xcd829b83686a310"
+      },
+      {
+        "note": 4,
+        "texte": "Un bon petit supermarché de quartier, rayon boucherie avec des prix attractifs. Le stationnement est souvent compliqué",
+        "langue": "fr",
+        "date": "2026-09-12",
+        "auteur": "Pure Moursia",
+        "auteur_lien": "https://www.google.com/maps/contrib/117722426955432264670/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xVeFVXNDNTVnBtZGxwTVNrOXhjbTAyY2tWdGRHYxAB!2m1!1s0x12aebbb6ed5e7497:0xcd829b83686a310"
+      },
+      {
+        "note": 1,
+        "texte": "Je mets une étoile parce qu’on peut pas en mettre 0.\nJ’ai commandé un fraisier pour un événement qui n’était même pas prêt. La caissière avait soit disant écrit une mauvaise date. On m’a proposé de prendre 2 gâteaux en vitrine à la place. Finalement après avoir insister on m’a fait mon fraisier dans lequel il n’y avait presque pas de fraises et que de la crème. Il faudrait revoir la recette du fraisier car ça n’avait rien d’un fraisier. Bref première et dernière fois et je plus personnel et patron pas professionnel.\nA éviter.",
+        "langue": "fr",
+        "date": "2026-08-25",
+        "auteur": "Alexia Prétat",
+        "auteur_lien": "https://www.google.com/maps/contrib/116851619088988026658/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s0NVZEZGlhekprTFRSSk1UVkJSSFUyYTFKb1RFRRAB!2m1!1s0x12aebbb6ed5e7497:0xcd829b83686a310"
+      },
+      {
+        "note": 1,
+        "texte": "Ce dimanche 26 juillet à 13h, Attendre 20 minutes devant le comptoir boucherie pour profiter de la formule poulet à 10.99€ qui m'avait l'air très intéressant et le poulet très appétissant mais les dames de services n'avaient pas du tout envie de servir, nous étions plusieurs clients à attendre mais elles préfèrent être au téléphone, parcontre une clientes qu'elles connaissent arrive et tout à coup elle est prioritaire elles coupent leur téléphone et elles lui demande ce qu'elle veut et elle est servie!\nC'est un manque de respect total envers les clients, si votre magasin est réservé uniquement aux personnes que vous connaissez, et bien il suffit de le dire et on s'en va sans problème.\nJe suis extrêmement déçu de cette expérience et je n'y remettrai plus pieds là-bas.",
+        "langue": "fr",
+        "date": "2026-07-26",
+        "auteur": "Malika Délices",
+        "auteur_lien": "https://www.google.com/maps/contrib/111532555470609263934/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21scmMzTTROSHBoY25BMk5HOTVkSGhLTVdkRU1sRRAB!2m1!1s0x12aebbb6ed5e7497:0xcd829b83686a310"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-07",
+    "options": {
+      "delivery": false,
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Eden Market — Commerce d'alimentation à Toulouse",
+    "meta_titre": "Eden Market à Toulouse : horaires, avis, téléphone",
+    "meta_description": "Eden Market, commerce d'alimentation à Toulouse : horaires d'ouverture, note Google 4,1/5 (811 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Eden Market, un commerce d'alimentation au 33 Rue de la Touraine, à Toulouse. Ouvert sept jours sur sept au relevé du 7 décembre 2026. Téléphone : 09 54 88 06 42. Note Google : 4,1 sur 5 pour 811 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Eden Market en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Supermarché », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 7 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Eden Market",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : livraison et toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 7 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 33 Rue de la Touraine, 31100 Toulouse.",
+          "Coordonnées GPS : 43.57421, 1.41075. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Eden Market",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 09 54 88 06 42, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Eden Market",
+        "paragraphes": [
+          "Note de 4,1 sur 5 pour 811 avis Google au relevé du 7 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Eden Market ?",
+        "r": "Au relevé du 7 décembre 2026, Eden Market était ouvert sept jours sur sept. Dans le détail — lundi : de 8 h à 20 h ; mardi : de 8 h à 20 h ; mercredi : de 8 h à 20 h ; jeudi : de 8 h à 20 h ; vendredi : de 8 h à 14 h et de 15 h à 20 h ; samedi : de 8 h à 20 h ; dimanche : de 8 h à 20 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Eden Market est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Eden Market est ouvert de 8 h à 20 h (horaires relevés le 7 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Eden Market ?",
+        "r": "Eden Market se trouve 33 Rue de la Touraine, 31100 Toulouse. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Eden Market ?",
+        "r": "Par téléphone au 09 54 88 06 42, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Eden Market propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 7 décembre 2026) — livraison : non."
+      },
+      {
+        "q": "Eden Market est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-07"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-07"
+  }
+}

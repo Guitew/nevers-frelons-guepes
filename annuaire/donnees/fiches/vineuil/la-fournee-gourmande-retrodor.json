@@ -1,0 +1,305 @@
+{
+  "id": "ChIJzatIJhym5EcR4pFs8x1X5uQ",
+  "slug": "la-fournee-gourmande-retrodor",
+  "nom": "La Fournee Gourmande (Retrodor)",
+  "categorie": "boulangeries-patisseries",
+  "categorie_gmb": "Boulangerie",
+  "type_principal": "bakery",
+  "types": [
+    "bakery",
+    "food_store",
+    "store",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Vineuil",
+  "ville_slug": "vineuil",
+  "adresse": {
+    "rue": "125 Avenue des Noëls",
+    "code_postal": "41350",
+    "departement": "41",
+    "region": "Centre-Val de Loire",
+    "pays": "France",
+    "complete": "125 Av. des Noëls, 41350 Vineuil"
+  },
+  "telephone": "02 54 42 79 19",
+  "geo": {
+    "latitude": 47.6008716,
+    "longitude": 1.3965591
+  },
+  "note": 4.5,
+  "avis": 143,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "13:00"
+        ],
+        [
+          "16:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "13:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "13:00"
+        ],
+        [
+          "16:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "13:00"
+        ],
+        [
+          "16:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "13:00"
+        ],
+        [
+          "16:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "13:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=16493966471440667106&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-07T16:53:56.940Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-07"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-07",
+    "publication": "2026-12-07",
+    "maj": "2026-12-07"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-07",
+    "liste": [
+      {
+        "note": 4,
+        "texte": "Bon pain. Vendeuse (patronne) pas très aimable.  Peut être la fatigue de fin de journée.",
+        "langue": "fr",
+        "date": "2026-12-02",
+        "auteur": "A B",
+        "auteur_lien": "https://www.google.com/maps/contrib/116446670112193680804/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21sRGNIVlZYMDVsUmpWRllYbGxhMVZNYUc1VU1IYxAB!2m1!1s0x47e4a61c2648abcd:0xe4e6571df36c91e2"
+      },
+      {
+        "note": 5,
+        "texte": "En vacances à vineuil , nous avons acheté sur conseil  notre pain dans cette boulangerie. Excellente suggestion 🙂qui confirme l’expression «  long comme un jour sans pain » quand une fois par semaine ce commerce est fermé 😟",
+        "langue": "fr",
+        "date": "2026-07-29",
+        "auteur": "Gerard Théry",
+        "auteur_lien": "https://www.google.com/maps/contrib/109767328349584119455/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pkVU9VSmpTQzFMZFVOcmVrSnZUelJaVWtneVRtYxAB!2m1!1s0x47e4a61c2648abcd:0xe4e6571df36c91e2"
+      },
+      {
+        "note": 2,
+        "texte": "Il est 12h28 alors que la boulangerie est censée fermer à 13h. Je me suis déplacée pour rien : le rideau s’est fermé devant moi.\n\nCe n’est malheureusement pas la première fois que je viens et que la boulangerie est fermée avant l’heure indiquée.\n\nC’est vraiment dommage, car les pâtisseries sont excellentes, mais ce manque de sérieux concernant les horaires me pousse à ne plus revenir.",
+        "langue": "fr",
+        "date": "2026-06-28",
+        "auteur": "Cavze",
+        "auteur_lien": "https://www.google.com/maps/contrib/104956273689046824687/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21OMVRFcEljbVF0WW5CTVVqVnZSVzA0UjI1NE9GRRAB!2m1!1s0x47e4a61c2648abcd:0xe4e6571df36c91e2"
+      },
+      {
+        "note": 5,
+        "texte": "Des gâteaux délicieux, on s’est vraiment régalé !\nLe pain est également très bon, frais et savoureux.\nAccueil agréable et service au top.\n\nJe recommande sans hésiter : 5 étoiles",
+        "langue": "fr",
+        "date": "2026-03-16",
+        "auteur": "Spyro “Le dragon violet”",
+        "auteur_lien": "https://www.google.com/maps/contrib/103733159253025207233/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xKalVEaHRSbFkxZEVJeVNGRTFRV1JPUmtSUVNsRRAB!2m1!1s0x47e4a61c2648abcd:0xe4e6571df36c91e2"
+      },
+      {
+        "note": 5,
+        "texte": "J’ai acheté une galette frangipane, cela faisait très longtemps que je n’avais pas mangé une galette aussi délicieuse.\nDe plus la boulangerie est très propre bien rangée , et le personnel très aimable.\nJe recommande à 100% cette boulangerie.\nMerci de proposer des produits fait maison et de grande qualité.",
+        "langue": "fr",
+        "date": "2025-01-10",
+        "auteur": "Corinne Cottin",
+        "auteur_lien": "https://www.google.com/maps/contrib/113480484257716355631/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURmdDhyV3FnRRAB!2m1!1s0x47e4a61c2648abcd:0xe4e6571df36c91e2"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-07",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "dineIn": false,
+      "delivery": false,
+      "servesCoffee": false,
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "La Fournee Gourmande (Retrodor) — Boulangerie-pâtisserie à Vineuil",
+    "meta_titre": "La Fournee Gourmande (Retrodor) à Vineuil : horaires, avis",
+    "meta_description": "La Fournee Gourmande (Retrodor), boulangerie-pâtisserie à Vineuil : horaires d'ouverture, note Google 4,5/5 (143 avis), téléphone, adresse et itinéraire.",
+    "chapo": "La Fournee Gourmande (Retrodor) est une boulangerie-pâtisserie au 125 Avenue des Noëls, à Vineuil. Ouvert tous les jours sauf le mercredi au relevé du 7 décembre 2026. Téléphone : 02 54 42 79 19. Note Google : 4,5 sur 5 pour 143 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "La Fournee Gourmande (Retrodor) en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Boulangerie », dans notre rubrique Boulangerie-pâtisserie.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 7 décembre 2026, l'établissement est ouvert tous les jours sauf le mercredi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de La Fournee Gourmande (Retrodor)",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : sur place, livraison, café et toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 7 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 125 Avenue des Noëls, 41350 Vineuil.",
+          "Coordonnées GPS : 47.60087, 1.39656. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter La Fournee Gourmande (Retrodor)",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 54 42 79 19, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de La Fournee Gourmande (Retrodor)",
+        "paragraphes": [
+          "Note de 4,5 sur 5 pour 143 avis Google au relevé du 7 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de La Fournee Gourmande (Retrodor) ?",
+        "r": "Au relevé du 7 décembre 2026, La Fournee Gourmande (Retrodor) était ouvert tous les jours sauf le mercredi. Dans le détail — lundi : de 7 h à 13 h et de 16 h à 19 h ; mardi : de 7 h à 13 h ; mercredi : fermé ; jeudi : de 7 h à 13 h et de 16 h à 19 h ; vendredi : de 7 h à 13 h et de 16 h à 19 h ; samedi : de 7 h à 13 h et de 16 h à 19 h ; dimanche : de 7 h à 13 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "La Fournee Gourmande (Retrodor) est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, La Fournee Gourmande (Retrodor) est ouvert de 7 h à 13 h (horaires relevés le 7 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve La Fournee Gourmande (Retrodor) ?",
+        "r": "La Fournee Gourmande (Retrodor) se trouve 125 Av. des Noëls, 41350 Vineuil. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter La Fournee Gourmande (Retrodor) ?",
+        "r": "Par téléphone au 02 54 42 79 19, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "La Fournee Gourmande (Retrodor) propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 7 décembre 2026) — livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de La Fournee Gourmande (Retrodor) ?",
+        "r": "Google classe La Fournee Gourmande (Retrodor) au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "La Fournee Gourmande (Retrodor) est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-07"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-07"
+  }
+}

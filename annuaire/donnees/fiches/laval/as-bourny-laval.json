@@ -76,15 +76,15 @@
     "Toilettes accessibles en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=18173982548110057268&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/loisirs-sport-culture/laval/as-bourny-laval/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-11-15T12:41:36.283Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-07T16:53:56.940Z",
+    "derniere_detection": "2026-12-07T16:53:56.940Z",
+    "derniere_verification": "2026-12-07T16:53:56.940Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/loisirs-sport-culture/laval/as-bourny-laval/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -96,7 +96,7 @@
   "dates": {
     "collecte": "2026-11-15",
     "publication": "2026-11-15",
-    "maj": "2026-11-16"
+    "maj": "2026-12-07"
   },
   "source": "google-places",
   "avis_detail": {
@@ -229,13 +229,13 @@
   },
   "statut_google": "OPERATIONAL",
   "audience": {
-    "clics": 5,
-    "impressions": 339,
-    "position": 4.2,
+    "clics": 6,
+    "impressions": 382,
+    "position": 4.3,
     "fenetreJours": 90,
-    "clicsRecents": 5,
+    "clicsRecents": 6,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   }
 }

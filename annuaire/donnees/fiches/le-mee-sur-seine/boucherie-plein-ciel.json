@@ -1,0 +1,280 @@
+{
+  "id": "ChIJEW5bkOz65UcRVO9-tCNpC8Q",
+  "slug": "boucherie-plein-ciel",
+  "nom": "Boucherie Plein Ciel",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Boucherie",
+  "type_principal": "butcher_shop",
+  "types": [
+    "butcher_shop",
+    "food_store",
+    "manufacturer",
+    "food",
+    "point_of_interest",
+    "service",
+    "store",
+    "establishment"
+  ],
+  "ville": "Le Mée-sur-Seine",
+  "ville_slug": "le-mee-sur-seine",
+  "adresse": {
+    "rue": "Avenue de Corbeil",
+    "code_postal": "77350",
+    "departement": "77",
+    "region": "Île-de-France",
+    "pays": "France",
+    "complete": "Av. de Corbeil, 77350 Le Mée-sur-Seine"
+  },
+  "telephone": "01 64 52 59 22",
+  "geo": {
+    "latitude": 48.5481501,
+    "longitude": 2.6435558
+  },
+  "note": 4.3,
+  "avis": 180,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "13:00"
+        ],
+        [
+          "14:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "13:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=14126500258250682196&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-07T16:53:56.940Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-07"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-07",
+    "publication": "2026-12-07",
+    "maj": "2026-12-07"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-07",
+    "liste": [
+      {
+        "note": 1,
+        "texte": "Boucherie qui vend de la viande avariée. Honte aux vendeurs et a la boucherie qui se fait de l'argent grâce à nous. Mais rien ne tarde pour le payer vis a vis de votre conscience. Oublié pas que la boucherie a été fermée pour problème d'hygiène....",
+        "langue": "fr",
+        "date": "2026-11-17",
+        "auteur": "Jenette BELkHEIRI",
+        "auteur_lien": "https://www.google.com/maps/contrib/109247120878771831525/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2kxYVJraG1UVEZQUlRCak0yVlljVkpDVjIxQ1NFRRAB!2m1!1s0x47e5faec905b6e11:0xc40b6923b47eef54"
+      },
+      {
+        "note": 5,
+        "texte": "Je viens régulièrement  dans cette  boucherie, la viande de qualité et je suis toujours servie avec beaucoup de professionnalisme et gentillesse. Je recommande.",
+        "langue": "fr",
+        "date": "2026-10-25",
+        "auteur": "Iva",
+        "auteur_lien": "https://www.google.com/maps/contrib/114683466711290760370/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pScGVYTm9jMmRQYVRkRVVra3pVbEJWZG5KaVdXYxAB!2m1!1s0x47e5faec905b6e11:0xc40b6923b47eef54"
+      },
+      {
+        "note": 1,
+        "texte": "La honte !! Fermeture administrative bien mérité ! C'est gras, c'est sale, c'est dangereux !",
+        "langue": "fr",
+        "date": "2026-04-17",
+        "auteur": "Luigi",
+        "auteur_lien": "https://www.google.com/maps/contrib/118251310108210504450/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21sd1lVeHFiMU0wZEZGbVkzYzNPSGRWTW5CdmJWRRAB!2m1!1s0x47e5faec905b6e11:0xc40b6923b47eef54"
+      },
+      {
+        "note": 5,
+        "texte": "Je suis passée aujourd’hui à la boucherie et je n’ai qu’un regret, que vous ne soyez pas sur la commune d’Avon-Fontainebleau (obligée de faire 40 km pour manger de la viande et halal et excellente).\nEnfin une boucherie Halal qui fait du Label Rouge 💪🏻 (meilleurs traitements des animaux), un vrai boucher (désolé je ne connais pas votre prénom (grand et barbu) qui sait parfaitement couper la viande (Bravo 👏), ça change et ça fait plaisir.\nIl a bien choisi son métier !\nJe suis tombée sur un vendeur très aimable, Merciiiiiii 🙏🏻\nJ’ai l’impression que chez vous les bouchers ne sont pas sur leur portable puis touchent la viande après sans se laver les mains. Si si ça existe et quasiment partout…\nEt ça pour moi c’est un vrai gage de sérieux et de professionnalisme.\nCertes le prix est quand même élevé… mais un étalage bien propre et bien organisé, beaucoup de choix et une qualité exceptionnelle.\nDésolé d’insister mais si un jour vous décidez d’ouvrir une deuxième boucherie sur Fontainebleau-Avon, je serai une très fidèle cliente (avec les mêmes conditions bien sûr) 🙂\nJe souhaite à toute l’équipe un très bon ramadan et vous dis un grand MERCI 🤲🏻",
+        "langue": "fr",
+        "date": "2026-02-26",
+        "auteur": "Chiaro di luna",
+        "auteur_lien": "https://www.google.com/maps/contrib/115652601126534791042/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKa1pYaDJURE53Y2xaVE56bGphbEI2UTA5aGFWRRAB!2m1!1s0x47e5faec905b6e11:0xc40b6923b47eef54"
+      },
+      {
+        "note": 5,
+        "texte": "Boucherie excellente. Viande de qualité. Merguez piquantes en particulier succulentes. Beaucoup de choix. Pas mal de recettes maison préparées chaque jour (tomates farcies, ..). Poulet rôti dispo ainsi que des plats préparés (agneau,bœuf, poulet...). Charcuterie disponible aussi. Boucherie certifiée par Avs",
+        "langue": "fr",
+        "date": "2025-07-26",
+        "auteur": "Abdel-Mounhim Elissaoui",
+        "auteur_lien": "https://www.google.com/maps/contrib/112378702273709407985/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUMyMjU2aWlBRRAB!2m1!1s0x47e5faec905b6e11:0xc40b6923b47eef54"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-07",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Boucherie Plein Ciel — Commerce d'alimentation à Le Mée-sur-Seine",
+    "meta_titre": "Boucherie Plein Ciel à Le Mée-sur-Seine : horaires, avis",
+    "meta_description": "Boucherie Plein Ciel, commerce d'alimentation à Le Mée-sur-Seine : horaires d'ouverture, note Google 4,3/5 (180 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Boucherie Plein Ciel, commerce d'alimentation au Avenue de Corbeil, à Le Mée-sur-Seine. Ouvert sept jours sur sept au relevé du 7 décembre 2026. Téléphone : 01 64 52 59 22. Note Google : 4,3 sur 5 pour 180 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Boucherie Plein Ciel en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Boucherie », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 7 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Boucherie Plein Ciel",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 7 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au Avenue de Corbeil, 77350 Le Mée-sur-Seine.",
+          "Coordonnées GPS : 48.54815, 2.64356. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Boucherie Plein Ciel",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 01 64 52 59 22, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Boucherie Plein Ciel",
+        "paragraphes": [
+          "Note de 4,3 sur 5 pour 180 avis Google au relevé du 7 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Boucherie Plein Ciel ?",
+        "r": "Au relevé du 7 décembre 2026, Boucherie Plein Ciel était ouvert sept jours sur sept. Dans le détail — lundi : de 8 h à 19 h 30 ; mardi : de 8 h à 19 h 30 ; mercredi : de 8 h à 19 h 30 ; jeudi : de 8 h à 19 h 30 ; vendredi : de 8 h à 13 h et de 14 h 30 à 19 h 30 ; samedi : de 8 h à 19 h 30 ; dimanche : de 8 h à 13 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Boucherie Plein Ciel est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Boucherie Plein Ciel est ouvert de 8 h à 13 h (horaires relevés le 7 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Boucherie Plein Ciel ?",
+        "r": "Boucherie Plein Ciel se trouve Av. de Corbeil, 77350 Le Mée-sur-Seine. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Boucherie Plein Ciel ?",
+        "r": "Par téléphone au 01 64 52 59 22, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Boucherie Plein Ciel est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-07"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-07"
+  }
+}
