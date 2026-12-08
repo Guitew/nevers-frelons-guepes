@@ -29,7 +29,7 @@
     "longitude": 6.182146899999999
   },
   "note": 4.3,
-  "avis": 580,
+  "avis": 594,
   "horaires": [
     {
       "jour": 0,
@@ -109,15 +109,15 @@
     "Places assises accessibles en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=12647510986362731562&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://www.angeluzzo.fr/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
+    "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-11-16T13:34:11.836Z",
-    "echecs": 1,
-    "url_detectee": null
+    "derniere_verification": "2026-12-08T16:35:53.340Z",
+    "echecs": 2,
+    "url_detectee": "https://www.angeluzzo.fr/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -129,7 +129,7 @@
   "dates": {
     "collecte": "2026-11-16",
     "publication": "2026-11-16",
-    "maj": "2026-11-17"
+    "maj": "2026-12-08"
   },
   "source": "google-places",
   "avis_detail": {
@@ -307,12 +307,12 @@
   "statut_google": "OPERATIONAL",
   "audience": {
     "clics": 0,
-    "impressions": 26,
-    "position": 14.4,
+    "impressions": 27,
+    "position": 14.1,
     "fenetreJours": 90,
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   }
 }

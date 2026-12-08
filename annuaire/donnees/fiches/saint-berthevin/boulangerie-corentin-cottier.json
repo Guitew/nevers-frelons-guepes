@@ -33,8 +33,8 @@
     "latitude": 48.0577164,
     "longitude": -0.8058398999999999
   },
-  "note": 4.1,
-  "avis": 144,
+  "note": 4.2,
+  "avis": 145,
   "horaires": [
     {
       "jour": 0,
@@ -112,8 +112,8 @@
   "backlink": {
     "etat": "present",
     "premiere_detection": "2026-11-16T13:34:11.836Z",
-    "derniere_detection": "2026-11-16T13:34:11.836Z",
-    "derniere_verification": "2026-11-16T13:34:11.836Z",
+    "derniere_detection": "2026-12-08T16:35:53.340Z",
+    "derniere_verification": "2026-12-08T16:35:53.340Z",
     "echecs": 0,
     "url_detectee": "https://andpro.fr/vitrine-locale/boulangeries-patisseries/saint-berthevin/boulangerie-corentin-cottier/"
   },
@@ -127,7 +127,7 @@
   "dates": {
     "collecte": "2026-10-30",
     "publication": "2026-10-30",
-    "maj": "2026-11-16"
+    "maj": "2026-12-08"
   },
   "source": "google-places",
   "avis_detail": {
@@ -285,13 +285,13 @@
   "statut_google": "OPERATIONAL",
   "audience": {
     "clics": 20,
-    "impressions": 1046,
-    "position": 3.6,
+    "impressions": 1082,
+    "position": 3.5,
     "fenetreJours": 90,
-    "clicsRecents": 20,
+    "clicsRecents": 19,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "indexation": {
     "etat": "indexee",
@@ -300,6 +300,6 @@
     "derniere_exploration": null,
     "canonique_google": null,
     "source": "impressions",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   }
 }

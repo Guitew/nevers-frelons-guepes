@@ -30,7 +30,7 @@
     "longitude": 2.1127233999999997
   },
   "note": 4.8,
-  "avis": 188,
+  "avis": 189,
   "horaires": [
     {
       "jour": 0,
@@ -124,8 +124,8 @@
     "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-11-16T13:34:11.836Z",
-    "echecs": 20,
+    "derniere_verification": "2026-12-08T16:35:53.340Z",
+    "echecs": 21,
     "url_detectee": "https://lowcostpneu81.com/"
   },
   "suggestion": {
@@ -138,7 +138,7 @@
   "dates": {
     "collecte": "2026-09-25",
     "publication": "2026-09-25",
-    "maj": "2026-11-16"
+    "maj": "2026-12-08"
   },
   "source": "google-places",
   "redaction": {
@@ -214,13 +214,13 @@
   "statut_google": "OPERATIONAL",
   "audience": {
     "clics": 0,
-    "impressions": 221,
-    "position": 10.3,
+    "impressions": 228,
+    "position": 10.4,
     "fenetreJours": 90,
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "avis_detail": {
     "releve": "2026-10-30",
@@ -289,6 +289,6 @@
     "derniere_exploration": null,
     "canonique_google": null,
     "source": "impressions",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   }
 }

@@ -27,7 +27,7 @@
     "longitude": -4.0782092
   },
   "note": 3.9,
-  "avis": 690,
+  "avis": 694,
   "horaires": null,
   "attributs": [
     "Entrée accessible en fauteuil roulant",
@@ -40,8 +40,8 @@
     "etat": "absent",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-11-16T13:34:11.836Z",
-    "echecs": 1,
+    "derniere_verification": "2026-12-08T16:35:53.340Z",
+    "echecs": 2,
     "url_detectee": null
   },
   "suggestion": {
@@ -54,7 +54,7 @@
   "dates": {
     "collecte": "2026-11-16",
     "publication": "2026-11-16",
-    "maj": "2026-11-16"
+    "maj": "2026-12-08"
   },
   "source": "google-places",
   "avis_detail": {
@@ -188,6 +188,6 @@
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   }
 }

@@ -1,0 +1,293 @@
+{
+  "id": "ChIJfZIm5ZkZEEgRf871RhxbjZU",
+  "slug": "plescop-pieces-auto",
+  "nom": "Plescop Pièces Auto",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Magasin de pièces de rechange automobiles",
+  "type_principal": "auto_parts_store",
+  "types": [
+    "auto_parts_store",
+    "car_repair",
+    "store",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Plescop",
+  "ville_slug": "plescop",
+  "adresse": {
+    "rue": "1 Rue René Descartes",
+    "code_postal": "56890",
+    "departement": "56",
+    "region": "Bretagne",
+    "pays": "France",
+    "complete": "1 Rue René Descartes, 56890 Plescop"
+  },
+  "telephone": "02 97 62 07 70",
+  "geo": {
+    "latitude": 47.6838086,
+    "longitude": -2.7992125
+  },
+  "note": 4.6,
+  "avis": 92,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:15"
+        ],
+        [
+          "13:45",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:15"
+        ],
+        [
+          "13:45",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:15"
+        ],
+        [
+          "13:45",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:15"
+        ],
+        [
+          "13:45",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:15"
+        ],
+        [
+          "13:45",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:15"
+        ],
+        [
+          "14:00",
+          "17:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=10776369660375191167&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-08T16:35:53.340Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-08"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-08",
+    "publication": "2026-12-08",
+    "maj": "2026-12-08"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-08",
+    "liste": [
+      {
+        "note": 3,
+        "texte": "Bon accueil, rien à redire de ce côté-là. En revanche, difficile de comprendre qu’en 2026 il soit encore impossible de consulter le stock ou la disponibilité des pièces en ligne. Un site internet ferait gagner du temps à tout le monde. 😅",
+        "langue": "fr",
+        "date": "2026-06-15",
+        "auteur": "Lufuego",
+        "auteur_lien": "https://www.google.com/maps/contrib/102916739092782083381/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21wTGRsZFBWVkJDV0MxalZucEtTRkU0YVRaMWJYYxAB!2m1!1s0x48101999e526927d:0x958d5b1c46f5ce7f"
+      },
+      {
+        "note": 5,
+        "texte": "J ai toujours eu un très bon accueil. Personnels très professionnels et a l écoute. Je recommande vivement",
+        "langue": "fr",
+        "date": "2026-02-26",
+        "auteur": "Martine Picard",
+        "auteur_lien": "https://www.google.com/maps/contrib/111035086981410129030/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pSbVpWVnNTemhNVjNGelpsUktaREY2UmtwWVozYxAB!2m1!1s0x48101999e526927d:0x958d5b1c46f5ce7f"
+      },
+      {
+        "note": 1,
+        "texte": "Le SAV laisse à désirer !\nJ’ai acheté un alternateur neuf pour ma voiture et il s’avère que j’en n’ai pas l’utilité.\nIls ne reprennent pas la pièce car je n’ai pas le carton d’origine alors que c’est eux qui ont voulu garder le carton pour mettre l’ancienne pièce.\nAucune logique, très déçu !",
+        "langue": "fr",
+        "date": "2025-02-12",
+        "auteur": "Aurélien",
+        "auteur_lien": "https://www.google.com/maps/contrib/108606147260698371084/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTURBbDgyT1pREAE!2m1!1s0x48101999e526927d:0x958d5b1c46f5ce7f"
+      },
+      {
+        "note": 5,
+        "texte": "J'y vais depuis bientôt 1 ans, un service client au top, très professionnel, des délais pour avoir les pièces qui sont très court (généralement en stock ou 2 jours max) je recommande fortement !",
+        "langue": "fr",
+        "date": "2024-06-01",
+        "auteur": "Maxime Delomosne",
+        "auteur_lien": "https://www.google.com/maps/contrib/118042493879198491554/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUN6NnRmWGxBRRAB!2m1!1s0x48101999e526927d:0x958d5b1c46f5ce7f"
+      },
+      {
+        "note": 5,
+        "texte": "Je suis allé dans cet établissement car je cherchais une durite pour l'alimentation haute pression en carburant de mon véhicule. Un vendredi soir à 18h30, le vendeur s'est montré très professionnel et m'a apporté toutes les réponses à mes questions. Il y a un très large choix de pièces automobiles et les services sont rendus avec beaucoup de professionnalisme, je recommande !",
+        "langue": "fr",
+        "date": "2024-04-23",
+        "auteur": "K D",
+        "auteur_lien": "https://www.google.com/maps/contrib/115781621383675190880/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNqNmV6NHNnRRAB!2m1!1s0x48101999e526927d:0x958d5b1c46f5ce7f"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-08",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Plescop Pièces Auto — Garage et automobile à Plescop",
+    "meta_titre": "Plescop Pièces Auto à Plescop : horaires, avis, téléphone",
+    "meta_description": "Plescop Pièces Auto, garage et automobile à Plescop : horaires d'ouverture, note Google 4,6/5 (92 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Plescop Pièces Auto est un garage et automobile au 1 Rue René Descartes, à Plescop. Ouvert tous les jours sauf le dimanche au relevé du 8 décembre 2026. Téléphone : 02 97 62 07 70. Note Google : 4,6 sur 5 pour 92 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Plescop Pièces Auto en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Magasin de pièces de rechange automobiles », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 8 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Plescop Pièces Auto",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 8 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 1 Rue René Descartes, 56890 Plescop.",
+          "Coordonnées GPS : 47.68381, -2.79921. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Plescop Pièces Auto",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 97 62 07 70, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Plescop Pièces Auto",
+        "paragraphes": [
+          "Note de 4,6 sur 5 pour 92 avis Google au relevé du 8 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Plescop Pièces Auto ?",
+        "r": "Au relevé du 8 décembre 2026, Plescop Pièces Auto était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 8 h à 12 h 15 et de 13 h 45 à 18 h 30 ; mardi : de 8 h à 12 h 15 et de 13 h 45 à 18 h 30 ; mercredi : de 8 h à 12 h 15 et de 13 h 45 à 18 h 30 ; jeudi : de 8 h à 12 h 15 et de 13 h 45 à 18 h 30 ; vendredi : de 8 h à 12 h 15 et de 13 h 45 à 18 h 30 ; samedi : de 8 h à 12 h 15 et de 14 h à 17 h 30 ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Plescop Pièces Auto est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 8 décembre 2026, Plescop Pièces Auto est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Plescop Pièces Auto ?",
+        "r": "Plescop Pièces Auto se trouve 1 Rue René Descartes, 56890 Plescop. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Plescop Pièces Auto ?",
+        "r": "Par téléphone au 02 97 62 07 70, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Plescop Pièces Auto est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-08"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-08"
+  }
+}

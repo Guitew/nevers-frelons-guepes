@@ -1,0 +1,258 @@
+{
+  "id": "ChIJZfXxBvbAyRIRrDDxFRdx6uw",
+  "slug": "le-moulin-bougainville",
+  "nom": "Le Moulin Bougainville",
+  "categorie": "boulangeries-patisseries",
+  "categorie_gmb": "Boulangerie",
+  "type_principal": "bakery",
+  "types": [
+    "bakery",
+    "food_store",
+    "food",
+    "store",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Marseille",
+  "ville_slug": "marseille",
+  "adresse": {
+    "rue": "2 Place Cazemajou",
+    "code_postal": "13015",
+    "departement": "13",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "pays": "France",
+    "complete": "2 Pl. Cazemajou, 13015 Marseille"
+  },
+  "telephone": "04 91 84 32 77",
+  "geo": {
+    "latitude": 43.3190908,
+    "longitude": 5.3671665
+  },
+  "note": 4,
+  "avis": 536,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 2,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 3,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "15:00",
+          "00:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [],
+  "lien_google": "https://maps.google.com/?cid=17071581681467601068&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-08T16:35:53.340Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-08"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-08",
+    "publication": "2026-12-08",
+    "maj": "2026-12-08"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-08",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Un grand merci ! La pizza était incroyable. Merci de transmettre ma gratitude au chef qui l'a préparée.\nCordialement Marbrerie Leopard",
+        "langue": "fr",
+        "date": "2026-10-26",
+        "auteur": "Marbrerie Leopard",
+        "auteur_lien": "https://www.google.com/maps/contrib/112289396916450461731/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xSaVpuQm5TWFk0ZWtsV1NXOHpSbDlvVVZwU2VYYxAB!2m1!1s0x12c9c0f606f1f565:0xecea711715f130ac"
+      },
+      {
+        "note": 5,
+        "texte": "Très bon boulangerie les serveurs sont convivial et des très bonne pizza moi je prends toujours poulet crème fraîche",
+        "langue": "fr",
+        "date": "2026-10-11",
+        "auteur": "Mohamed Benadda",
+        "auteur_lien": "https://www.google.com/maps/contrib/110027294221430997326/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pOR2JHaGxiM1I0VmpCT1JERnNkbVo2YUhKcGEyYxAB!2m1!1s0x12c9c0f606f1f565:0xecea711715f130ac"
+      },
+      {
+        "note": 1,
+        "texte": "Malheureusement, mon expérience dans cette boulangerie n'a pas été à la hauteur.\n​Tout d'abord, l'accueil et le service laissent grandement à désirer. Un minimum de savoir-vivre, de maîtrise du français et de formation de base sur l'accueil, l'écoute et le service client sont indispensables lorsqu'on travaille dans le commerce de bouche.\n​Concernant les produits, la qualité n'y est pas. La viande utilisée pour les ficassés semble être de la charcuterie/viande industrielle et transformée ; il serait préférable de se fournir directement chez un boucher pour proposer des produits frais et de meilleure qualité. Enfin, les pizzas manquent d'équilibre avec une quantité excessive de fromage qui masque le reste.\n​Le métier de commerçant demande un minimum de professionnalisme, tant dans la relation client que dans l'assiette. Dommage. Car le lieu est magnifiquement bien placé entre le 15 ieme est le centre ville il aurait pu doubler leur chiffre d'affaires si c'était professionnel.",
+        "langue": "fr",
+        "date": "2026-10-03",
+        "auteur": "see eddy",
+        "auteur_lien": "https://www.google.com/maps/contrib/111963969163198450440/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xOTk9UbHZSelJxZUZKTFpGWkhWVk5STXpFd1NrRRAB!2m1!1s0x12c9c0f606f1f565:0xecea711715f130ac"
+      },
+      {
+        "note": 1,
+        "texte": "On a commandé 4 pizzas et elles étaient toutes ratées : brûlées à certains endroits et crues à d’autres. Malgré le dessus brûlé, la pâte n’était pas cuite. Nous avons essayé de les manger pour ne pas les jeter, mais cette commande a été une vraie déception. Au final, nous avons surtout eu l’impression d’avoir gaspillé notre argent…",
+        "langue": "fr",
+        "date": "2026-06-20",
+        "auteur": "Enes Bilgin",
+        "auteur_lien": "https://www.google.com/maps/contrib/115189295792443393949/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xGdlNWZFZjVXc0VW1ZeE5WVktSM2hQVVhaUlkwRRAB!2m1!1s0x12c9c0f606f1f565:0xecea711715f130ac"
+      },
+      {
+        "note": 1,
+        "texte": "J'ai pris des croissants, ils étaient non seulement rassis mais secs de plusieurs jours. La salade de Thon avait tourné je ne l'ai pas mangée.. La pizza est bonne mais je préfère celles avec moins de fromage mais de meilleur qualité... Les pâtisseries classiques étaient très bonnes  pour celles que j'ai prises. Mais c'est vrai qu'on sent qu'elle ne sont pas très fraîches.  Il y en a avait d'autres exposées côté tartes aux fruits on voyait visuellement la crème pâtissière en bloc morcelé... Pas un signe de fraîcheur non plus... C'est vraiment dommage car en soit tout aurait pu être très bon.\nIl faut juste produire MOINS et mieux, les clients s'adapteront et prendront ce qu'il reste, cela évitera des pertes. Aussi vérifier si les vitrines réfrigérées le sont suffisamment à cause du four à proximité. (Et s'il y'a une vitre aussi qui se ferme coté cuisine pour éviter le mélange d'air chaud/froid...) Ce sont des mesures basiques à prendre qui éviteraient le sentiment général qui se dégage des commentaires ... vraiment dommage car il y a un vrai potentiel.",
+        "langue": "fr",
+        "date": "2026-06-05",
+        "auteur": "happy life",
+        "auteur_lien": "https://www.google.com/maps/contrib/115395014245652799989/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pkeWRIQk1aVlZtYzFWQlJtMWpkSE5pYkVsUmJVRRAB!2m1!1s0x12c9c0f606f1f565:0xecea711715f130ac"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-08",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "servesBreakfast": true,
+      "servesCoffee": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Le Moulin Bougainville — Boulangerie-pâtisserie à Marseille",
+    "meta_titre": "Le Moulin Bougainville à Marseille : horaires, avis",
+    "meta_description": "Le Moulin Bougainville, boulangerie-pâtisserie à Marseille : horaires d'ouverture, note Google 4/5 (536 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Le Moulin Bougainville exerce l'activité de boulangerie-pâtisserie au 2 Place Cazemajou, à Marseille. Ouvert le vendredi au relevé du 8 décembre 2026. Téléphone : 04 91 84 32 77. Note Google : 4 sur 5 pour 536 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Le Moulin Bougainville en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Boulangerie », dans notre rubrique Boulangerie-pâtisserie.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 8 décembre 2026, l'établissement est ouvert le vendredi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Le Moulin Bougainville",
+        "paragraphes": [
+          "Proposé : sur place, à emporter, livraison, petit-déjeuner et café.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 8 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 2 Place Cazemajou, 13015 Marseille.",
+          "Coordonnées GPS : 43.31909, 5.36717. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Le Moulin Bougainville",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 04 91 84 32 77, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Le Moulin Bougainville",
+        "paragraphes": [
+          "Note de 4 sur 5 pour 536 avis Google au relevé du 8 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Le Moulin Bougainville ?",
+        "r": "Au relevé du 8 décembre 2026, Le Moulin Bougainville était ouvert le vendredi. Dans le détail — lundi : fermé ; mardi : fermé ; mercredi : fermé ; jeudi : fermé ; vendredi : de 15 h à 0 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Le Moulin Bougainville est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 8 décembre 2026, Le Moulin Bougainville est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Le Moulin Bougainville ?",
+        "r": "Le Moulin Bougainville se trouve 2 Pl. Cazemajou, 13015 Marseille. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Le Moulin Bougainville ?",
+        "r": "Par téléphone au 04 91 84 32 77, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Le Moulin Bougainville propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 8 décembre 2026) — vente à emporter : oui ; livraison : oui."
+      },
+      {
+        "q": "Quel est le niveau de prix de Le Moulin Bougainville ?",
+        "r": "Google classe Le Moulin Bougainville au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      }
+    ],
+    "genere_le": "2026-12-08"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-08"
+  }
+}

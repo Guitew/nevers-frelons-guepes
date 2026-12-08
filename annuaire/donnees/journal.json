@@ -1,5 +1,150 @@
 [
   {
+    "date": "2026-12-08T16:36:57.332Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJEW5bkOz65UcRVO9-tCNpC8Q",
+    "nom": "Boucherie Plein Ciel",
+    "url": "/commerces-alimentation/le-mee-sur-seine/boucherie-plein-ciel/"
+  },
+  {
+    "date": "2026-12-08T16:36:57.271Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJl3Re7ba7rhIREKOGNrgp2Aw",
+    "nom": "Eden Market",
+    "url": "/commerces-alimentation/toulouse/eden-market/"
+  },
+  {
+    "date": "2026-12-08T16:36:57.215Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJzatIJhym5EcR4pFs8x1X5uQ",
+    "nom": "La Fournee Gourmande (Retrodor)",
+    "url": "/boulangeries-patisseries/vineuil/la-fournee-gourmande-retrodor/"
+  },
+  {
+    "date": "2026-12-08T16:36:57.156Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJuSv-JjvstRIRWF4Qp0P6Fhw",
+    "nom": "Le Léopard",
+    "url": "/restaurants/vaucluse/le-leopard/"
+  },
+  {
+    "date": "2026-12-08T16:36:57.089Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJ10_K6Asb90cRjuhaBzOzxf4",
+    "nom": "US Beaumont Football",
+    "url": "/loisirs-sport-culture/beaumont/us-beaumont-football/"
+  },
+  {
+    "date": "2026-12-08T16:36:56.132Z",
+    "type": "retrait-410",
+    "id": "ChIJFTxSBgzl5EcR_nlOo1aMV5Y",
+    "nom": "O'market Frais",
+    "url": "/commerces-alimentation/saint-jean-de-la-ruelle/o-market-frais/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-08T16:35:53.475Z",
+    "type": "backlink-absent",
+    "id": "ChIJN45s2piF50cRTC567V6vd2Q",
+    "nom": "Barques des Hortillonnages - Visite en barque à Amiens - Jardin des Vertueux",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-08T16:35:53.523Z",
+    "type": "backlink-absent",
+    "id": "ChIJXZDRq-p_-UcR5KOt7Xk667Q",
+    "nom": "Fleurs de Saison",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-08T16:35:53.561Z",
+    "type": "backlink-absent",
+    "id": "ChIJZfXxBvbAyRIRrDDxFRdx6uw",
+    "nom": "Le Moulin Bougainville",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-08T16:35:53.601Z",
+    "type": "backlink-absent",
+    "id": "ChIJHTuVZoKCqRIRxDEjLPOBQQ4",
+    "nom": "Must Ménager",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-08T16:35:53.656Z",
+    "type": "backlink-absent",
+    "id": "ChIJfZIm5ZkZEEgRf871RhxbjZU",
+    "nom": "Plescop Pièces Auto",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-08T16:35:53.845Z",
+    "type": "backlink-present",
+    "id": "ChIJs7rkRX3L_kcRXcvg1HsRlb0",
+    "nom": "Vg Auto Performance",
+    "url": "https://andpro.fr/vitrine-locale/garages-automobile/limoges/vg-auto-performance/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-08T16:35:53.894Z",
+    "type": "backlink-externe",
+    "id": "ChIJFwcPWGLdlEcRKjwAkzv8hK8",
+    "nom": "Angelùzzo",
+    "url": "https://www.angeluzzo.fr/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-08T16:35:52.883Z",
+    "type": "publication",
+    "id": "ChIJZfXxBvbAyRIRrDDxFRdx6uw",
+    "nom": "Le Moulin Bougainville",
+    "url": "/boulangeries-patisseries/marseille/le-moulin-bougainville/",
+    "categorie": "boulangeries-patisseries",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-08T16:35:52.958Z",
+    "type": "publication",
+    "id": "ChIJXZDRq-p_-UcR5KOt7Xk667Q",
+    "nom": "Fleurs de Saison",
+    "url": "/mode-equipement-maison/gueret/fleurs-de-saison/",
+    "categorie": "mode-equipement-maison",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-08T16:35:53.032Z",
+    "type": "publication",
+    "id": "ChIJHTuVZoKCqRIRxDEjLPOBQQ4",
+    "nom": "Must Ménager",
+    "url": "/mode-equipement-maison/auch/must-menager/",
+    "categorie": "mode-equipement-maison",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-08T16:35:53.107Z",
+    "type": "publication",
+    "id": "ChIJfZIm5ZkZEEgRf871RhxbjZU",
+    "nom": "Plescop Pièces Auto",
+    "url": "/garages-automobile/plescop/plescop-pieces-auto/",
+    "categorie": "garages-automobile",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-08T16:35:53.186Z",
+    "type": "publication",
+    "id": "ChIJN45s2piF50cRTC567V6vd2Q",
+    "nom": "Barques des Hortillonnages - Visite en barque à Amiens - Jardin des Vertueux",
+    "url": "/services-aux-particuliers/amiens/barques-des-hortillonnages-visite-en-barque-a-amiens-jardin-des-vertueux/",
+    "categorie": "services-aux-particuliers",
+    "source": "google-places"
+  },
+  {
     "date": "2026-12-07T16:54:54.254Z",
     "type": "suggestion-soumise",
     "id": "ChIJr_MzUNYq3UcRH8tLo8R3MPg",
