@@ -28,7 +28,7 @@
     "longitude": 1.1714289
   },
   "note": 4.1,
-  "avis": 1177,
+  "avis": 1195,
   "horaires": [
     {
       "jour": 0,
@@ -127,15 +127,15 @@
     "Places assises accessibles en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=9469606913359407693&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "http://asiakingevreux.fr/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
+    "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-11-17T14:18:39.034Z",
-    "echecs": 2,
-    "url_detectee": null
+    "derniere_verification": "2026-12-09T18:52:34.777Z",
+    "echecs": 3,
+    "url_detectee": "http://asiakingevreux.fr/"
   },
   "suggestion": {
     "etat": "en-attente",
@@ -147,7 +147,7 @@
   "dates": {
     "collecte": "2026-10-31",
     "publication": "2026-10-31",
-    "maj": "2026-11-17"
+    "maj": "2026-12-09"
   },
   "source": "google-places",
   "avis_detail": {
@@ -331,15 +331,15 @@
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   "indexation": {
     "etat": "non-indexee",
     "verdict": "NEUTRAL",
-    "couverture": "Google ne reconnaît pas cette URL",
+    "couverture": "Détectée, actuellement non indexée",
     "derniere_exploration": null,
     "canonique_google": null,
     "source": "inspection",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   }
 }

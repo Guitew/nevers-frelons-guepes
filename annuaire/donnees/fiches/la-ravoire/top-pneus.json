@@ -1,0 +1,276 @@
+{
+  "id": "ChIJf0ZUBcuui0cR8_1ahktuVBY",
+  "slug": "top-pneus",
+  "nom": "Top Pneus",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Magasin de pneus",
+  "type_principal": "tire_shop",
+  "types": [
+    "tire_shop",
+    "auto_parts_store",
+    "car_repair",
+    "store",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "La Ravoire",
+  "ville_slug": "la-ravoire",
+  "adresse": {
+    "rue": "1885 Route d'Apremont",
+    "code_postal": "73490",
+    "departement": "73",
+    "region": "Auvergne-Rhône-Alpes",
+    "pays": "France",
+    "complete": "ZONE DE L'ALBANNE, 1885 Rte d'Apremont, 73490 La Ravoire"
+  },
+  "telephone": "06 17 79 34 89",
+  "geo": {
+    "latitude": 45.5430457,
+    "longitude": 5.9587724
+  },
+  "note": 4.8,
+  "avis": 38,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=1609032237533822451&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-09T18:52:34.777Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-09"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-09",
+    "publication": "2026-12-09",
+    "maj": "2026-12-09"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-09",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Merci infiniment à top pneus, j ai  changé mes 4 pneus même pas 10 mn",
+        "langue": "fr",
+        "date": "2026-12-03",
+        "auteur": "Imad Bahlouli",
+        "auteur_lien": "https://www.google.com/maps/contrib/110274443043883127968/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GclJUTkJjVWRwVkU5SlZHRklXaTFJVm5wUE5rRRAB!2m1!1s0x478baecb0554467f:0x16546e4b865afdf3"
+      },
+      {
+        "note": 5,
+        "texte": "Merci infiniment à Top pneus!\nAyant crevé a mon arrivée dans le coin, ils ont su être réactifs gentils, prévenants en me prenant en charge dans l’immédiat.\nUn travail rapide et bien fait, des personnes attentionnées (proposition de boisson en attendant), et surtout prix raisonnable!\nMerci encore pour votre réactivité et rapidité !",
+        "langue": "fr",
+        "date": "2025-10-24",
+        "auteur": "Manon Daudé",
+        "auteur_lien": "https://www.google.com/maps/contrib/108987106563069818718/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xCdllXZHBha2d0Y2xkdFFsaERSRTFUZEdkamNtYxAB!2m1!1s0x478baecb0554467f:0x16546e4b865afdf3"
+      },
+      {
+        "note": 5,
+        "texte": "J'ai récemment acheté des jantes en tôle et des pneus pour ma voiture, que j'ai fait livrer chez Top Pneu 73. Le service a été excellent du début à la fin. Le technicien qui a effectué le montage a été très sympa, réactif et efficace. De plus, ils ont monter les pneus dans la journée, ce qui m'a permis de les récupérer le soir. Je suis extrêmement satisfait de mon expérience chez Top Pneu 73 et je recommande vivement leurs services. Merci encore pour ce service de qualité !",
+        "langue": "fr",
+        "date": "2023-10-26",
+        "auteur": "Jérôme Tiburce",
+        "auteur_lien": "https://www.google.com/maps/contrib/114780674216195065323/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUQ1Nlk2ODd3RRAB!2m1!1s0x478baecb0554467f:0x16546e4b865afdf3"
+      },
+      {
+        "note": 5,
+        "texte": "J'ai découvert ce garage il n'y a pas très longtemps , il m'ont pris en charge sans rendez-vous et on répondu efficacement à ma demande , un service de qualité vraiment irréprochable, je ne comprend pas certain commentaire disant \" à la tête du client \" j'ai eu tous les documents nécessaires à mes réparations sans aucun problème.\nEntreprise très sérieuse que je recommande à 100% !!!",
+        "langue": "fr",
+        "date": "2023-08-08",
+        "auteur": "L C",
+        "auteur_lien": "https://www.google.com/maps/contrib/106397922127300053916/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNwemM2d2tRRRAB!2m1!1s0x478baecb0554467f:0x16546e4b865afdf3"
+      },
+      {
+        "note": 5,
+        "texte": "Je ne connaissais pas cet endroit avant l'an passé ,merci pour votre disponibilité sans rendez-vous (2 crevaisons).\nEt merci pour votre professionnalisme et vos services rapide.\nQue dire de l'accueil qui est plus que excellente, vous dépassez toutes concurrences. Au top.\nJe recommande à 100%.😀",
+        "langue": "fr",
+        "date": "2023-05-31",
+        "auteur": "Fahima M",
+        "auteur_lien": "https://www.google.com/maps/contrib/111257752905094598030/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUR4cU5hZkFREAE!2m1!1s0x478baecb0554467f:0x16546e4b865afdf3"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-09",
+    "options": {
+      "delivery": false
+    },
+    "paiement": [
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Top Pneus — Garage et automobile à La Ravoire",
+    "meta_titre": "Top Pneus à La Ravoire : horaires, avis, téléphone",
+    "meta_description": "Top Pneus, garage et automobile à La Ravoire : horaires d'ouverture, note Google 4,8/5 (38 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Top Pneus, garage et automobile au 1885 Route d'Apremont, à La Ravoire. Ouvert tous les jours sauf le dimanche au relevé du 9 décembre 2026. Téléphone : 06 17 79 34 89. Note Google : 4,8 sur 5 pour 38 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Top Pneus en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Magasin de pneus », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 9 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Top Pneus",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : livraison.",
+          "Moyens de paiement déclarés : carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 9 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 1885 Route d'Apremont, 73490 La Ravoire.",
+          "Coordonnées GPS : 45.54305, 5.95877. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Top Pneus",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 06 17 79 34 89, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Top Pneus",
+        "paragraphes": [
+          "Note de 4,8 sur 5 pour 38 avis Google au relevé du 9 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Top Pneus ?",
+        "r": "Au relevé du 9 décembre 2026, Top Pneus était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 14 h à 18 h ; mardi : de 10 h à 18 h ; mercredi : de 10 h à 18 h ; jeudi : de 10 h à 18 h ; vendredi : de 10 h à 18 h ; samedi : de 8 h à 12 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Top Pneus est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 9 décembre 2026, Top Pneus est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Top Pneus ?",
+        "r": "Top Pneus se trouve ZONE DE L'ALBANNE, 1885 Rte d'Apremont, 73490 La Ravoire. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Top Pneus ?",
+        "r": "Par téléphone au 06 17 79 34 89, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Top Pneus propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 9 décembre 2026) — livraison : non."
+      },
+      {
+        "q": "Top Pneus est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-09"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-09"
+  }
+}

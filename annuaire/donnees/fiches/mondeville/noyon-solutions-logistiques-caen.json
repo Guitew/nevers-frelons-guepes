@@ -30,7 +30,7 @@
     "longitude": -0.31062619999999996
   },
   "note": 3.7,
-  "avis": 420,
+  "avis": 422,
   "horaires": [
     {
       "jour": 0,
@@ -124,8 +124,8 @@
     "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-11-17T14:18:39.034Z",
-    "echecs": 69,
+    "derniere_verification": "2026-12-09T18:52:34.777Z",
+    "echecs": 70,
     "url_detectee": "https://www.noyon.eu/"
   },
   "suggestion": {
@@ -144,7 +144,7 @@
   "dates": {
     "collecte": "2026-09-01",
     "publication": "2026-09-01",
-    "maj": "2026-11-17"
+    "maj": "2026-12-09"
   },
   "source": "google-places",
   "redaction": {
@@ -226,7 +226,7 @@
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   "indexation": {
     "etat": "non-indexee",

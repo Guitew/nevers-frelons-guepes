@@ -1,5 +1,132 @@
 [
   {
+    "date": "2026-12-09T18:53:31.334Z",
+    "type": "retrait-410",
+    "id": "ChIJ79FBlrwttBIRlqde-A1JW1g",
+    "nom": "Crudi Vert",
+    "url": "/commerces-alimentation/nimes/crudi-vert/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-09T18:53:31.338Z",
+    "type": "retrait-410",
+    "id": "ChIJIw3MDMFtsxIRl7bkq3q6brE",
+    "nom": "Lozère Animalerie",
+    "url": "/veterinaires-animaux/mende/lozere-animalerie/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-09T18:52:34.905Z",
+    "type": "backlink-absent",
+    "id": "ChIJf_WszbuYlEcRfSaA4ize_wg",
+    "nom": "Kiabi",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-09T18:52:34.970Z",
+    "type": "backlink-absent",
+    "id": "ChIJ21egfK_VEEgR2wvutXnIsbM",
+    "nom": "L'Orangerie de Lanniron - camping Sunêlia",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-09T18:52:35.035Z",
+    "type": "backlink-absent",
+    "id": "ChIJe51gAdKV-kcR8GR2X2-jvhs",
+    "nom": "LAV' CAR BOURGES",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-09T18:52:35.103Z",
+    "type": "backlink-absent",
+    "id": "ChIJf0ZUBcuui0cR8_1ahktuVBY",
+    "nom": "Top Pneus",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-09T18:52:35.166Z",
+    "type": "backlink-absent",
+    "id": "ChIJ5-L32TOv9UcRZzbrKA-dNfA",
+    "nom": "Veda automobile",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-09T18:52:35.836Z",
+    "type": "backlink-externe",
+    "id": "ChIJawnE0a1H4UcRTepeyVDNaoM",
+    "nom": "Asia King",
+    "url": "http://asiakingevreux.fr/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-09T18:52:36.220Z",
+    "type": "backlink-present",
+    "id": "ChIJg__tVH8vBEgRxIJAkmdfBdY",
+    "nom": "LAVAGE AUTO DES OUDAIRIES",
+    "url": "https://andpro.fr/vitrine-locale/garages-automobile/la-roche-sur-yon/lavage-auto-des-oudairies/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-09T18:52:36.287Z",
+    "type": "backlink-present",
+    "id": "ChIJ6b_BaOXd5UcRxtovaCWRDeY",
+    "nom": "Magic pneu",
+    "url": "https://andpro.fr/vitrine-locale/garages-automobile/lisses/magic-pneu/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-09T18:52:34.255Z",
+    "type": "publication",
+    "id": "ChIJ21egfK_VEEgR2wvutXnIsbM",
+    "nom": "L'Orangerie de Lanniron - camping Sunêlia",
+    "url": "/hebergement/quimper/l-orangerie-de-lanniron-camping-sunelia/",
+    "categorie": "hebergement",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-09T18:52:34.347Z",
+    "type": "publication",
+    "id": "ChIJf0ZUBcuui0cR8_1ahktuVBY",
+    "nom": "Top Pneus",
+    "url": "/garages-automobile/la-ravoire/top-pneus/",
+    "categorie": "garages-automobile",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-09T18:52:34.439Z",
+    "type": "publication",
+    "id": "ChIJe51gAdKV-kcR8GR2X2-jvhs",
+    "nom": "LAV' CAR BOURGES",
+    "url": "/garages-automobile/bourges/lav-car-bourges/",
+    "categorie": "garages-automobile",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-09T18:52:34.529Z",
+    "type": "publication",
+    "id": "ChIJ5-L32TOv9UcRZzbrKA-dNfA",
+    "nom": "Veda automobile",
+    "url": "/garages-automobile/la-ricamarie/veda-automobile/",
+    "categorie": "garages-automobile",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-09T18:52:34.666Z",
+    "type": "publication",
+    "id": "ChIJf_WszbuYlEcRfSaA4ize_wg",
+    "nom": "Kiabi",
+    "url": "/mode-equipement-maison/houdemont/kiabi/",
+    "categorie": "mode-equipement-maison",
+    "source": "google-places"
+  },
+  {
     "date": "2026-12-08T16:36:57.332Z",
     "type": "suggestion-soumise",
     "id": "ChIJEW5bkOz65UcRVO9-tCNpC8Q",

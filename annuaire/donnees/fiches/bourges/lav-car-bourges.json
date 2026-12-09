@@ -1,0 +1,238 @@
+{
+  "id": "ChIJe51gAdKV-kcR8GR2X2-jvhs",
+  "slug": "lav-car-bourges",
+  "nom": "LAV' CAR BOURGES",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Station de lavage automobile",
+  "type_principal": "car_wash",
+  "types": [
+    "car_wash",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Bourges",
+  "ville_slug": "bourges",
+  "adresse": {
+    "rue": "158 Avenue d'Issoudun",
+    "code_postal": "18000",
+    "departement": "18",
+    "region": "Centre-Val de Loire",
+    "pays": "France",
+    "complete": "158 Av. d'Issoudun, 18000 Bourges"
+  },
+  "telephone": "06 27 64 78 08",
+  "geo": {
+    "latitude": 47.0652987,
+    "longitude": 2.3692244
+  },
+  "note": 4.5,
+  "avis": 58,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 2,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 3,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 4,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "00:00",
+          "23:59"
+        ]
+      ]
+    }
+  ],
+  "attributs": [],
+  "lien_google": "https://maps.google.com/?cid=1999214983337370864&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-09T18:52:34.777Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-09"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-09",
+    "publication": "2026-12-09",
+    "maj": "2026-12-09"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-09",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Très bon Lav’Car ! Le lavage est impeccable, les installations sont propres et bien entretenues. On est toujours très bien accueilli par les propriétaires, qui sont vraiment super gentils, agréables et accueillants. Ça fait plaisir de rencontrer des personnes aussi sympathiques ! Je recommande sans hésiter, vous pouvez y aller les yeux fermés ! 😊",
+        "langue": "fr",
+        "date": "2026-12-01",
+        "auteur": "Li Lie",
+        "auteur_lien": "https://www.google.com/maps/contrib/102591309750034024760/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwelkwVmlYMmQwYVVaM1oyOWFWbEIzT1VsRGRuYxAB!2m1!1s0x47fa95d201609d7b:0x1bbea36f5f7664f0"
+      },
+      {
+        "note": 5,
+        "texte": "Super service, un petit soucis de traces persistantes de sel de mer restées après lavage au rouleau, le propriétaire est intervenu gracieusement en nettoyant ces traces, merci à lui pour cette gentillesse et ce professionnalisme",
+        "langue": "fr",
+        "date": "2026-10-04",
+        "auteur": "Didier Magnani",
+        "auteur_lien": "https://www.google.com/maps/contrib/113568218396856464249/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25SeFVGWnBZVEk1ZFRVeVRrODNUWFU0YWxWbU1GRRAB!2m1!1s0x47fa95d201609d7b:0x1bbea36f5f7664f0"
+      },
+      {
+        "note": 5,
+        "texte": "Très bonne expérience dans cette station de lavage. Le gérant a su apporter ses conseils et son aide pour nettoyer au mieux ma voiture",
+        "langue": "fr",
+        "date": "2026-10-01",
+        "auteur": "Gwendoline Fls",
+        "auteur_lien": "https://www.google.com/maps/contrib/112972791582829316930/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xkQlpsQkhXSEpLUkhnNVRHb3RNemRNYUZsVVlsRRAB!2m1!1s0x47fa95d201609d7b:0x1bbea36f5f7664f0"
+      },
+      {
+        "note": 5,
+        "texte": "Après un problème technique lié à une mauvaise utilisation de ma part, Jérôme est venu en moins de 10 minutes me sauver ! En plus de sa réactivité et de sa gentillesse, il m’a gracieusement offert la prestation. Un grand merci à lui ! Je recommande vivement ce site où tout est à disposition : aspirateur, lavage, gonflage, ainsi qu’un point de retrait pour différentes marques.Un gérant très humain, disponible, avec en plus une petite touche d’humour qui fait toujours plaisir ! 😊\n\nJe recommande fortement !",
+        "langue": "fr",
+        "date": "2026-09-05",
+        "auteur": "Amandine De Oliveira",
+        "auteur_lien": "https://www.google.com/maps/contrib/115750811622636216726/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKVWVsSXdhMEphWW0xTlpsOUpXVFUxYlhvM1pVRRAB!2m1!1s0x47fa95d201609d7b:0x1bbea36f5f7664f0"
+      },
+      {
+        "note": 5,
+        "texte": "J’ai eu un petit problème avec un jeton, j’ai appelé l’assistance et en 10 minutes les gérants sont venu regler le problème à 20h30 et m’ont offerts des jetons pour s’excuser. Lavage et gérants au top 😊",
+        "langue": "fr",
+        "date": "2026-08-25",
+        "auteur": "Alibert Paul",
+        "auteur_lien": "https://www.google.com/maps/contrib/101666039233073407750/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tGa1VFOTRkVEZRVWt0d05rOHpTV3hoVkhjd2FtYxAB!2m1!1s0x47fa95d201609d7b:0x1bbea36f5f7664f0"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-09",
+    "options": {
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "LAV' CAR BOURGES — Garage et automobile à Bourges",
+    "meta_titre": "LAV' CAR BOURGES à Bourges : horaires, avis, téléphone",
+    "meta_description": "LAV' CAR BOURGES, garage et automobile à Bourges : horaires d'ouverture, note Google 4,5/5 (58 avis), téléphone, adresse et itinéraire.",
+    "chapo": "LAV' CAR BOURGES, garage et automobile au 158 Avenue d'Issoudun, à Bourges. Ouvert le dimanche au relevé du 9 décembre 2026. Téléphone : 06 27 64 78 08. Note Google : 4,5 sur 5 pour 58 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "LAV' CAR BOURGES en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Station de lavage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 9 décembre 2026, l'établissement est ouvert le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de LAV' CAR BOURGES",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 9 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 158 Avenue d'Issoudun, 18000 Bourges.",
+          "Coordonnées GPS : 47.06530, 2.36922. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter LAV' CAR BOURGES",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 06 27 64 78 08, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de LAV' CAR BOURGES",
+        "paragraphes": [
+          "Note de 4,5 sur 5 pour 58 avis Google au relevé du 9 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de LAV' CAR BOURGES ?",
+        "r": "Au relevé du 9 décembre 2026, LAV' CAR BOURGES était ouvert le dimanche. Dans le détail — lundi : fermé ; mardi : fermé ; mercredi : fermé ; jeudi : fermé ; vendredi : fermé ; samedi : fermé ; dimanche : de 0 h à 23 h 59. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "LAV' CAR BOURGES est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, LAV' CAR BOURGES est ouvert de 0 h à 23 h 59 (horaires relevés le 9 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve LAV' CAR BOURGES ?",
+        "r": "LAV' CAR BOURGES se trouve 158 Av. d'Issoudun, 18000 Bourges. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter LAV' CAR BOURGES ?",
+        "r": "Par téléphone au 06 27 64 78 08, ou directement sur place aux heures d'ouverture."
+      }
+    ],
+    "genere_le": "2026-12-09"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-09"
+  }
+}

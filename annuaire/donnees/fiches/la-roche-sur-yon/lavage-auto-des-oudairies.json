@@ -76,15 +76,15 @@
   ],
   "attributs": [],
   "lien_google": "https://maps.google.com/?cid=15421837397440103108&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/garages-automobile/la-roche-sur-yon/lavage-auto-des-oudairies/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-11-17T14:18:39.034Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-09T18:52:34.777Z",
+    "derniere_detection": "2026-12-09T18:52:34.777Z",
+    "derniere_verification": "2026-12-09T18:52:34.777Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/garages-automobile/la-roche-sur-yon/lavage-auto-des-oudairies/"
   },
   "suggestion": {
     "etat": "en-attente",
@@ -96,7 +96,7 @@
   "dates": {
     "collecte": "2026-11-17",
     "publication": "2026-11-17",
-    "maj": "2026-11-17"
+    "maj": "2026-12-09"
   },
   "source": "google-places",
   "avis_detail": {
@@ -227,12 +227,12 @@
   "statut_google": "OPERATIONAL",
   "audience": {
     "clics": 4,
-    "impressions": 286,
-    "position": 4,
+    "impressions": 313,
+    "position": 3.8,
     "fenetreJours": 90,
     "clicsRecents": 4,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   }
 }
