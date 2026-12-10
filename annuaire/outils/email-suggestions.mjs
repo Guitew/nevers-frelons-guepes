@@ -35,7 +35,7 @@ const maxFiches = Number(args.get("max") || 999);
 
 const BREVO_KEY = process.env.BREVO_API_KEY;
 const DEST = "allofrelons@gmail.com";
-const EXPEDITEUR = { email: "allofrelons@gmail.com", name: "Vitrine Locale" };
+const EXPEDITEUR = { email: "contact@allo-frelons.fr", name: "Vitrine Locale" }; // domaine authentifié chez Brevo (une adresse gmail.com envoyée par Brevo finit en spam)
 const SUGGERER_BASE = "https://andpro.fr/vitrine-locale/suggerer.php";
 const SUGGERER_TOKEN = "VL-s8k3m2p7";
 
