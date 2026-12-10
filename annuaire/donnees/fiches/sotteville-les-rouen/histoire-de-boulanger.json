@@ -32,7 +32,7 @@
     "longitude": 1.1010274
   },
   "note": 4.6,
-  "avis": 185,
+  "avis": 187,
   "horaires": [
     {
       "jour": 0,
@@ -105,15 +105,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=11190234287541668839&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/boulangeries-patisseries/sotteville-les-rouen/histoire-de-boulanger/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-11-18T13:53:20.478Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-10T00:52:07.595Z",
+    "derniere_detection": "2026-12-10T00:52:07.595Z",
+    "derniere_verification": "2026-12-10T00:52:07.595Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/boulangeries-patisseries/sotteville-les-rouen/histoire-de-boulanger/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -125,7 +125,7 @@
   "dates": {
     "collecte": "2026-11-18",
     "publication": "2026-11-18",
-    "maj": "2026-11-19"
+    "maj": "2026-12-10"
   },
   "source": "google-places",
   "avis_detail": {
@@ -281,13 +281,13 @@
   },
   "statut_google": "OPERATIONAL",
   "audience": {
-    "clics": 4,
-    "impressions": 1592,
+    "clics": 5,
+    "impressions": 1640,
     "position": 2.3,
     "fenetreJours": 90,
-    "clicsRecents": 4,
+    "clicsRecents": 5,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   }
 }

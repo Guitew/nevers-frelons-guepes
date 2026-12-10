@@ -33,8 +33,8 @@
     "latitude": 48.0932464,
     "longitude": -1.6338586
   },
-  "note": 3.7,
-  "avis": 423,
+  "note": 3.8,
+  "avis": 429,
   "horaires": [
     {
       "jour": 0,
@@ -82,15 +82,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=17572396280585029469&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://hotel-rennes-castel.brithotel.fr/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
+    "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-11-18T13:53:20.478Z",
-    "echecs": 1,
-    "url_detectee": null
+    "derniere_verification": "2026-12-10T00:52:07.595Z",
+    "echecs": 2,
+    "url_detectee": "https://hotel-rennes-castel.brithotel.fr/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -102,7 +102,7 @@
   "dates": {
     "collecte": "2026-11-18",
     "publication": "2026-11-18",
-    "maj": "2026-11-19"
+    "maj": "2026-12-10"
   },
   "source": "google-places",
   "avis_detail": {
@@ -245,6 +245,6 @@
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   }
 }

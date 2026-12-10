@@ -1,0 +1,274 @@
+{
+  "id": "ChIJlbOXAD_clEcRJEzvM6FMOcI",
+  "slug": "apm-metz-football-club",
+  "nom": "APM Metz Football Club",
+  "categorie": "loisirs-sport-culture",
+  "categorie_gmb": "Club de sport",
+  "type_principal": "sports_club",
+  "types": [
+    "sports_club",
+    "association_or_organization",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Metz",
+  "ville_slug": "metz",
+  "adresse": {
+    "rue": "71 Rue Lothaire",
+    "code_postal": "57000",
+    "departement": "57",
+    "region": "Grand Est",
+    "pays": "France",
+    "complete": "71 Rue Lothaire, 57000 Metz"
+  },
+  "telephone": "03 87 62 53 07",
+  "geo": {
+    "latitude": 49.1004297,
+    "longitude": 6.185588399999999
+  },
+  "note": 4,
+  "avis": 225,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:30"
+        ],
+        [
+          "13:30",
+          "16:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:30"
+        ],
+        [
+          "13:30",
+          "16:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "19:00",
+          "21:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=13995301572275293220&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-10T00:52:07.595Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-10"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-10",
+    "publication": "2026-12-10",
+    "maj": "2026-12-10"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-10",
+    "liste": [
+      {
+        "note": 1,
+        "texte": "Comportement honteux. Nous sommes venus pour un simple renseignement et un éducateur nous a manqué de respect à mon fils et à moi, nous lançant : « Prends ton sac et va à l’ES Metz ! ».\nLeur prétexte de manque de place n'excuse pas un tel mépris. Ce club fonctionne au piston et à la famille. Mon fils en ressort blessé et humilié. Aucun respect, aucune pédagogie. À fuir !",
+        "langue": "fr",
+        "date": "2026-11-03",
+        "auteur": "celia Sissi",
+        "auteur_lien": "https://www.google.com/maps/contrib/115729333237384166455/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pKaVRWZzBPRTVEVDFaaFVVeHViM1JUTUhsU1IyYxAB!2m1!1s0x4794dc3f0097b395:0xc2394ca133ef4c24"
+      },
+      {
+        "note": 1,
+        "texte": "L’approche manque clairement de pédagogie. Les enfants ont besoin de temps pour progresser, pas de décisions expéditives. L’humain devrait rester au cœur de la formation, surtout à cet âge.\nCatégorie U11",
+        "langue": "fr",
+        "date": "2025-07-10",
+        "auteur": "Jules",
+        "auteur_lien": "https://www.google.com/maps/contrib/100268488128748456578/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4blJqZERTRjg0WVVaMmJrZ3hkRmhsVW5KcFNrRRAB!2m1!1s0x4794dc3f0097b395:0xc2394ca133ef4c24"
+      },
+      {
+        "note": 1,
+        "texte": "Trop de jugement, pas assez de formation. À 10 ans, on attend qu’un club forme, encourage, donne confiance… pas qu’il trie au bout de quelques mois. Expérience décevante.",
+        "langue": "fr",
+        "date": "2025-07-10",
+        "auteur": "Hoşgeldin",
+        "auteur_lien": "https://www.google.com/maps/contrib/104701900242261537289/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pVMWVGaHJPVUZmWDAxRVowZGhOWFZVVFZaSGRtYxAB!2m1!1s0x4794dc3f0097b395:0xc2394ca133ef4c24"
+      },
+      {
+        "note": 1,
+        "texte": "Mais que fait la mairie ???\nLe volume sonore les we et jours fériés (comme aujourd'hui le 29 mai!) est assourdissant ! Vous vous croyez seuls au monde ?! Vous pouvez vivre votre passion (qui n'est pas celle de tout le monde) sans emm... les gens qui aspirent à un peu de tranquillité chez eux ?! C'est d'une incorrection. Je vis à environ 1km à vol d'oiseau et on entend le speaker distinctement tellement ça beugle dans le micro ! ASSEZ !\n\nDIMANCHE 8 juin, 8h45... c'est reparti !!!\nVendredi 20 juin 23h21(oui oui, 23h21)... toujours ce speaker qui beugle dans le micro.",
+        "langue": "fr",
+        "date": "2025-06-20",
+        "auteur": "J G",
+        "auteur_lien": "https://www.google.com/maps/contrib/109758961614625224117/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VQTEhzb2VreGUzUjZ3RRAB!2m1!1s0x4794dc3f0097b395:0xc2394ca133ef4c24"
+      },
+      {
+        "note": 1,
+        "texte": "MOINS FORT!!!!!\n\nUn très bel exemple de ce qui se fait de pire! Club qui n’a AUCUN RESPECT des législations en vigueur, notamment concernant les nuisances sonores. Nous sommes à 1 km à vol d’oiseau et nous entendons très distinctement tous les commentaires de match, tant le volume des hauts parleurs est élevé. Matchs qui se poursuivent jusque très tard dans la nuit, sans aucun effort pour respecter la tranquillité du voisinage. Musique assourdissante jouant en continu, direction du club d’une indifférence crasse ; bref encore des gens qui croient que le “football” est le centre du monde et leur donne le droit d’empêcher les gens de se reposer CHEZ EUX! Mais que fait la mairie?",
+        "langue": "fr",
+        "date": "2024-06-29",
+        "auteur": "Romain Zante",
+        "auteur_lien": "https://www.google.com/maps/contrib/108062899534245485378/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNaMmZHVjJ3RRAB!2m1!1s0x4794dc3f0097b395:0xc2394ca133ef4c24"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-10",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "APM Metz Football Club — Loisirs, sport et culture à Metz",
+    "meta_titre": "APM Metz Football Club à Metz : horaires, avis, téléphone",
+    "meta_description": "APM Metz Football Club, loisirs, sport et culture à Metz : horaires d'ouverture, note Google 4/5 (225 avis), téléphone, adresse et itinéraire.",
+    "chapo": "APM Metz Football Club est un loisirs, sport et culture au 71 Rue Lothaire, à Metz. Ouvert tous les jours sauf le mardi au relevé du 10 décembre 2026. Téléphone : 03 87 62 53 07. Note Google : 4 sur 5 pour 225 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "APM Metz Football Club en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Club de sport », dans notre rubrique Loisirs, sport et culture.",
+          "D'après le relevé du 10 décembre 2026, l'établissement est ouvert tous les jours sauf le mardi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de APM Metz Football Club",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 10 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 71 Rue Lothaire, 57000 Metz.",
+          "Coordonnées GPS : 49.10043, 6.18559. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter APM Metz Football Club",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 87 62 53 07, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de APM Metz Football Club",
+        "paragraphes": [
+          "Note de 4 sur 5 pour 225 avis Google au relevé du 10 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de APM Metz Football Club ?",
+        "r": "Au relevé du 10 décembre 2026, APM Metz Football Club était ouvert tous les jours sauf le mardi. Dans le détail — lundi : de 8 h 30 à 12 h 30 et de 13 h 30 à 16 h 30 ; mardi : fermé ; mercredi : de 8 h 30 à 12 h 30 et de 13 h 30 à 16 h 30 ; jeudi : de 19 h à 21 h 30 ; vendredi : de 8 h à 20 h ; samedi : de 8 h à 20 h ; dimanche : de 8 h à 20 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "APM Metz Football Club est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, APM Metz Football Club est ouvert de 8 h à 20 h (horaires relevés le 10 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve APM Metz Football Club ?",
+        "r": "APM Metz Football Club se trouve 71 Rue Lothaire, 57000 Metz. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter APM Metz Football Club ?",
+        "r": "Par téléphone au 03 87 62 53 07, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "APM Metz Football Club est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-10"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-10"
+  }
+}
