@@ -1,0 +1,281 @@
+{
+  "id": "ChIJOZyaYHo9kkcR2XhfVQA6FiE",
+  "slug": "mondial-market",
+  "nom": "Mondial Market",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Épicerie",
+  "type_principal": "grocery_store",
+  "types": [
+    "grocery_store",
+    "food_store",
+    "food",
+    "point_of_interest",
+    "store",
+    "establishment"
+  ],
+  "ville": "Belfort",
+  "ville_slug": "belfort",
+  "adresse": {
+    "rue": "8 Rue de Copenhague",
+    "code_postal": "90000",
+    "departement": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "pays": "France",
+    "complete": "8 Rue de Copenhague, 90000 Belfort"
+  },
+  "telephone": "03 84 22 13 01",
+  "geo": {
+    "latitude": 47.633658499999996,
+    "longitude": 6.8366903
+  },
+  "note": 4.1,
+  "avis": 191,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:20"
+        ],
+        [
+          "13:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=2384156825845987545&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-10T20:46:41.486Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-10"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-10",
+    "publication": "2026-12-10",
+    "maj": "2026-12-10"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-10",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "jamais été déçus, juste si la fermeture est marqué à 20h c’est pas 19h55 dcp..",
+        "langue": "fr",
+        "date": "2026-09-17",
+        "auteur": "ns",
+        "auteur_lien": "https://www.google.com/maps/contrib/101189583708646319263/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xCck5GRlVVMUZSTTJjMU1GVnRhVXB1Wm0xU1EyYxAB!2m1!1s0x47923d7a609a9c39:0x21163a00555f78d9"
+      },
+      {
+        "note": 5,
+        "texte": "Vendeur super super Sympathiques ,tres souriants, respectueux et tres humains. Des personnes comme ca on en voit plus beaucoup dans ce monde. On a besoin de vous dans ce quartier. Ils font vivre le quartier. En plus d'avoir tpujours du bon pain frais.👏👏👏👏👏👏👏👏",
+        "langue": "fr",
+        "date": "2026-07-08",
+        "auteur": "Mariane sorel Ouandji",
+        "auteur_lien": "https://www.google.com/maps/contrib/115056784271274144296/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25oUVJHcGFXazFxWWxGT1NqWnZRamd5U0ZWaVNtYxAB!2m1!1s0x47923d7a609a9c39:0x21163a00555f78d9"
+      },
+      {
+        "note": 5,
+        "texte": "J’aime trop les vendeur son super gentille est drole et quand il te manque de l’argent il te l’offre graruitement et un jour j’ai oublier mon porte monnais est une personne du magasin ma laisser prendre se que je voulais gratuit 5/5 sait mériter😄😁😆",
+        "langue": "fr",
+        "date": "2026-05-24",
+        "auteur": "Mariata Oumar",
+        "auteur_lien": "https://www.google.com/maps/contrib/112360014377421046304/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT210R01IZFFSSGxGZEdvMGJFdHNNak13ZEhsSVlXYxAB!2m1!1s0x47923d7a609a9c39:0x21163a00555f78d9"
+      },
+      {
+        "note": 5,
+        "texte": "c'est incroyable, il y a TOUT, même du chocolat de dubai, des nouille, des jouets, des légume, ils prépare des sandwich et des burger avec se que vous voulais...je vous conseil fortement d'y aller",
+        "langue": "fr",
+        "date": "2026-03-08",
+        "auteur": "abdellah najam",
+        "auteur_lien": "https://www.google.com/maps/contrib/117887435819673523286/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205cU0wZ3RYMFpXUjA1cWJsaFlPWFl4VFU4eFJWRRAB!2m1!1s0x47923d7a609a9c39:0x21163a00555f78d9"
+      },
+      {
+        "note": 1,
+        "texte": "Suite à mes achats, j'ai demandé mon ticket de caisse. Le vendeur à lunettes m'a indiqué qu'ils ne donnaient pas de tickets de caisse mais qu'ils l'envoyaient par mail et qu'il fallait pour cela que je leur communique mon adresse mail. J'ai refusé et insisté pour mon ticket mais il n'a rien voulu entendre. J'ai donc fait un signalement à la répression des fraudes et pour se défendre, ils ont invoqué un incident technique qui serait résolu  depuis. Quelle malhonnêteté ! Je vous invite à signaler sur le site du gouvernement si la même chose vous arrive. Moi je n'y mettrai plus les pieds.",
+        "langue": "fr",
+        "date": "2026-01-14",
+        "auteur": "Dudu",
+        "auteur_lien": "https://www.google.com/maps/contrib/100363802025595106792/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2toM2FuRXdTVzFuVjA5RFdUUlJiek5hWjJaR2FIYxAB!2m1!1s0x47923d7a609a9c39:0x21163a00555f78d9"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-10",
+    "options": {
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Mondial Market — Commerce d'alimentation à Belfort",
+    "meta_titre": "Mondial Market à Belfort : horaires, avis, téléphone",
+    "meta_description": "Mondial Market, commerce d'alimentation à Belfort : horaires d'ouverture, note Google 4,1/5 (191 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Mondial Market, un commerce d'alimentation au 8 Rue de Copenhague, à Belfort. Ouvert sept jours sur sept au relevé du 10 décembre 2026. Téléphone : 03 84 22 13 01. Note Google : 4,1 sur 5 pour 191 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Mondial Market en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Épicerie », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 10 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Mondial Market",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 10 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 8 Rue de Copenhague, 90000 Belfort.",
+          "Coordonnées GPS : 47.63366, 6.83669. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Mondial Market",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 84 22 13 01, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Mondial Market",
+        "paragraphes": [
+          "Note de 4,1 sur 5 pour 191 avis Google au relevé du 10 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Mondial Market ?",
+        "r": "Au relevé du 10 décembre 2026, Mondial Market était ouvert sept jours sur sept. Dans le détail — lundi : de 8 h 30 à 19 h 30 ; mardi : de 8 h 30 à 19 h 30 ; mercredi : de 8 h 30 à 19 h 30 ; jeudi : de 8 h 30 à 19 h 30 ; vendredi : de 8 h 30 à 12 h 20 et de 13 h 30 à 19 h 30 ; samedi : de 8 h 30 à 19 h 30 ; dimanche : de 8 h 30 à 19 h 30. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Mondial Market est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Mondial Market est ouvert de 8 h 30 à 19 h 30 (horaires relevés le 10 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Mondial Market ?",
+        "r": "Mondial Market se trouve 8 Rue de Copenhague, 90000 Belfort. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Mondial Market ?",
+        "r": "Par téléphone au 03 84 22 13 01, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Mondial Market est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-10"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-10"
+  }
+}

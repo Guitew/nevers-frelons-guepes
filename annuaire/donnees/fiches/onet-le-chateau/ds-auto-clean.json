@@ -1,0 +1,237 @@
+{
+  "id": "ChIJpXryYF19shIRKc0XyEj2sDs",
+  "slug": "ds-auto-clean",
+  "nom": "DS Auto Clean",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Station de lavage automobile",
+  "type_principal": "car_wash",
+  "types": [
+    "car_wash",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Onet-le-Château",
+  "ville_slug": "onet-le-chateau",
+  "adresse": {
+    "rue": "31Bis Route de Sévérac",
+    "code_postal": "12850",
+    "departement": "12",
+    "region": "Occitanie",
+    "pays": "France",
+    "complete": "31Bis Rte de Sévérac, 12850 Onet-le-Château"
+  },
+  "telephone": "06 63 04 22 29",
+  "geo": {
+    "latitude": 44.3619146,
+    "longitude": 2.5989785
+  },
+  "note": 4.9,
+  "avis": 123,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "17:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [],
+  "lien_google": "https://maps.google.com/?cid=4301208436593904937&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-10T20:46:41.486Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-10"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-10",
+    "publication": "2026-12-10",
+    "maj": "2026-12-10"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-10",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Si j'avais pu mettre des étoiles bonus je l'aurai fait . Que dire de la prestation wouah une voiture comme je ne l'ai plus jamais vu depuis mon achat. L'intérieur extérieur magnifique, si bien que je me suis demandé si mes enfants allaient remonté à l'intérieur 😅. Merci à toute l'équipe pour leur gentillesse et leur professionnalisme !!",
+        "langue": "fr",
+        "date": "2026-09-11",
+        "auteur": "lolita conrozier",
+        "auteur_lien": "https://www.google.com/maps/contrib/113094139634276241453/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25GSWEzTm9VbEZFUTI1NmVraEdSa1paTWs5dGJXYxAB!2m1!1s0x12b27d5d60f27aa5:0x3bb0f648c817cd29"
+      },
+      {
+        "note": 5,
+        "texte": "Ravi de la prestation complète de ma Cupra, elle est ressortie comme neuve. Je n’osais plus rentré avec les chaussures 😃😂….\nTrès bon accueil et professionnalisme au top\nJe conseille vivement",
+        "langue": "fr",
+        "date": "2026-04-24",
+        "auteur": "Régis Albinet",
+        "auteur_lien": "https://www.google.com/maps/contrib/106609119186584317906/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT210cVRuSjFSbFpCU20xYWNsb3paVWhZZVRkTFVGRRAB!2m1!1s0x12b27d5d60f27aa5:0x3bb0f648c817cd29"
+      },
+      {
+        "note": 5,
+        "texte": "⭐️⭐️⭐️⭐️⭐️\nJ’ai amené ma voiture Dacia pour un nettoyage intérieur chez DS Auto Clean et franchement, j’ai été agréablement surpris par la qualité du travail. Résultat impeccable, voiture comme neuve, un vrai soin apporté aux détails. Un grand professionnalisme et un rapport qualité/prix excellent. Je recommande sans hésiter !\nMerci a toute l' équipe de DS Auto Clean ! Cordialement Didier",
+        "langue": "fr",
+        "date": "2025-09-04",
+        "auteur": "Didier PIASECKI",
+        "auteur_lien": "https://www.google.com/maps/contrib/103501375281607096958/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25vd1JEZGllVGROYjNwMmFGTnVOV1JEYkU5QmVuYxAB!2m1!1s0x12b27d5d60f27aa5:0x3bb0f648c817cd29"
+      },
+      {
+        "note": 5,
+        "texte": "Service au top, à l'écoute de leur client, pour la décontamination intérieur, extérieur d'un 4x4 pour l'export.\nJe recommande",
+        "langue": "fr",
+        "date": "2025-06-20",
+        "auteur": "Lherbier Nicolas",
+        "auteur_lien": "https://www.google.com/maps/contrib/115489326290674144137/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pSbk5EWjRjVmhvTW01U2J6aEdkVGxQWjBOVE1VRRAB!2m1!1s0x12b27d5d60f27aa5:0x3bb0f648c817cd29"
+      },
+      {
+        "note": 5,
+        "texte": "Je viens tout juste de récupéré ma Polo, elle avait besoin d'une grosse remise à niveau notamment sur les jantes et l'intérieur et le rendu est incroyable ! Je recommande fortement, une remise à même été faite au moment du paiement ce qui est commercial et rare de nos jours ! Le rapport qualité/prix est parfait, je reviendrai une fois par an et pour finir merci encore pour ce geste commercial c'est très honnête et appréciable !\nBonne journée !",
+        "langue": "fr",
+        "date": "2024-07-10",
+        "auteur": "Sébastien Sousa",
+        "auteur_lien": "https://www.google.com/maps/contrib/108522484780698754403/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNybmNpZzdRRRAB!2m1!1s0x12b27d5d60f27aa5:0x3bb0f648c817cd29"
+      }
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "DS Auto Clean — Garage et automobile à Onet-le-Château",
+    "meta_titre": "DS Auto Clean à Onet-le-Château : horaires, avis, téléphone",
+    "meta_description": "DS Auto Clean, garage et automobile à Onet-le-Château : horaires d'ouverture, note Google 4,9/5 (123 avis), téléphone, adresse et itinéraire.",
+    "chapo": "DS Auto Clean est un garage et automobile au 31Bis Route de Sévérac, à Onet-le-Château. Fermé le samedi et le dimanche au relevé du 10 décembre 2026. Téléphone : 06 63 04 22 29. Note Google : 4,9 sur 5 pour 123 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "DS Auto Clean en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Station de lavage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 10 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 31Bis Route de Sévérac, 12850 Onet-le-Château.",
+          "Coordonnées GPS : 44.36191, 2.59898. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter DS Auto Clean",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 06 63 04 22 29, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de DS Auto Clean",
+        "paragraphes": [
+          "Note de 4,9 sur 5 pour 123 avis Google au relevé du 10 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de DS Auto Clean ?",
+        "r": "Au relevé du 10 décembre 2026, DS Auto Clean était fermé le samedi et le dimanche. Dans le détail — lundi : de 9 h à 18 h ; mardi : de 8 h 30 à 18 h ; mercredi : de 8 h 30 à 18 h ; jeudi : de 8 h 30 à 18 h ; vendredi : de 8 h 30 à 17 h 30 ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "DS Auto Clean est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 10 décembre 2026, DS Auto Clean est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve DS Auto Clean ?",
+        "r": "DS Auto Clean se trouve 31Bis Rte de Sévérac, 12850 Onet-le-Château. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter DS Auto Clean ?",
+        "r": "Par téléphone au 06 63 04 22 29, ou directement sur place aux heures d'ouverture."
+      }
+    ],
+    "genere_le": "2026-12-10"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-10"
+  }
+}

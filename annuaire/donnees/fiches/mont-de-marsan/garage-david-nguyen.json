@@ -1,0 +1,282 @@
+{
+  "id": "ChIJde3JOnnRVQ0RonpJGLxCqIc",
+  "slug": "garage-david-nguyen",
+  "nom": "Garage David Nguyen",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_repair",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Mont-de-Marsan",
+  "ville_slug": "mont-de-marsan",
+  "adresse": {
+    "rue": "79 Avenue de Sabres",
+    "code_postal": "40000",
+    "departement": "40",
+    "region": "Nouvelle-Aquitaine",
+    "pays": "France",
+    "complete": "79 Av. de Sabres, 40000 Mont-de-Marsan"
+  },
+  "telephone": "05 24 28 13 19",
+  "geo": {
+    "latitude": 43.901744699999995,
+    "longitude": -0.5198875
+  },
+  "note": 4.6,
+  "avis": 180,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=9775136366836415138&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-10T20:46:41.486Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-10"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-10",
+    "publication": "2026-12-10",
+    "maj": "2026-12-10"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-10",
+    "liste": [
+      {
+        "note": 1,
+        "texte": "Même il n'a pas le temps de te écouter, parler.\nJe suis allée plusieurs fois et sa réponse est,,,, viens demain matin😔\nViens demain après midi 😔\nIl a me donner un numéro pour lui rappeler, personne ne répond pas.",
+        "langue": "fr",
+        "date": "2026-10-08",
+        "auteur": "Shams ARBAB",
+        "auteur_lien": "https://www.google.com/maps/contrib/111702844833273756517/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCMlpVZDVRVU5pVmtFNFYzQlNYMkUxWDFWdVgzYxAB!2m1!1s0xd55d1793ac9ed75:0x87a842bc18497aa2"
+      },
+      {
+        "note": 5,
+        "texte": "Professionnalisme,compétences,\ndynamisme dans ce garage auto !\n😃👍👍 !\nQue demander de plus ? une chose : ne rien changer,continuer comme ça 😉 !",
+        "langue": "fr",
+        "date": "2026-09-16",
+        "auteur": "deyris deyris",
+        "auteur_lien": "https://www.google.com/maps/contrib/108076362610084487612/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCeVJVdzVaekJUZVRKcFJHOUlibDlNTm10UFZGRRAB!2m1!1s0xd55d1793ac9ed75:0x87a842bc18497aa2"
+      },
+      {
+        "note": 5,
+        "texte": "au top vraiment 🎀 je suis venu sans rdv sur les recommandations du dépanneur automobile. l'équipe s'est occupée très rapidement de ma petite twingo, j'ai été très bien accueilli par les garagistes très à l'écoute et très gentils. je recommande 100% encore merciii 💞🌟💋",
+        "langue": "fr",
+        "date": "2026-07-30",
+        "auteur": "agathe benoit",
+        "auteur_lien": "https://www.google.com/maps/contrib/112826474501749842591/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKaFdFRmxNV0ZxUlhneVVVSjJUWEJoWkRac09GRRAB!2m1!1s0xd55d1793ac9ed75:0x87a842bc18497aa2"
+      },
+      {
+        "note": 5,
+        "texte": "J en suis très contente... David  le patron est sympathique souriant... honnête, sérieux, pas d 'abus ,il explique son travail ... il a trouvé d ou venait le bruit de mon Opel Astra ...tres sérieux j y retournerai les yeux fermés .A part qu ils ont beaucoup de boulot et impossible de les joindre ......faut se déplacer...mais ça vaut le coup.",
+        "langue": "fr",
+        "date": "2026-04-28",
+        "auteur": "Malika B",
+        "auteur_lien": "https://www.google.com/maps/contrib/107846409535219821258/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25GbmNVSTJWRU4wTjBkMmFGSk5RMGwwZUdSRFFtYxAB!2m1!1s0xd55d1793ac9ed75:0x87a842bc18497aa2"
+      },
+      {
+        "note": 5,
+        "texte": "Super garagiste\nArrivé à l'arrache avec une voiture qui n'a que la première vitesse, il la prend et répare de suite, bien que surbooké.\nTrès aimable, professionnel, souriant et disponible\nJe recommande tout particulièrement",
+        "langue": "fr",
+        "date": "2025-09-02",
+        "auteur": "Philippe Garnier",
+        "auteur_lien": "https://www.google.com/maps/contrib/108339475792602927151/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s5a2RuRk1iMjluVm1aUmR6QktjRWRGTW1wdWNtYxAB!2m1!1s0xd55d1793ac9ed75:0x87a842bc18497aa2"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-10",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Garage David Nguyen — Garage et automobile à Mont-de-Marsan",
+    "meta_titre": "Garage David Nguyen à Mont-de-Marsan : horaires, avis",
+    "meta_description": "Garage David Nguyen, garage et automobile à Mont-de-Marsan : horaires d'ouverture, note Google 4,6/5 (180 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Garage David Nguyen est un garage et automobile au 79 Avenue de Sabres, à Mont-de-Marsan. Fermé le samedi et le dimanche au relevé du 10 décembre 2026. Téléphone : 05 24 28 13 19. Note Google : 4,6 sur 5 pour 180 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Garage David Nguyen en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 10 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Garage David Nguyen",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 10 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 79 Avenue de Sabres, 40000 Mont-de-Marsan.",
+          "Coordonnées GPS : 43.90174, -0.51989. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Garage David Nguyen",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 05 24 28 13 19, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Garage David Nguyen",
+        "paragraphes": [
+          "Note de 4,6 sur 5 pour 180 avis Google au relevé du 10 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Garage David Nguyen ?",
+        "r": "Au relevé du 10 décembre 2026, Garage David Nguyen était fermé le samedi et le dimanche. Dans le détail — lundi : de 9 h à 12 h et de 14 h à 18 h ; mardi : de 8 h à 12 h et de 14 h à 18 h ; mercredi : de 8 h à 12 h et de 14 h à 18 h ; jeudi : de 8 h à 12 h et de 14 h à 18 h ; vendredi : de 8 h à 12 h et de 14 h à 17 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Garage David Nguyen est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 10 décembre 2026, Garage David Nguyen est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Garage David Nguyen ?",
+        "r": "Garage David Nguyen se trouve 79 Av. de Sabres, 40000 Mont-de-Marsan. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Garage David Nguyen ?",
+        "r": "Par téléphone au 05 24 28 13 19, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Garage David Nguyen est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-10"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-10"
+  }
+}
