@@ -1,0 +1,297 @@
+{
+  "id": "ChIJd4bjWbLykkcR8VsGgYDGF2w",
+  "slug": "fabien-mourey",
+  "nom": "Fabien Mourey",
+  "categorie": "boulangeries-patisseries",
+  "categorie_gmb": "Boulangerie",
+  "type_principal": "bakery",
+  "types": [
+    "bakery",
+    "food_store",
+    "food",
+    "point_of_interest",
+    "store",
+    "establishment"
+  ],
+  "ville": "Échenoz-la-Méline",
+  "ville_slug": "echenoz-la-meline",
+  "adresse": {
+    "rue": "37 Grande Rue",
+    "code_postal": "70000",
+    "departement": "70",
+    "region": "Bourgogne-Franche-Comté",
+    "pays": "France",
+    "complete": "37 Grande Rue, 70000 Échenoz-la-Méline"
+  },
+  "telephone": "03 84 75 19 09",
+  "geo": {
+    "latitude": 47.6025785,
+    "longitude": 6.1363873
+  },
+  "note": 4.1,
+  "avis": 63,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "13:00"
+        ],
+        [
+          "15:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "13:00"
+        ],
+        [
+          "15:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "13:00"
+        ],
+        [
+          "15:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "13:00"
+        ],
+        [
+          "15:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "12:30"
+        ],
+        [
+          "15:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "13:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=7788912335783353329&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-11T03:21:54.534Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-11"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-11",
+    "publication": "2026-12-11",
+    "maj": "2026-12-11"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-11",
+    "liste": [
+      {
+        "note": 2,
+        "texte": "Nouvelle cliente depuis février  j ai oublier la première fois un article que j ai été déduite de ma commande  merci mardi je reprend du pains chaussons aux pommes que j ai oubliée servie par le petit jeune vendeur moustachu  et   ce jour vendredi je passe le signaler a ce jeune vendeur qui se souvient de mes le savoir servis mais refuse le remboursement  comme par hasard se souvient de ma commande mais ne se souvient pas que je les laisser à la boulangerie fait le menet je repart en colère  et pas de rembourcemt tout simplement ça se nomme du vol  pas sérieux la deuxième fois je ne suis pas a deux croissant mais étant cliente avec des commandes régulières de 30 a 50 euros  j estime que le geste était de une d être de nouveau honnête comma la première fois je ne manquerai d en parler autour de moi et je ne félicite pas ce vendeur malhonnête  j irai voir ailleurs ou d autres professionnels sont plus sérieux",
+        "langue": "fr",
+        "date": "2026-06-24",
+        "auteur": "Fabienne Godey",
+        "auteur_lien": "https://www.google.com/maps/contrib/103660136900841440392/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pndE0yeGhUa1JHTkdwWVdHUlNlakp6WTFWT04yYxAB!2m1!1s0x4792f2b259e38677:0x6c17c68081065bf1"
+      },
+      {
+        "note": 1,
+        "texte": "Demande de renseignement aujourd'hui  pour le 24/12 et très mal reçu au téléphone...quel dommage car le pain est tellement bon...",
+        "langue": "fr",
+        "date": "2025-12-18",
+        "auteur": "Sabine Vegas",
+        "auteur_lien": "https://www.google.com/maps/contrib/118288480306920964224/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25wUlVXcG5ja0Z0VFRJMmJVSmpVVVpNTWtWeFpIYxAB!2m1!1s0x4792f2b259e38677:0x6c17c68081065bf1"
+      },
+      {
+        "note": 5,
+        "texte": "Pain aux céréales très bon, sans aucun doute le meilleur sur Vesoul (testé quasiment toutes les autres boulangerie artisanales) et baguettes « tradition » excellente également !",
+        "langue": "fr",
+        "date": "2025-07-13",
+        "auteur": "Thierry PERNEY-PARIETTI",
+        "auteur_lien": "https://www.google.com/maps/contrib/116410653478354997753/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xFdGJHaENPRWhaVVVkeWVVNWFWakpUYm1KMFdFRRAB!2m1!1s0x4792f2b259e38677:0x6c17c68081065bf1"
+      },
+      {
+        "note": 1,
+        "texte": "Des pains aux chocolats qui ne sont pas digne d'un artisan  et L'accueil est à revoir je suis déçu et malheureusement la est galette industrielle et j' en manger cette année celle-ci est la plus médiocre.\nIl faut savoir se remettre en question le métier de boulanger pâtissier évolu tout le temps des formations professionnelles existe afin d'étoffer sa gamme et ne pas se faire écraser par la concurrence . Crier que vous êtes artisan je veux bien l 'entendre mais il faut aussi être surtout un bonne artisan car des médecins il y en a des Bons comme des mauvais comme la clientèle aussi. En attendant nous ferons nos achats dorénavant cher Nico ou le prix et l'accueil et qualité sont au rendez-vous.\nBonne lecture et je vous souhaite de la réussite malgré tout",
+        "langue": "fr",
+        "date": "2021-01-10",
+        "auteur": "Nasser Lamkhannet",
+        "auteur_lien": "https://www.google.com/maps/contrib/117305677897971207089/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURTMl9TbjhnRRAB!2m1!1s0x4792f2b259e38677:0x6c17c68081065bf1"
+      },
+      {
+        "note": 1,
+        "texte": "Dimanche 13 septembre matin,  après une dizaine de km de randonnée, et parti comme à l'accoutumée sans un sous en poche, parce que j'avais faim, je me suis permis de demander à la vendeuse de m'avancer un croissant avec la promesse de venir régulariser la situation rapidement . Ce fut un non catégorique sous prétexte qu'elle ne me voyais jamais à la boulangerie. Je lui ai dit que j'étais client occasionnel et que la veille j'étais passé acheté des pâtisseries (mille feuilles, tartelettes au citron et amandine ), le tout servi par un monsieur. Mais elle n'a rien voulu entendre.  J'ai envie de noter son comportement inadmissible et lui dire que ce n'est pas 80 centimes d'euros qui allait mettre la boulangerie en péril.  Ayez madame l'esprit commerçant, l'esprit ouvert,  soyez généreuse car à votre place, j'aurais non seulement accepter sans condition,  mais j'aurais pris ces 90 centimes d'euros dans mon porte monnaie pour les mettre dans la caisse.  Peut-être ne vous à t on pas appris à faire confiance  ni appris à l'école à vous adapter à toutes les situations.  Ce n'est pas les quelques centimes que  vous avez gagné à travers votre refus.  C'est l'assurance de ne plus jamais me revoir car quitte à faire des km à pieds ou en voiture,  je ne remettrai plus jamais les pieds chez vous et croyez-moi je ne suis pas le seul....heureusement que tous les commerçants ne sont pas comme vous.  Une petite anecdote : après une sortie VTT,  je me suis arrêté à la station de lavage près de chez Martinez à Noidans. J'ai demandé au gérant de m'avancer 2 euros pour nettoyer mon vélo.  Il me les donnés en les sortant de sa caisse.  Une semaine plus tard, je suis retourné le voir pour lui rendre  son dû.....et je l'ai vivement et sincèrement remercié pour sa confiance.  Je précise que je suis client occasionnel de cet station de lavage. Prenez en de la graine. Je laisse ceux qui liront cet avis face à leur conscience par rapport à votre manière de faire.",
+        "langue": "fr",
+        "date": "2020-09-13",
+        "auteur": "Alain Jourdet",
+        "auteur_lien": "https://www.google.com/maps/contrib/112920212860488525148/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURDMlBXN0F3EAE!2m1!1s0x4792f2b259e38677:0x6c17c68081065bf1"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-11",
+    "options": {
+      "dineIn": false,
+      "delivery": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Fabien Mourey — Boulangerie-pâtisserie à Échenoz-la-Méline",
+    "meta_titre": "Fabien Mourey à Échenoz-la-Méline : horaires, avis",
+    "meta_description": "Fabien Mourey, boulangerie-pâtisserie à Échenoz-la-Méline : horaires d'ouverture, note Google 4,1/5 (63 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Fabien Mourey, une boulangerie-pâtisserie au 37 Grande Rue, à Échenoz-la-Méline. Ouvert tous les jours sauf le mercredi au relevé du 11 décembre 2026. Téléphone : 03 84 75 19 09. Note Google : 4,1 sur 5 pour 63 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Fabien Mourey en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Boulangerie », dans notre rubrique Boulangerie-pâtisserie.",
+          "D'après le relevé du 11 décembre 2026, l'établissement est ouvert tous les jours sauf le mercredi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Fabien Mourey",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : sur place et livraison.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 11 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 37 Grande Rue, 70000 Échenoz-la-Méline.",
+          "Coordonnées GPS : 47.60258, 6.13639. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Fabien Mourey",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 84 75 19 09, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Fabien Mourey",
+        "paragraphes": [
+          "Note de 4,1 sur 5 pour 63 avis Google au relevé du 11 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Fabien Mourey ?",
+        "r": "Au relevé du 11 décembre 2026, Fabien Mourey était ouvert tous les jours sauf le mercredi. Dans le détail — lundi : de 6 h 30 à 13 h et de 15 h à 19 h ; mardi : de 6 h 30 à 13 h et de 15 h à 19 h ; mercredi : fermé ; jeudi : de 6 h 30 à 13 h et de 15 h à 19 h ; vendredi : de 6 h 30 à 13 h et de 15 h à 19 h ; samedi : de 6 h 30 à 12 h 30 et de 15 h à 18 h ; dimanche : de 6 h 30 à 13 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Fabien Mourey est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Fabien Mourey est ouvert de 6 h 30 à 13 h (horaires relevés le 11 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Fabien Mourey ?",
+        "r": "Fabien Mourey se trouve 37 Grande Rue, 70000 Échenoz-la-Méline. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Fabien Mourey ?",
+        "r": "Par téléphone au 03 84 75 19 09, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Fabien Mourey propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 11 décembre 2026) — livraison : non."
+      },
+      {
+        "q": "Fabien Mourey est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-11"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-11"
+  }
+}

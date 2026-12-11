@@ -1,0 +1,284 @@
+{
+  "id": "ChIJpXbTExlSAUgR7HQR8TufLOg",
+  "slug": "u-express",
+  "nom": "U Express",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Supermarché",
+  "type_principal": "supermarket",
+  "types": [
+    "supermarket",
+    "grocery_store",
+    "food_store",
+    "food",
+    "store",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Aytré",
+  "ville_slug": "aytre",
+  "adresse": {
+    "rue": "17 Rue Jules Ferry",
+    "code_postal": "17440",
+    "departement": "17",
+    "region": "Nouvelle-Aquitaine",
+    "pays": "France",
+    "complete": "17 Rue Jules Ferry, 17440 Aytré"
+  },
+  "telephone": "05 46 44 19 02",
+  "geo": {
+    "latitude": 46.133620199999996,
+    "longitude": -1.1179805
+  },
+  "note": 3.6,
+  "avis": 570,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=16729921795570889964&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-11T03:21:54.534Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-11"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-11",
+    "publication": "2026-12-11",
+    "maj": "2026-12-11"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-11",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Très bon magasin ! Le Super U d’Aytré est agréable, bien organisé et on y trouve facilement ce dont on a besoin. Le personnel est accueillant et sympathique. Une bonne expérience, je recommande !",
+        "langue": "fr",
+        "date": "2026-10-11",
+        "auteur": "Margaux Garnier",
+        "auteur_lien": "https://www.google.com/maps/contrib/109593484789740959816/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4UGRtcDJNbWgxU20xUWVuZFdha2x3Unpsa1FVRRAB!2m1!1s0x4801521913d376a5:0xe82c9f3bf11174ec"
+      },
+      {
+        "note": 1,
+        "texte": "Pas un bonjour, pas un sourire, pas un merci et pas un au-revoir. Et ça se permet de te regarder de haut quand tu entres dans le magasin. Quels lamentables commerçants vous êtes. Je suis moi même dans le commerce et j'aurais honte de me comporter comme vous. J'étais client depuis des années. Fini.",
+        "langue": "fr",
+        "date": "2026-07-23",
+        "auteur": "Christopher SARTORE",
+        "auteur_lien": "https://www.google.com/maps/contrib/107381360391163989576/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tsRlZVWkRhelJRU0hOaVpWOTZjRkZxTldWNVVuYxAB!2m1!1s0x4801521913d376a5:0xe82c9f3bf11174ec"
+      },
+      {
+        "note": 5,
+        "texte": "Tout est dans le nom. On fait des courses express et c'est tout ce qu'on attend du magasin. Même si la taille n'est pas très grande j'ai trouvé qu'il y avait du choix. Parfait pour des courses d'appoint.",
+        "langue": "fr",
+        "date": "2026-07-17",
+        "auteur": "Kevin BILLAUD",
+        "auteur_lien": "https://www.google.com/maps/contrib/100148836045180910327/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2poYWVrWm1VemRxZW5GbGNqRXRXbWwwUm1WcmVWRRAB!2m1!1s0x4801521913d376a5:0xe82c9f3bf11174ec"
+      },
+      {
+        "note": 1,
+        "texte": "Le personnel n’est pas formé. Ni en en rayonnage, ni en pratique commerciale. Malgré les erreurs d’étiquetage, ils refusent d’appliquer la loi. Si ça n’avait été que moi, je n’aurai pas pris la peine de commenter car ce n’était qu’une histoire de quelques euros. Mais en en parlant autour de moi, forcé de constater qu’ils font ça à beaucoup plus de clients. Sur tout et rien, des melons, des produits d’entretien etc. La patronne est pourtant au courrant des articles de loi car elle est la seule à faire le geste co et à reconnaître l’erreur d’étiquetage. Les autres employés eux par contre mentent en disant qu’ils ont fait des études de droit et se permettent de raconter des bêtises pour vous dissuader. Être hors la loi pour 2 euros c’est dommage. Un conseil: étiquetez correctement vos produits, ou bien appliquez la loi qui dit que le prix affiché est le prix à payer.",
+        "langue": "fr",
+        "date": "2026-07-16",
+        "auteur": "SophieTragique",
+        "auteur_lien": "https://www.google.com/maps/contrib/110825103427962195726/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tseGVUUXpWekptU2xZelgyZHFaVWwzZERsRlFXYxAB!2m1!1s0x4801521913d376a5:0xe82c9f3bf11174ec"
+      },
+      {
+        "note": 1,
+        "texte": "Je mets une étoile uniquement parce qu'il n'est pas possible d'en mettre zéro.\nJe comprends parfaitement que le personnel souhaite terminer sa journée à l'heure et je respecte les horaires d'ouverture. En revanche, lorsque les horaires affichés indiquent une fermeture le dimanche à 12 h 30, il est inadmissible de refuser l'entrée à un client arrivé à 12 h 27.\nLa porte était encore ouverte, mais dès que j'ai voulu entrer, le personnel m'a fermé les stores au nez. Si le magasin cesse d'accueillir les clients avant l'heure officielle de fermeture, il serait plus honnête de l'indiquer clairement.",
+        "langue": "fr",
+        "date": "2026-07-12",
+        "auteur": "Wendy",
+        "auteur_lien": "https://www.google.com/maps/contrib/110360492138719499924/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25KWWNGVjFVRzFRWkdRM1NYWm9RMnBIVTNGZmRYYxAB!2m1!1s0x4801521913d376a5:0xe82c9f3bf11174ec"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-11",
+    "options": {
+      "delivery": true,
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "U Express — Commerce d'alimentation à Aytré",
+    "meta_titre": "U Express à Aytré : horaires, avis, téléphone",
+    "meta_description": "U Express, commerce d'alimentation à Aytré : horaires d'ouverture, note Google 3,6/5 (570 avis), téléphone, adresse et itinéraire.",
+    "chapo": "U Express est un commerce d'alimentation au 17 Rue Jules Ferry, à Aytré. Ouvert sept jours sur sept au relevé du 11 décembre 2026. Téléphone : 05 46 44 19 02. Note Google : 3,6 sur 5 pour 570 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "U Express en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Supermarché », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 11 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de U Express",
+        "paragraphes": [
+          "Proposé : livraison.",
+          "Non proposé selon la fiche Google : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 11 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 17 Rue Jules Ferry, 17440 Aytré.",
+          "Coordonnées GPS : 46.13362, -1.11798. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter U Express",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 05 46 44 19 02, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de U Express",
+        "paragraphes": [
+          "Note de 3,6 sur 5 pour 570 avis Google au relevé du 11 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de U Express ?",
+        "r": "Au relevé du 11 décembre 2026, U Express était ouvert sept jours sur sept. Dans le détail — lundi : de 8 h 30 à 19 h 30 ; mardi : de 8 h 30 à 19 h 30 ; mercredi : de 8 h 30 à 19 h 30 ; jeudi : de 8 h 30 à 19 h 30 ; vendredi : de 8 h 30 à 19 h 30 ; samedi : de 8 h 30 à 19 h 30 ; dimanche : de 9 h à 12 h 30. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "U Express est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, U Express est ouvert de 9 h à 12 h 30 (horaires relevés le 11 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve U Express ?",
+        "r": "U Express se trouve 17 Rue Jules Ferry, 17440 Aytré. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter U Express ?",
+        "r": "Par téléphone au 05 46 44 19 02, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "U Express propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 11 décembre 2026) — livraison : oui."
+      },
+      {
+        "q": "U Express est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-11"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-11"
+  }
+}

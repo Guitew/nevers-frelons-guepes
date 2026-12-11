@@ -1,5 +1,129 @@
 [
   {
+    "date": "2026-12-11T03:22:46.974Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJOZyaYHo9kkcR2XhfVQA6FiE",
+    "nom": "Mondial Market",
+    "url": "/commerces-alimentation/belfort/mondial-market/"
+  },
+  {
+    "date": "2026-12-11T03:22:46.926Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJTUlIxq4G50cRBvC5-bo-AFY",
+    "nom": "Gymnase Raymond Briard",
+    "url": "/loisirs-sport-culture/beauvais/gymnase-raymond-briard/"
+  },
+  {
+    "date": "2026-12-11T03:22:45.997Z",
+    "type": "retrait-410",
+    "id": "ChIJtZySSHRL6EcRd0O_nH8fPHQ",
+    "nom": "Bar de la Neuville",
+    "url": "/cafes-bars/laon/bar-de-la-neuville/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-11T03:21:54.736Z",
+    "type": "backlink-absent",
+    "id": "ChIJd4bjWbLykkcR8VsGgYDGF2w",
+    "nom": "Fabien Mourey",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-11T03:21:54.837Z",
+    "type": "backlink-absent",
+    "id": "ChIJM6CK9GCL4kcR4cxBAT6jiSI",
+    "nom": "Le Bistroz",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-11T03:21:54.993Z",
+    "type": "backlink-absent",
+    "id": "ChIJQ5mdRVxv5kcRFu8NBkne6Cg",
+    "nom": "Les Agnettes",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-11T03:21:55.104Z",
+    "type": "backlink-absent",
+    "id": "ChIJ290ka7vStRIRwFlf2U6yDRM",
+    "nom": "Recycl' auto pièces Nîmes",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-11T03:21:55.181Z",
+    "type": "backlink-absent",
+    "id": "ChIJpXbTExlSAUgR7HQR8TufLOg",
+    "nom": "U Express",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-11T03:21:57.460Z",
+    "type": "backlink-present",
+    "id": "ChIJl7nxsI-16UcR6SJj8WGP3D8",
+    "nom": "garage des minimes",
+    "url": "https://andpro.fr/vitrine-locale/garages-automobile/laon/garage-des-minimes/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-11T03:21:57.686Z",
+    "type": "backlink-present",
+    "id": "ChIJE4O4Sqb85EcRS18STkmpXgA",
+    "nom": "Sa Cars Dunois",
+    "url": "https://andpro.fr/vitrine-locale/services-aux-particuliers/saint-jean-de-braye/sa-cars-dunois/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-11T03:21:54.082Z",
+    "type": "publication",
+    "id": "ChIJQ5mdRVxv5kcRFu8NBkne6Cg",
+    "nom": "Les Agnettes",
+    "url": "/cafes-bars/gennevilliers/les-agnettes/",
+    "categorie": "cafes-bars",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-11T03:21:54.167Z",
+    "type": "publication",
+    "id": "ChIJpXbTExlSAUgR7HQR8TufLOg",
+    "nom": "U Express",
+    "url": "/commerces-alimentation/aytre/u-express/",
+    "categorie": "commerces-alimentation",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-11T03:21:54.252Z",
+    "type": "publication",
+    "id": "ChIJ290ka7vStRIRwFlf2U6yDRM",
+    "nom": "Recycl' auto pièces Nîmes",
+    "url": "/garages-automobile/nimes/recycl-auto-pieces-nimes/",
+    "categorie": "garages-automobile",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-11T03:21:54.336Z",
+    "type": "publication",
+    "id": "ChIJd4bjWbLykkcR8VsGgYDGF2w",
+    "nom": "Fabien Mourey",
+    "url": "/boulangeries-patisseries/echenoz-la-meline/fabien-mourey/",
+    "categorie": "boulangeries-patisseries",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-11T03:21:54.424Z",
+    "type": "publication",
+    "id": "ChIJM6CK9GCL4kcR4cxBAT6jiSI",
+    "nom": "Le Bistroz",
+    "url": "/restaurants/yvre-l-eveque/le-bistroz/",
+    "categorie": "restaurants",
+    "source": "google-places"
+  },
+  {
     "date": "2026-12-10T20:47:26.964Z",
     "type": "suggestion-soumise",
     "id": "ChIJ21egfK_VEEgR2wvutXnIsbM",
