@@ -28,7 +28,7 @@
     "longitude": 2.311681
   },
   "note": 3.8,
-  "avis": 2644,
+  "avis": 2647,
   "horaires": [
     {
       "jour": 0,
@@ -106,15 +106,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=15197876654030398218&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://www.bricomarche.com/magasin/carcassonne-salvaza---bricolage/12353?store=12353&utm_source=gmb",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
+    "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-11-20T13:57:57.143Z",
-    "echecs": 5,
-    "url_detectee": null
+    "derniere_verification": "2026-12-11T21:54:01.664Z",
+    "echecs": 6,
+    "url_detectee": "https://www.bricomarche.com/magasin/carcassonne-salvaza---bricolage/12353?store=12353&utm_source=gmb"
   },
   "suggestion": {
     "etat": "en-attente",
@@ -126,7 +126,7 @@
   "dates": {
     "collecte": "2026-10-08",
     "publication": "2026-10-08",
-    "maj": "2026-11-20"
+    "maj": "2026-12-11"
   },
   "source": "google-places",
   "redaction": {

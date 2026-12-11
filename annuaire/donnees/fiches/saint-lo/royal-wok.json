@@ -1,0 +1,348 @@
+{
+  "id": "ChIJkxEanv2VC0gRlGF9dsAlIfE",
+  "slug": "royal-wok",
+  "nom": "Royal Wok",
+  "categorie": "restaurants",
+  "categorie_gmb": "Restaurant chinois",
+  "type_principal": "chinese_restaurant",
+  "types": [
+    "chinese_restaurant",
+    "sushi_restaurant",
+    "japanese_restaurant",
+    "restaurant",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Saint-Lô",
+  "ville_slug": "saint-lo",
+  "adresse": {
+    "rue": "1434 Avenue de Paris",
+    "code_postal": "50000",
+    "departement": "50",
+    "region": "Normandie",
+    "pays": "France",
+    "complete": "1434 Av. de Paris, 50000 Saint-Lô"
+  },
+  "telephone": "02 14 16 49 01",
+  "geo": {
+    "latitude": 49.1159934,
+    "longitude": -1.0554348999999998
+  },
+  "note": 4,
+  "avis": 1203,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "14:30"
+        ],
+        [
+          "19:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "14:30"
+        ],
+        [
+          "19:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "14:30"
+        ],
+        [
+          "19:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "14:30"
+        ],
+        [
+          "19:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "14:30"
+        ],
+        [
+          "19:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "14:30"
+        ],
+        [
+          "19:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "14:30"
+        ],
+        [
+          "19:00",
+          "22:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant",
+    "Places assises accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=17375210345923961236&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-11T21:54:01.664Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-11"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-11",
+    "publication": "2026-12-11",
+    "maj": "2026-12-11"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-11",
+    "liste": [
+      {
+        "note": 3,
+        "texte": "Personnel très poli et avenant\nMalheureusement, la cuisine n’est pas terrible . Le choix au buffet n’est pas énorme , beaucoup de plat chaud qui était froid , bac souvent vide , la sauce du wok est vraiment très peu épaisse . C’est dommage",
+        "langue": "fr",
+        "date": "2026-11-21",
+        "auteur": "Nathan CLT",
+        "auteur_lien": "https://www.google.com/maps/contrib/109956397620839415245/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25GMlNGbGxiV2wzU0VwTFdtTXpWRWRVVEhWRlkwRRAB!2m1!1s0x480b95fd9e1a1193:0xf12125c0767d6194"
+      },
+      {
+        "note": 3,
+        "texte": "Pas beaucoup de choix et certains aliments manquaient de saveur ce qui donnait l’impression que ce n’était pas fait maison.\nLa propreté de la salle de restauration est là même un peu trop là car pendant qu’on prenait le dessert a 21h40 ça passait la serpillière à côté de nous pour nous inciter à partir plus vite alors que l’établissement ferme à 22h. En revanche, la propreté des toilettes est à prendre un peu plus à cœur svp. Malgré cela, la personne qui nous a installé est très gentille.",
+        "langue": "fr",
+        "date": "2026-11-09",
+        "auteur": "Lea Sautot",
+        "auteur_lien": "https://www.google.com/maps/contrib/102777726832306900290/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25GeVRXRkVhRlYyT0VaWExWQlVaMkpJZWt4VVdXYxAB!2m1!1s0x480b95fd9e1a1193:0xf12125c0767d6194"
+      },
+      {
+        "note": 2,
+        "texte": "Je suis venu déjeuner ce midi et l'expérience n'a pas été satisfaisante. La nourriture manquait de saveur, le choix était très limité et il n'y avait pas de fromage. De plus, les portions de viande étaient minim dans les plats. Par ailleurs, concernant l'hygiène, je déconseille d'utiliser les rehausseurs pour enfants, car les côtés étaient très sales.",
+        "langue": "fr",
+        "date": "2026-09-14",
+        "auteur": "Angelique Cherifi",
+        "auteur_lien": "https://www.google.com/maps/contrib/100111090454550686166/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s5blJ6a3lhbUpUT1RKSVgzWmtabVY2YXpCUE1uYxAB!2m1!1s0x480b95fd9e1a1193:0xf12125c0767d6194"
+      },
+      {
+        "note": 3,
+        "texte": "Arrivée à 20h30.\nPas de réassort des sushis et makis.\nUn nem supplément cheveux.\nLes beignets de crevettes bof.\nNiveau propreté moyen.\nPremière et dernière fois.\nLe tous pour un tarifs élevés 43€ à deux.",
+        "langue": "fr",
+        "date": "2026-08-06",
+        "auteur": "Sophie",
+        "auteur_lien": "https://www.google.com/maps/contrib/106484848755413781682/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pGMlprOW9NMFJZY2xNd2JqWmlaMkZLV1ZWc2RsRRAB!2m1!1s0x480b95fd9e1a1193:0xf12125c0767d6194"
+      },
+      {
+        "note": 5,
+        "texte": "Nous sommes venus pour le diner dès l'ouverture à 19h. Le personnel est très accueillant, souriant. Service impeccable, un excellent rapport qualité prix pour le buffet à volonté (18,5€ par adulte le soir) avec un large choix de plats et le wok indispensable.",
+        "langue": "fr",
+        "date": "2026-01-28",
+        "auteur": "Lulu F",
+        "auteur_lien": "https://www.google.com/maps/contrib/108165266875618846907/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xkc1VVWjBUalIxZGs5dlduVmplVXByWkVka2NXYxAB!2m1!1s0x480b95fd9e1a1193:0xf12125c0767d6194"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-11",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "reservable": true,
+      "outdoorSeating": false,
+      "servesBreakfast": false,
+      "servesBrunch": false,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesVegetarianFood": true,
+      "servesCoffee": true,
+      "servesBeer": true,
+      "servesWine": true,
+      "servesCocktails": true,
+      "menuForChildren": true,
+      "goodForChildren": true,
+      "goodForGroups": true,
+      "goodForWatchingSports": false,
+      "liveMusic": false,
+      "allowsDogs": false,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Royal Wok — Restaurant à Saint-Lô",
+    "meta_titre": "Royal Wok à Saint-Lô : horaires, avis, téléphone",
+    "meta_description": "Royal Wok, restaurant à Saint-Lô : horaires d'ouverture, note Google 4/5 (1203 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Royal Wok exerce l'activité de restaurant au 1434 Avenue de Paris, à Saint-Lô. Ouvert sept jours sur sept au relevé du 11 décembre 2026. Téléphone : 02 14 16 49 01. Note Google : 4 sur 5 pour 1203 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Royal Wok en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Restaurant chinois », dans notre rubrique Restaurant.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 11 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Royal Wok",
+        "paragraphes": [
+          "Proposé : sur place, à emporter, réservation possible, déjeuner, dîner, plats végétariens, café, bière, vin, cocktails, menu enfant, adapté aux enfants, adapté aux groupes et toilettes.",
+          "Non proposé selon la fiche Google : livraison, terrasse, petit-déjeuner, brunch, retransmissions sportives, musique live et chiens acceptés.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 11 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 1434 Avenue de Paris, 50000 Saint-Lô.",
+          "Coordonnées GPS : 49.11599, -1.05543. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Royal Wok",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 14 16 49 01, ou directement sur place aux horaires d'ouverture.",
+          "La fiche Google indique que la réservation est possible."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Royal Wok",
+        "paragraphes": [
+          "Note de 4 sur 5 pour 1203 avis Google au relevé du 11 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Royal Wok ?",
+        "r": "Au relevé du 11 décembre 2026, Royal Wok était ouvert sept jours sur sept. Dans le détail — lundi : de 12 h à 14 h 30 et de 19 h à 22 h ; mardi : de 12 h à 14 h 30 et de 19 h à 22 h ; mercredi : de 12 h à 14 h 30 et de 19 h à 22 h ; jeudi : de 12 h à 14 h 30 et de 19 h à 22 h ; vendredi : de 12 h à 14 h 30 et de 19 h à 22 h ; samedi : de 12 h à 14 h 30 et de 19 h à 22 h ; dimanche : de 12 h à 14 h 30 et de 19 h à 22 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Royal Wok est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Royal Wok est ouvert de 12 h à 14 h 30 et de 19 h à 22 h (horaires relevés le 11 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Royal Wok ?",
+        "r": "Royal Wok se trouve 1434 Av. de Paris, 50000 Saint-Lô. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Royal Wok ?",
+        "r": "Par téléphone au 02 14 16 49 01, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez Royal Wok ?",
+        "r": "Oui, la fiche Google de Royal Wok indique que la réservation est possible, par téléphone au 02 14 16 49 01."
+      },
+      {
+        "q": "Royal Wok propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 11 décembre 2026) — vente à emporter : oui ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de Royal Wok ?",
+        "r": "Google classe Royal Wok au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "Royal Wok est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-11"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-11"
+  }
+}

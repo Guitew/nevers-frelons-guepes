@@ -1,0 +1,286 @@
+{
+  "id": "ChIJWbxDGl0L4kcRX0p1ZeUstVA",
+  "slug": "ama-alencon-mecanique-automobile",
+  "nom": "AMA Alencon Mécanique Automobile",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_repair",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Saint-Germain-du-Corbéis",
+  "ville_slug": "saint-germain-du-corbeis",
+  "adresse": {
+    "rue": "Route de Fresnay",
+    "code_postal": "61000",
+    "departement": "61",
+    "region": "Normandie",
+    "pays": "France",
+    "complete": "Rte de Fresnay, 61000 Saint-Germain-du-Corbéis"
+  },
+  "telephone": "02 33 28 16 61",
+  "geo": {
+    "latitude": 48.413035900000004,
+    "longitude": 0.0728056
+  },
+  "note": 4.8,
+  "avis": 70,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=5815603857580182111&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-11T21:54:01.664Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-11"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-11",
+    "publication": "2026-12-11",
+    "maj": "2026-12-11"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-11",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Très bon accueil ils sont tous super gentils et très rapides et efficaces\nNous sommes tombés en panne d'embrayage avec notre camping car 2 jours après il était réparé et ils nous l'ont gardé le temps de nos vacances vraiment arrangeants 👍",
+        "langue": "fr",
+        "date": "2026-09-18",
+        "auteur": "Valérie Fleury",
+        "auteur_lien": "https://www.google.com/maps/contrib/116816279227899317688/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCNGJGUjNaM1pZUWxGS1RFRkJZbGRKVGpkUFVYYxAB!2m1!1s0x47e20b5d1a43bc59:0x50b52ce565754a5f"
+      },
+      {
+        "note": 5,
+        "texte": "Problème de suralimentation sur mon camping-car Fiat Ducato de 2013 en version 2,3l 150cv et 150 000 kms modèle intégral Carthago C-Tourer. Voyant moteur s'allume occasionnellement, lors de montées notamment avec ensuite un mode dégradé...\nValise diagnostique puis vérification compartiment moteur. Juste une durite et un collier abîmés.\nMerci de l'accueil et du sérieux. Garage bien organisé et très propre. La recommandation de Eric est justifiée.\nBonne continuation.",
+        "langue": "fr",
+        "date": "2026-09-13",
+        "auteur": "Bi Doune",
+        "auteur_lien": "https://www.google.com/maps/contrib/106362137459233897695/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t0SlZVRnNlbnBmTUVsd1JIVk5OV015VDIwelNFRRAB!2m1!1s0x47e20b5d1a43bc59:0x50b52ce565754a5f"
+      },
+      {
+        "note": 5,
+        "texte": "Ce garage nous a été recommandé pour son efficacité et son service client ! Testé et approuvé ! Merci pour votre réactivité ;)",
+        "langue": "fr",
+        "date": "2026-02-28",
+        "auteur": "le barbier Alexia",
+        "auteur_lien": "https://www.google.com/maps/contrib/100097703196705950500/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2twZk5tZGZWRWhvVVhnMFpuVklWMVpqTFhocWVuYxAB!2m1!1s0x47e20b5d1a43bc59:0x50b52ce565754a5f"
+      },
+      {
+        "note": 5,
+        "texte": "Très bon garage : bon accueil rapide et efficace super professionnel :venant de verneuil sur avre j’ai amené mon véhicule pour extraction de 2 bougies de préchauffage un lundi récupérer le lendemain qui dit mieux bravo bonne continuation à toutes l’équipes salutations",
+        "langue": "fr",
+        "date": "2026-02-24",
+        "auteur": "lacroix christophe",
+        "auteur_lien": "https://www.google.com/maps/contrib/116252859077420189172/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCQ1NUSmZWVTF6ZG1FMlVVSlhVMU5NWWxod1pYYxAB!2m1!1s0x47e20b5d1a43bc59:0x50b52ce565754a5f"
+      },
+      {
+        "note": 5,
+        "texte": "Très bon garage avec lequel je travaille pour divers réparations sur mon véhicule\nPersonnel compétent, tarif en adéquation avec la qualité de travail, patron très très professionnel qui n'a pas hésité une seconde pour me dépanner la vieille d'un événement important, je recommande !!",
+        "langue": "fr",
+        "date": "2026-02-16",
+        "auteur": "hugo poulet",
+        "auteur_lien": "https://www.google.com/maps/contrib/110107328409088068476/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2taNWF6TnNWR1ZVYUZOME1tUm9ZWEpUWmtsNVUwRRAB!2m1!1s0x47e20b5d1a43bc59:0x50b52ce565754a5f"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-11",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "AMA Alencon Mécanique Automobile — Garage et automobile à Saint-Germain-du-Corbéis",
+    "meta_titre": "AMA Alencon Mécanique Automobile : horaires, avis, téléphone",
+    "meta_description": "AMA Alencon Mécanique Automobile, garage et automobile à Saint-Germain-du-Corbéis : horaires d'ouverture, téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente AMA Alencon Mécanique Automobile, un garage et automobile au Route de Fresnay, à Saint-Germain-du-Corbéis. Fermé le samedi et le dimanche au relevé du 11 décembre 2026. Téléphone : 02 33 28 16 61. Note Google : 4,8 sur 5 pour 70 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "AMA Alencon Mécanique Automobile en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 11 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de AMA Alencon Mécanique Automobile",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 11 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au Route de Fresnay, 61000 Saint-Germain-du-Corbéis.",
+          "Coordonnées GPS : 48.41304, 0.07281. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter AMA Alencon Mécanique Automobile",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 33 28 16 61, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de AMA Alencon Mécanique Automobile",
+        "paragraphes": [
+          "Note de 4,8 sur 5 pour 70 avis Google au relevé du 11 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de AMA Alencon Mécanique Automobile ?",
+        "r": "Au relevé du 11 décembre 2026, AMA Alencon Mécanique Automobile était fermé le samedi et le dimanche. Dans le détail — lundi : de 8 h à 12 h et de 14 h à 18 h ; mardi : de 8 h à 12 h et de 14 h à 18 h ; mercredi : de 8 h à 12 h et de 14 h à 18 h ; jeudi : de 8 h à 12 h et de 14 h à 18 h ; vendredi : de 8 h à 12 h et de 14 h à 18 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "AMA Alencon Mécanique Automobile est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 11 décembre 2026, AMA Alencon Mécanique Automobile est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve AMA Alencon Mécanique Automobile ?",
+        "r": "AMA Alencon Mécanique Automobile se trouve Rte de Fresnay, 61000 Saint-Germain-du-Corbéis. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter AMA Alencon Mécanique Automobile ?",
+        "r": "Par téléphone au 02 33 28 16 61, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "AMA Alencon Mécanique Automobile est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-11"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-11"
+  }
+}
