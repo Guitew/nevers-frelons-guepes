@@ -1,0 +1,280 @@
+{
+  "id": "ChIJFwWr57BVrRIRzAzLU9PVqNA",
+  "slug": "le-tri-fouillis",
+  "nom": "Le Tri-Fouillis",
+  "categorie": "mode-equipement-maison",
+  "categorie_gmb": "Magasin d'ameublement et de décoration",
+  "type_principal": "home_goods_store",
+  "types": [
+    "home_goods_store",
+    "point_of_interest",
+    "store",
+    "service",
+    "establishment"
+  ],
+  "ville": "Aurillac",
+  "ville_slug": "aurillac",
+  "adresse": {
+    "rue": "Rue Jacques Prévert",
+    "code_postal": "15000",
+    "departement": "15",
+    "region": "Auvergne-Rhône-Alpes",
+    "pays": "France",
+    "complete": "Rue Jacques Prévert, 15000 Aurillac"
+  },
+  "telephone": "06 86 68 26 89",
+  "geo": {
+    "latitude": 44.916754399999995,
+    "longitude": 2.4216827
+  },
+  "note": 4.4,
+  "avis": 118,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "13:30",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "13:30",
+          "17:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=15035502459597032652&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-12T20:40:15.596Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-12"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-12",
+    "publication": "2026-12-12",
+    "maj": "2026-12-12"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-12",
+    "liste": [
+      {
+        "note": 4,
+        "texte": "C ' est vraiment le fouillis mais je trouve de tout",
+        "langue": "fr",
+        "date": "2026-10-24",
+        "auteur": "Marie Colette Terral (Marie)",
+        "auteur_lien": "https://www.google.com/maps/contrib/115156921514996556823/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4TlUzcHdkRmw0VTJaeFRuWjRkRXhUWms4NFJuYxAB!2m1!1s0x12ad55b0e7ab0517:0xd0a8d5d353cb0ccc"
+      },
+      {
+        "note": 4,
+        "texte": "Queyssac les vignes est une commune  magnifique pour  passer des vacances et visiter pleins d'autres  communes autour. Vous  prenez le temps de venir  voir les gens  sont  très  agréables.",
+        "langue": "fr",
+        "date": "2026-06-12",
+        "auteur": "Solange Rodier",
+        "auteur_lien": "https://www.google.com/maps/contrib/117660710328543694906/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25GbFZEWmZTR0Z4ZGtOWlQxVlBRVVpyVEdWTldYYxAB!2m1!1s0x12ad55b0e7ab0517:0xd0a8d5d353cb0ccc"
+      },
+      {
+        "note": 4,
+        "texte": "Une véritable caverne d'Ali-Baba, c'est un peu le bazar mais c'est le but ! Personnel sympathique, paiement CB.",
+        "langue": "fr",
+        "date": "2026-06-05",
+        "auteur": "Lionel Gangloff",
+        "auteur_lien": "https://www.google.com/maps/contrib/108483097136196204600/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t0ak0xSklkbGxOUkc0ME0zaEtXVkZUWlZaR2RYYxAB!2m1!1s0x12ad55b0e7ab0517:0xd0a8d5d353cb0ccc"
+      },
+      {
+        "note": 4,
+        "texte": "Il y a de tout, bien ranger, il faut aimer chiné...\nIl y a l'autre dépôt pour les meubles non loin à faire aussi....",
+        "langue": "fr",
+        "date": "2026-05-22",
+        "auteur": "lou na",
+        "auteur_lien": "https://www.google.com/maps/contrib/113531551814426258793/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tWNU5EWmxYMnBLYzFjemVqUlJjbWd3Y0RCTWJVRRAB!2m1!1s0x12ad55b0e7ab0517:0xd0a8d5d353cb0ccc"
+      },
+      {
+        "note": 5,
+        "texte": "L'endroit est vaste et rempli de pépites. Alors oui, il faut aimer fouiller , mais c'est bien là le propre d'une ressourcerie/ recyclerie . Si vous êtes nés après 1990 , la section jouet devrait vous donner une nostalgie immédiate .\nJe recommande vivement cet endroit ! ( Mais prenez pas tout non plus il faut m'en laisser haha)",
+        "langue": "fr",
+        "date": "2025-07-03",
+        "auteur": "Uwxvp Utilisateur161",
+        "auteur_lien": "https://www.google.com/maps/contrib/104940711555268123592/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pWaE4yZGtSM042TFV4WExVWmZZazF3VlhScGFXYxAB!2m1!1s0x12ad55b0e7ab0517:0xd0a8d5d353cb0ccc"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-12",
+    "options": {
+      "delivery": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Le Tri-Fouillis — Mode et équipement de la maison à Aurillac",
+    "meta_titre": "Le Tri-Fouillis à Aurillac : horaires, avis, téléphone",
+    "meta_description": "Le Tri-Fouillis, mode et équipement de la maison à Aurillac : horaires d'ouverture, note Google 4,4/5 (118 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Le Tri-Fouillis est une mode et équipement de la maison au Rue Jacques Prévert, à Aurillac. Ouvert sept jours sur sept au relevé du 12 décembre 2026. Téléphone : 06 86 68 26 89. Note Google : 4,4 sur 5 pour 118 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Le Tri-Fouillis en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Magasin d'ameublement et de décoration », dans notre rubrique Mode et équipement de la maison.",
+          "D'après le relevé du 12 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Le Tri-Fouillis",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : livraison.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 12 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au Rue Jacques Prévert, 15000 Aurillac.",
+          "Coordonnées GPS : 44.91675, 2.42168. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Le Tri-Fouillis",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 06 86 68 26 89, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Le Tri-Fouillis",
+        "paragraphes": [
+          "Note de 4,4 sur 5 pour 118 avis Google au relevé du 12 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Le Tri-Fouillis ?",
+        "r": "Au relevé du 12 décembre 2026, Le Tri-Fouillis était ouvert sept jours sur sept. Dans le détail — lundi : de 14 h à 18 h ; mardi : de 10 h à 18 h ; mercredi : de 10 h à 18 h ; jeudi : de 10 h à 17 h ; vendredi : de 10 h à 18 h ; samedi : de 13 h 30 à 17 h ; dimanche : de 13 h 30 à 17 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Le Tri-Fouillis est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Le Tri-Fouillis est ouvert de 13 h 30 à 17 h (horaires relevés le 12 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Le Tri-Fouillis ?",
+        "r": "Le Tri-Fouillis se trouve Rue Jacques Prévert, 15000 Aurillac. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Le Tri-Fouillis ?",
+        "r": "Par téléphone au 06 86 68 26 89, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Le Tri-Fouillis propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 12 décembre 2026) — livraison : non."
+      },
+      {
+        "q": "Le Tri-Fouillis est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-12"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-12"
+  }
+}

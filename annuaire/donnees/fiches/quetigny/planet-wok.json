@@ -27,7 +27,7 @@
     "longitude": 5.1001327
   },
   "note": 4.5,
-  "avis": 4526,
+  "avis": 4618,
   "horaires": [
     {
       "jour": 0,
@@ -135,15 +135,15 @@
     "Places assises accessibles en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=14276075602229290039&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://www.tiktok.com/@planetwok21",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
+    "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-11-21T13:25:19.557Z",
-    "echecs": 1,
-    "url_detectee": null
+    "derniere_verification": "2026-12-12T20:40:15.596Z",
+    "echecs": 2,
+    "url_detectee": "https://www.tiktok.com/@planetwok21"
   },
   "suggestion": {
     "etat": "soumise",
@@ -155,7 +155,7 @@
   "dates": {
     "collecte": "2026-11-21",
     "publication": "2026-11-21",
-    "maj": "2026-11-22"
+    "maj": "2026-12-12"
   },
   "source": "google-places",
   "avis_detail": {

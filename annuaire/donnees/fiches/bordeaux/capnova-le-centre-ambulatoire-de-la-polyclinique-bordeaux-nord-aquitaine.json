@@ -46,16 +46,16 @@
     "url_detectee": null
   },
   "suggestion": {
-    "etat": "en-attente",
-    "date_soumission": null,
-    "tentatives": 0,
+    "etat": "soumise",
+    "date_soumission": "2026-12-12",
+    "tentatives": 1,
     "date_email": "2026-12-11"
   },
   "retrait": null,
   "dates": {
     "collecte": "2026-12-11",
     "publication": "2026-12-11",
-    "maj": "2026-12-11"
+    "maj": "2026-12-12"
   },
   "source": "google-places",
   "avis_detail": {

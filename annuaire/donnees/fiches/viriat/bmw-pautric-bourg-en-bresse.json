@@ -29,7 +29,7 @@
     "longitude": 5.210061
   },
   "note": 4.5,
-  "avis": 941,
+  "avis": 942,
   "horaires": [
     {
       "jour": 0,
@@ -126,15 +126,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=12202493621922600114&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": "http://www.bresse-autosport.fr/",
+  "site_web_gmb": null,
   "statut": "publiee",
   "backlink": {
-    "etat": "externe",
+    "etat": "absent",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-11-22T13:17:07.875Z",
-    "echecs": 3,
-    "url_detectee": "http://www.bresse-autosport.fr/"
+    "derniere_verification": "2026-12-12T20:40:15.596Z",
+    "echecs": 4,
+    "url_detectee": null
   },
   "suggestion": {
     "etat": "en-attente",
@@ -146,7 +146,7 @@
   "dates": {
     "collecte": "2026-10-19",
     "publication": "2026-10-19",
-    "maj": "2026-11-22"
+    "maj": "2026-12-12"
   },
   "source": "google-places",
   "avis_detail": {

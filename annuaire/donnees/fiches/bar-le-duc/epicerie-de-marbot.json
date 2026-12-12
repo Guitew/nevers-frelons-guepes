@@ -1,0 +1,289 @@
+{
+  "id": "ChIJf0EVWn1w60cRgK45QecQMNM",
+  "slug": "epicerie-de-marbot",
+  "nom": "Epicerie De Marbot",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Épicerie",
+  "type_principal": "grocery_store",
+  "types": [
+    "grocery_store",
+    "food_store",
+    "food",
+    "store",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Bar-le-Duc",
+  "ville_slug": "bar-le-duc",
+  "adresse": {
+    "rue": "5 Place de la Chapelle",
+    "code_postal": "55000",
+    "departement": "55",
+    "region": "Grand Est",
+    "pays": "France",
+    "complete": "5 Pl. de la Chapelle, 55000 Bar-le-Duc"
+  },
+  "telephone": "03 29 46 40 77",
+  "geo": {
+    "latitude": 48.7728804,
+    "longitude": 5.1765343
+  },
+  "note": 4.6,
+  "avis": 43,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "15:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=15217681726302695040&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-12T20:40:15.596Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-12"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-12",
+    "publication": "2026-12-12",
+    "maj": "2026-12-12"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-12",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Acceuil chaleureux et services au top",
+        "langue": "fr",
+        "date": "2026-11-30",
+        "auteur": "BANZOUZI BADIATA",
+        "auteur_lien": "https://www.google.com/maps/contrib/117248534943314202630/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25OMU0zWXhVblpWYTBWTlltWXhaMmxOYlZKbFpHYxAB!2m1!1s0x47eb707d5a15417f:0xd33010e74139ae80"
+      },
+      {
+        "note": 5,
+        "texte": "Toujours utile et ça fait vivre le quartier",
+        "langue": "fr",
+        "date": "2026-07-28",
+        "auteur": "Anaïs",
+        "auteur_lien": "https://www.google.com/maps/contrib/100157394960820058400/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xvelJHMU5OM1ZxUTFwNVNrbFRiVFpqWlRObVZHYxAB!2m1!1s0x47eb707d5a15417f:0xd33010e74139ae80"
+      },
+      {
+        "note": 5,
+        "texte": "Épicerie qui donne de la vie dans le quartier de Marbot. Les propriétaires sont sympathiques. Le magasin est ouvert le dimanche, c'est une chance d'avoir ce petit commerce.",
+        "langue": "fr",
+        "date": "2024-10-30",
+        "auteur": "Nathalie Allard",
+        "auteur_lien": "https://www.google.com/maps/contrib/101373175095541932200/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURYNDVEZEtBEAE!2m1!1s0x47eb707d5a15417f:0xd33010e74139ae80"
+      },
+      {
+        "note": 1,
+        "texte": "Épicerie qui ne sert pas à grand chose vu le peu de produit, il manque de tout, il n'y a que des produit de marque bizarre. Et la personne en caisse est loin d'être sympas.",
+        "langue": "fr",
+        "date": "2023-12-15",
+        "auteur": "Louna Lovegood",
+        "auteur_lien": "https://www.google.com/maps/contrib/104953570383804866369/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURWdzdyZlNBEAE!2m1!1s0x47eb707d5a15417f:0xd33010e74139ae80"
+      },
+      {
+        "note": 4,
+        "texte": "Super pratique quand on a pas grand chose à acheter ou quand on a la fainéantise de faire 2 ou 3 km pour aller dans les autres magasins ou hyper, caissière aimable mais le caissier l'est bien moins...",
+        "langue": "fr",
+        "date": "2022-01-18",
+        "auteur": "YdX VXm",
+        "auteur_lien": "https://www.google.com/maps/contrib/115445870590294005348/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNDdjhDS3pBRRAB!2m1!1s0x47eb707d5a15417f:0xd33010e74139ae80"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-12",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Epicerie De Marbot — Commerce d'alimentation à Bar-le-Duc",
+    "meta_titre": "Epicerie De Marbot à Bar-le-Duc : horaires, avis, téléphone",
+    "meta_description": "Epicerie De Marbot, commerce d'alimentation à Bar-le-Duc : horaires d'ouverture, note Google 4,6/5 (43 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Epicerie De Marbot, commerce d'alimentation au 5 Place de la Chapelle, à Bar-le-Duc. Ouvert tous les jours sauf le lundi au relevé du 12 décembre 2026. Téléphone : 03 29 46 40 77. Note Google : 4,6 sur 5 pour 43 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Epicerie De Marbot en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Épicerie », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 12 décembre 2026, l'établissement est ouvert tous les jours sauf le lundi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Epicerie De Marbot",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 12 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 5 Place de la Chapelle, 55000 Bar-le-Duc.",
+          "Coordonnées GPS : 48.77288, 5.17653. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Epicerie De Marbot",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 29 46 40 77, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Epicerie De Marbot",
+        "paragraphes": [
+          "Note de 4,6 sur 5 pour 43 avis Google au relevé du 12 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Epicerie De Marbot ?",
+        "r": "Au relevé du 12 décembre 2026, Epicerie De Marbot était ouvert tous les jours sauf le lundi. Dans le détail — lundi : fermé ; mardi : de 9 h à 12 h et de 14 h à 19 h 30 ; mercredi : de 9 h à 12 h et de 14 h à 19 h 30 ; jeudi : de 9 h à 12 h et de 14 h à 19 h 30 ; vendredi : de 9 h à 12 h et de 14 h à 19 h 30 ; samedi : de 9 h à 12 h et de 14 h à 19 h 30 ; dimanche : de 9 h à 15 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Epicerie De Marbot est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Epicerie De Marbot est ouvert de 9 h à 15 h (horaires relevés le 12 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Epicerie De Marbot ?",
+        "r": "Epicerie De Marbot se trouve 5 Pl. de la Chapelle, 55000 Bar-le-Duc. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Epicerie De Marbot ?",
+        "r": "Par téléphone au 03 29 46 40 77, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Epicerie De Marbot est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-12"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-12"
+  }
+}

@@ -107,15 +107,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=5320905871254899243&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/commerces-alimentation/la-rochelle/superette-des-voileux/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-11-21T13:25:19.557Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-12T20:40:15.596Z",
+    "derniere_detection": "2026-12-12T20:40:15.596Z",
+    "derniere_verification": "2026-12-12T20:40:15.596Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/commerces-alimentation/la-rochelle/superette-des-voileux/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -127,7 +127,7 @@
   "dates": {
     "collecte": "2026-11-21",
     "publication": "2026-11-21",
-    "maj": "2026-11-22"
+    "maj": "2026-12-12"
   },
   "source": "google-places",
   "avis_detail": {
