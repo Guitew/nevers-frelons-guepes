@@ -1,0 +1,237 @@
+{
+  "id": "ChIJv7Aa9ILJlkcRbRo78mbCaR0",
+  "slug": "gymnase-jean-nicolas-muller",
+  "nom": "Gymnase Jean-Nicolas Muller",
+  "categorie": "loisirs-sport-culture",
+  "categorie_gmb": "Complexe sportif",
+  "type_principal": "sports_complex",
+  "types": [
+    "sports_complex",
+    "gym",
+    "sports_activity_location",
+    "health",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Strasbourg",
+  "ville_slug": "strasbourg",
+  "adresse": {
+    "rue": "34 Rue du Languedoc",
+    "code_postal": "67100",
+    "departement": "67",
+    "region": "Grand Est",
+    "pays": "France",
+    "complete": "34 Rue du Languedoc, 67100 Strasbourg"
+  },
+  "telephone": "",
+  "geo": {
+    "latitude": 48.546630099999994,
+    "longitude": 7.747747
+  },
+  "note": 4.1,
+  "avis": 160,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "18:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "16:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "18:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=2119438847060941421&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-12T03:18:32.226Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-12"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-12",
+    "publication": "2026-12-12",
+    "maj": "2026-12-12"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-12",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Salle impeccable, mais dans la salle où j'étais il ne faut pas shooter ou lancer le ballon trop haut car il pourrait être coincé quelque part… 😊",
+        "langue": "fr",
+        "date": "2026-04-17",
+        "auteur": "Edouard Roski",
+        "auteur_lien": "https://www.google.com/maps/contrib/114245234557379903034/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwQlZGTm1abEZGVVdOMmFIVXlXR1Z0UnpaTWQxRRAB!2m1!1s0x4796c982f41ab0bf:0x1d69c266f23b1a6d"
+      },
+      {
+        "note": 2,
+        "texte": "Wc: pas propre,il faut dire que c etait suf un week-end de tournoi.\nPlaces assises public :trop prêt du terrain...\nParking très petit ,difficile de stationner",
+        "langue": "fr",
+        "date": "2025-09-15",
+        "auteur": "Soleil Mzn",
+        "auteur_lien": "https://www.google.com/maps/contrib/112942312875143113202/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21OSWFVVjVja1ZCUmtaVlQyTjVXbFJyU2pSUWFYYxAB!2m1!1s0x4796c982f41ab0bf:0x1d69c266f23b1a6d"
+      },
+      {
+        "note": 5,
+        "texte": "Pour ma part, trouver un centre sportif ou l' on trouve de quoi faire, athlétisme, judo, aïkido, karaté, quilles, tir, tennis de table, footgolf, basket est plutôt rare, autant en profiter au maximum.",
+        "langue": "fr",
+        "date": "2023-12-14",
+        "auteur": "bernard hincker",
+        "auteur_lien": "https://www.google.com/maps/contrib/114922121228264782301/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURGdWFlRllnEAE!2m1!1s0x4796c982f41ab0bf:0x1d69c266f23b1a6d"
+      },
+      {
+        "note": 5,
+        "texte": "Très belle salle, les enfants ne risquent pas de glisser, grâce au sol anti glisse partout dans le gymnase, toilettes propres, des panneaux ont été placés pour se diriger, personnes bénévoles très avenants, prêtes pour à vous aider.\nJ'y étais pour un tournoi de foot salle,  mon petit neveu y a participé, bonne organisation, après le tournoi, un banquet pour les enfants et les plus grands, des gâteaux préparés par les mamans, boissons chaudes, ( chocolat, café, thé ), et fraiches. Mes neveux, leur maman et moi même, avons passé un agréable moment,  à refaire avec plaisir.\nEn espérant, qu'il y aura plein d'autres événements sportifs. ...👌👌👌",
+        "langue": "fr",
+        "date": "2019-02-23",
+        "auteur": "MOHA",
+        "auteur_lien": "https://www.google.com/maps/contrib/100840455276004801431/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNvcmZuYzlnRRAB!2m1!1s0x4796c982f41ab0bf:0x1d69c266f23b1a6d"
+      },
+      {
+        "note": 4,
+        "texte": "Beau gymnase multisports, propre et bien entretenu. Piste de quilles, salle avec parquet pour le basket (pas beaucoup de gradins malheureusement), ping pong, salle de muscu, judo... Petit parking gratuit à cet endroit. Bien situé à 5-10min du Auchan et du tram à pieds.",
+        "langue": "fr",
+        "date": "2018-04-28",
+        "auteur": "Thomas",
+        "auteur_lien": "https://www.google.com/maps/contrib/110396900192217146285/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUN3d0lmU1FnEAE!2m1!1s0x4796c982f41ab0bf:0x1d69c266f23b1a6d"
+      }
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Gymnase Jean-Nicolas Muller — Loisirs, sport et culture à Strasbourg",
+    "meta_titre": "Gymnase Jean-Nicolas Muller à Strasbourg : horaires, avis",
+    "meta_description": "Gymnase Jean-Nicolas Muller, loisirs, sport et culture à Strasbourg : horaires d'ouverture, note Google 4,1/5 (160 avis), adresse et itinéraire.",
+    "chapo": "Gymnase Jean-Nicolas Muller est un loisirs, sport et culture au 34 Rue du Languedoc, à Strasbourg. Fermé le mardi, le samedi et le dimanche au relevé du 12 décembre 2026. Note Google : 4,1 sur 5 pour 160 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Gymnase Jean-Nicolas Muller en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Complexe sportif », dans notre rubrique Loisirs, sport et culture.",
+          "D'après le relevé du 12 décembre 2026, l'établissement est fermé le mardi, le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 34 Rue du Languedoc, 67100 Strasbourg.",
+          "Coordonnées GPS : 48.54663, 7.74775. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Gymnase Jean-Nicolas Muller",
+        "paragraphes": [
+          "Aucun numéro de téléphone n'est déclaré sur la fiche Google de l'établissement : le contact se fait sur place, aux horaires indiqués."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Gymnase Jean-Nicolas Muller",
+        "paragraphes": [
+          "Note de 4,1 sur 5 pour 160 avis Google au relevé du 12 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Gymnase Jean-Nicolas Muller ?",
+        "r": "Au relevé du 12 décembre 2026, Gymnase Jean-Nicolas Muller était fermé le mardi, le samedi et le dimanche. Dans le détail — lundi : de 18 h à 20 h ; mardi : fermé ; mercredi : de 16 h à 20 h ; jeudi : de 0 h à 0 h ; vendredi : de 18 h à 20 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Gymnase Jean-Nicolas Muller est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 12 décembre 2026, Gymnase Jean-Nicolas Muller est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Gymnase Jean-Nicolas Muller ?",
+        "r": "Gymnase Jean-Nicolas Muller se trouve 34 Rue du Languedoc, 67100 Strasbourg. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Gymnase Jean-Nicolas Muller est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-12"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-12"
+  }
+}

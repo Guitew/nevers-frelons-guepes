@@ -1,0 +1,305 @@
+{
+  "id": "ChIJUS17SwxN6EcRTQmR21lPgPA",
+  "slug": "le-zef",
+  "nom": "Le Zef",
+  "categorie": "cafes-bars",
+  "categorie_gmb": "Bar",
+  "type_principal": "bar",
+  "types": [
+    "bar",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Chivy-lès-Étouvelles",
+  "ville_slug": "chivy-les-etouvelles",
+  "adresse": {
+    "rue": "1 Rue de l'Église",
+    "code_postal": "02000",
+    "departement": "02",
+    "region": "Hauts-de-France",
+    "pays": "France",
+    "complete": "1 Rue de l'Église, 02000 Chivy-lès-Étouvelles"
+  },
+  "telephone": "",
+  "geo": {
+    "latitude": 49.527732799999995,
+    "longitude": 3.5844115999999997
+  },
+  "note": 4.5,
+  "avis": 49,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "13:00"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "13:00"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "13:00"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "13:00"
+        ],
+        [
+          "16:30",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "13:00"
+        ],
+        [
+          "17:00",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "13:00"
+        ],
+        [
+          "17:00",
+          "20:30"
+        ]
+      ]
+    }
+  ],
+  "attributs": [],
+  "lien_google": "https://maps.google.com/?cid=17329938613476067661&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-12T03:18:32.226Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-12"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-12",
+    "publication": "2026-12-12",
+    "maj": "2026-12-12"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-12",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Patron très sympathique, bien accueilli ! Très bonne ambiance au bar ! Je recommande",
+        "langue": "fr",
+        "date": "2026-09-11",
+        "auteur": "Joyce Brehant",
+        "auteur_lien": "https://www.google.com/maps/contrib/109929196662319014201/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2sxTGNWaG1aMkZKV1VkVmNVbFlaVlJCYnpsVFRuYxAB!2m1!1s0x47e84d0c4b7b2d51:0xf0804f59db91094d"
+      },
+      {
+        "note": 5,
+        "texte": "Bonjour,\nJe souhaiterais savoir si vous êtes ouvert car je n’ai aucun moyen de vous contacter.\nUn colis vous a été envoyé le 19 août mais l’acheteuse de celui-ci me dit que vous êtes fermé, et donc ne peut pas venir le chercher.\nMerci d’avance.\nCordialement,\nHéloïse",
+        "langue": "fr",
+        "date": "2026-08-25",
+        "auteur": "Héloïse Beunet",
+        "auteur_lien": "https://www.google.com/maps/contrib/102048911780267231326/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t0SFVEVm9hM0ZTYUdNd1oyUlVTa0ZtYUV0QlVIYxAB!2m1!1s0x47e84d0c4b7b2d51:0xf0804f59db91094d"
+      },
+      {
+        "note": 5,
+        "texte": "Heuresement que nous avons encore des établissements de ce genre dans nos petits villages, avec de nombreux services a disposition.\nUn accueil au top, serviable et a l'écoute. Tres agreable.\nJe vous recommande de venir par vous même pour voir de vos propres yeux l'ambiance chalereuse qui règne dans cet établissement.\nA très vite au ZEF 😁",
+        "langue": "fr",
+        "date": "2026-08-18",
+        "auteur": "Gaëtan Langrand",
+        "auteur_lien": "https://www.google.com/maps/contrib/110637610161698102116/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25SU01USjBSVTF4Wnkxak5rcGlVWEl6YWpkSlZIYxAB!2m1!1s0x47e84d0c4b7b2d51:0xf0804f59db91094d"
+      },
+      {
+        "note": 1,
+        "texte": "Déplorable. Venu plusieurs fois auparavant, je trouvais ce bar fort sympathique. On voit que le gerant est tout seul maintenant pour s’occuper de son commerce. L’entretien laisse à désirer quand on  la chance de pouvoir y allé. Fermais une 1 foi sur 4 Surtout tous les week-ends jen déduis que Les soirées du patron sont très arrosés C’est dommage. La fréquentation a bien changé, n’y allait pas avec des enfants, si vous ne voulez pas entendre des grossièretés de tout les coté. Si vous avez besoin de récupérer le colis rapidement, oubliez fuyez cet établissement c’est au petit bon’heur à la chance. Regrettable.",
+        "langue": "fr",
+        "date": "2026-07-23",
+        "auteur": "Anthony Valenty",
+        "auteur_lien": "https://www.google.com/maps/contrib/109236259971118003449/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2toMmEyc3RRVkZSU2tOVGNEZExZbTlqZG5Vd01XYxAB!2m1!1s0x47e84d0c4b7b2d51:0xf0804f59db91094d"
+      },
+      {
+        "note": 5,
+        "texte": "Super endroit ! Accueil toujours chaleureux, ambiance conviviale et service au top. Que ce soit pour boire un verre, le PMU ou le tabac, on est toujours bien reçu. Je recommande sans hésiter ! 👍",
+        "langue": "fr",
+        "date": "2026-07-03",
+        "auteur": "Axel VANDENHENDE",
+        "auteur_lien": "https://www.google.com/maps/contrib/108365926613962592005/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25SNlZtWllNM040U1VaeFNUUkJPVEZwZEMxa2VtYxAB!2m1!1s0x47e84d0c4b7b2d51:0xf0804f59db91094d"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-12",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "servesBeer": true,
+      "servesWine": true,
+      "servesCocktails": true,
+      "goodForChildren": false,
+      "goodForGroups": true,
+      "goodForWatchingSports": true,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Le Zef — Café ou bar à Chivy-lès-Étouvelles",
+    "meta_titre": "Le Zef à Chivy-lès-Étouvelles : horaires, avis",
+    "meta_description": "Le Zef, café ou bar à Chivy-lès-Étouvelles : horaires d'ouverture, note Google 4,5/5 (49 avis), adresse et itinéraire.",
+    "chapo": "Cette fiche présente Le Zef, un café ou bar au 1 Rue de l'Église, à Chivy-lès-Étouvelles. Ouvert tous les jours sauf le lundi au relevé du 12 décembre 2026. Note Google : 4,5 sur 5 pour 49 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Le Zef en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Bar », dans notre rubrique Café ou bar.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 12 décembre 2026, l'établissement est ouvert tous les jours sauf le lundi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Le Zef",
+        "paragraphes": [
+          "Proposé : sur place, à emporter, bière, vin, cocktails, adapté aux groupes, retransmissions sportives et toilettes.",
+          "Non proposé selon la fiche Google : livraison et adapté aux enfants.",
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 12 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 1 Rue de l'Église, 02000 Chivy-lès-Étouvelles.",
+          "Coordonnées GPS : 49.52773, 3.58441. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Le Zef",
+        "paragraphes": [
+          "Aucun numéro de téléphone n'est déclaré sur la fiche Google de l'établissement : le contact se fait sur place, aux horaires indiqués."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Le Zef",
+        "paragraphes": [
+          "Note de 4,5 sur 5 pour 49 avis Google au relevé du 12 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Le Zef ?",
+        "r": "Au relevé du 12 décembre 2026, Le Zef était ouvert tous les jours sauf le lundi. Dans le détail — lundi : fermé ; mardi : de 8 h à 13 h et de 16 h 30 à 20 h 30 ; mercredi : de 8 h à 13 h et de 16 h 30 à 20 h 30 ; jeudi : de 8 h à 13 h et de 16 h 30 à 20 h 30 ; vendredi : de 8 h à 13 h et de 16 h 30 à 20 h 30 ; samedi : de 8 h 30 à 13 h et de 17 h à 20 h 30 ; dimanche : de 9 h à 13 h et de 17 h à 20 h 30. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Le Zef est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Le Zef est ouvert de 9 h à 13 h et de 17 h à 20 h 30 (horaires relevés le 12 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Le Zef ?",
+        "r": "Le Zef se trouve 1 Rue de l'Église, 02000 Chivy-lès-Étouvelles. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Le Zef propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 12 décembre 2026) — vente à emporter : oui ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de Le Zef ?",
+        "r": "Google classe Le Zef au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      }
+    ],
+    "genere_le": "2026-12-12"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-12"
+  }
+}

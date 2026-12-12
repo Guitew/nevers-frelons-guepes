@@ -27,7 +27,7 @@
     "longitude": 1.7830556
   },
   "note": 4.5,
-  "avis": 205,
+  "avis": 206,
   "horaires": [
     {
       "jour": 0,
@@ -130,8 +130,8 @@
     "etat": "absent",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-11-21T13:25:19.557Z",
-    "echecs": 63,
+    "derniere_verification": "2026-12-12T03:18:32.226Z",
+    "echecs": 64,
     "url_detectee": null
   },
   "suggestion": {
@@ -149,7 +149,7 @@
   "dates": {
     "collecte": "2026-09-08",
     "publication": "2026-09-08",
-    "maj": "2026-11-21"
+    "maj": "2026-12-12"
   },
   "source": "google-places",
   "redaction": {
@@ -231,7 +231,7 @@
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   "indexation": {
     "etat": "non-indexee",

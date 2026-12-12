@@ -26,8 +26,8 @@
     "latitude": 48.8611997,
     "longitude": 2.4001268
   },
-  "note": 4.7,
-  "avis": 573,
+  "note": 4.6,
+  "avis": 581,
   "horaires": [
     {
       "jour": 0,
@@ -108,15 +108,15 @@
     "Places assises accessibles en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=18161696440304138096&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://www.tiktok.com/@freshhouse_officiel",
   "statut": "retiree",
   "backlink": {
-    "etat": "absent",
+    "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-11-21T13:25:19.557Z",
-    "echecs": 11,
-    "url_detectee": null
+    "derniere_verification": "2026-12-12T03:18:32.226Z",
+    "echecs": 12,
+    "url_detectee": "https://www.tiktok.com/@freshhouse_officiel"
   },
   "suggestion": {
     "etat": "en-attente",
@@ -133,7 +133,7 @@
   "dates": {
     "collecte": "2026-10-02",
     "publication": "2026-10-02",
-    "maj": "2026-11-21"
+    "maj": "2026-12-12"
   },
   "source": "google-places",
   "redaction": {
@@ -220,13 +220,13 @@
   "statut_google": "OPERATIONAL",
   "audience": {
     "clics": 0,
-    "impressions": 214,
-    "position": 8.9,
+    "impressions": 225,
+    "position": 8.7,
     "fenetreJours": 90,
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   "avis_detail": {
     "releve": "2026-11-02",

@@ -1,0 +1,267 @@
+{
+  "id": "ChIJmSwWoXkz-UcRMTsYhpeQb9g",
+  "slug": "i-m-r-o-centre-d-imagerie-medicale-de-limoges-clinique-f-chenieux",
+  "nom": "I.M.R.O. Centre d'imagerie médicale de Limoges - Clinique F. Chénieux",
+  "categorie": "medecins-dentistes",
+  "categorie_gmb": "Clinique",
+  "type_principal": "medical_clinic",
+  "types": [
+    "medical_clinic",
+    "health",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Limoges",
+  "ville_slug": "limoges",
+  "adresse": {
+    "rue": "18 Rue du Général Catroux",
+    "code_postal": "87000",
+    "departement": "87",
+    "region": "Nouvelle-Aquitaine",
+    "pays": "France",
+    "complete": "18 Rue du Général Catroux, 87000 Limoges"
+  },
+  "telephone": "05 55 30 81 00",
+  "geo": {
+    "latitude": 45.813109,
+    "longitude": 1.285118
+  },
+  "note": 4.8,
+  "avis": 1447,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=15595843015071513393&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-12T03:18:32.226Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-12"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-12",
+    "publication": "2026-12-12",
+    "maj": "2026-12-12"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-12",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "La clinique es un lieu agréable très bien fait le seul hic parking payant. Secrétaire et personnel extrêmement agréable et compétent\nLe seul hic je pense que pour des infiltrations il devrait garder un quart d'heure 20 minutes les patients le temps de voir si tout va bien",
+        "langue": "fr",
+        "date": "2026-12-04",
+        "auteur": "Cristal claire Cc",
+        "auteur_lien": "https://www.google.com/maps/contrib/118370435481623395291/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pRMGMzSjVkMkU0VTNJME9Xd3hkRFEzTm5sUmFXYxAB!2m1!1s0x47f93379a1162c99:0xd86f909786183b31"
+      },
+      {
+        "note": 5,
+        "texte": "Très bon accueil, bienveillance, pas d'attente, local propre. Très bonne organisation. Compétences et professionnalisme des personnels de santé. Explications claires et rassurantes.",
+        "langue": "fr",
+        "date": "2026-12-02",
+        "auteur": "Michelle Zigar",
+        "auteur_lien": "https://www.google.com/maps/contrib/107452508220094026806/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25kMU1tTkpMVTlEV0Uxc056aDZVRUZDTmtwa2NHYxAB!2m1!1s0x47f93379a1162c99:0xd86f909786183b31"
+      },
+      {
+        "note": 5,
+        "texte": "Un peu de retard mais je comprends la difficulté du personnel à tenir le planning car il leur faut aussi gérer les urgences. Le personnel a été bienveillant et très professionnel. L'examen s'est bien déroulé.",
+        "langue": "fr",
+        "date": "2026-11-06",
+        "auteur": "Jean.Pierre-Marie.France PARAUD",
+        "auteur_lien": "https://www.google.com/maps/contrib/101660840441949729637/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KdVdFVkdiVjlIZVROallYRnViV0UwZDFBelNFRRAB!2m1!1s0x47f93379a1162c99:0xd86f909786183b31"
+      },
+      {
+        "note": 5,
+        "texte": "Personnel compétent, agreable pas d'attente jusqu'à l'examen. Après, un peu long, en attendant que le n° s'affiche sur l'ecran jusqu'à la remise de la carte vitale. À revoir.",
+        "langue": "fr",
+        "date": "2026-10-27",
+        "auteur": "Serge Danede",
+        "auteur_lien": "https://www.google.com/maps/contrib/108586440846570604410/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT201ME4waEhXRk10ZVhKSlQzSllXSFZxV2tZNVVGRRAB!2m1!1s0x47f93379a1162c99:0xd86f909786183b31"
+      },
+      {
+        "note": 1,
+        "texte": "Drôle de façon de répondre aux gens, la secrétaire me raccroche au nez au bout de 7' d'attente parce que je n'avais pas l'ordonnance sous les yeux alors que j'avais une autre question, je n'ai même pas eu le temps de finir ma phrase. Je comprends la tension qu'il peut y avoir à répondre à la chaîne au téléphone vaec peut-être des gens qui sont insistants, ce n'est pas mon cas, aucune raison de me raccrocher au nez comme ça.",
+        "langue": "fr",
+        "date": "2026-09-02",
+        "auteur": "Mélanie TRINQUART",
+        "auteur_lien": "https://www.google.com/maps/contrib/106818652072824196093/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xCNFowVkRlVVJRY2xKZmVFcERVVGhzZDAxbGMxRRAB!2m1!1s0x47f93379a1162c99:0xd86f909786183b31"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-12",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "I.M.R.O. Centre d'imagerie médicale de Limoges - Clinique F. Chénieux — Médecin ou dentiste à Limoges",
+    "meta_titre": "I.M.R.O. Centre d'imagerie médicale de Limoges - Clinique…",
+    "meta_description": "I.M.R.O. Centre d'imagerie médicale de Limoges - Clinique F. Chénieux, médecin ou dentiste à Limoges : horaires d'ouverture, téléphone, adresse et…",
+    "chapo": "I.M.R.O. Centre d'imagerie médicale de Limoges - Clinique F. Chénieux, médecin ou dentiste au 18 Rue du Général Catroux, à Limoges. Fermé le samedi et le dimanche au relevé du 12 décembre 2026. Téléphone : 05 55 30 81 00. Note Google : 4,8 sur 5 pour 1447 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "I.M.R.O. Centre d'imagerie médicale de Limoges - Clinique F. Chénieux en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Clinique », dans notre rubrique Médecin ou dentiste.",
+          "D'après le relevé du 12 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de I.M.R.O. Centre d'imagerie médicale de Limoges - Clinique F. Chénieux",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 12 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 18 Rue du Général Catroux, 87000 Limoges.",
+          "Coordonnées GPS : 45.81311, 1.28512. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter I.M.R.O. Centre d'imagerie médicale de Limoges - Clinique F. Chénieux",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 05 55 30 81 00, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de I.M.R.O. Centre d'imagerie médicale de Limoges - Clinique F. Chénieux",
+        "paragraphes": [
+          "Note de 4,8 sur 5 pour 1447 avis Google au relevé du 12 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de I.M.R.O. Centre d'imagerie médicale de Limoges - Clinique F. Chénieux ?",
+        "r": "Au relevé du 12 décembre 2026, I.M.R.O. Centre d'imagerie médicale de Limoges - Clinique F. Chénieux était fermé le samedi et le dimanche. Dans le détail — lundi : de 8 h à 18 h ; mardi : de 8 h à 18 h ; mercredi : de 8 h à 18 h ; jeudi : de 8 h à 18 h ; vendredi : de 8 h à 18 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "I.M.R.O. Centre d'imagerie médicale de Limoges - Clinique F. Chénieux est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 12 décembre 2026, I.M.R.O. Centre d'imagerie médicale de Limoges - Clinique F. Chénieux est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve I.M.R.O. Centre d'imagerie médicale de Limoges - Clinique F. Chénieux ?",
+        "r": "I.M.R.O. Centre d'imagerie médicale de Limoges - Clinique F. Chénieux se trouve 18 Rue du Général Catroux, 87000 Limoges. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter I.M.R.O. Centre d'imagerie médicale de Limoges - Clinique F. Chénieux ?",
+        "r": "Par téléphone au 05 55 30 81 00, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "I.M.R.O. Centre d'imagerie médicale de Limoges - Clinique F. Chénieux est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-12"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-12"
+  }
+}
