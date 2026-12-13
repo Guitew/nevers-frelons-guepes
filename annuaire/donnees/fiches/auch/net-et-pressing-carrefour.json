@@ -27,7 +27,7 @@
     "longitude": 0.5809213
   },
   "note": 4.5,
-  "avis": 23,
+  "avis": 24,
   "horaires": [
     {
       "jour": 0,
@@ -100,15 +100,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=11807384273011593563&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/nettoyage-hygiene/auch/net-et-pressing-carrefour/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-11-23T15:54:47.675Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-13T19:52:20.064Z",
+    "derniere_detection": "2026-12-13T19:52:20.064Z",
+    "derniere_verification": "2026-12-13T19:52:20.064Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/nettoyage-hygiene/auch/net-et-pressing-carrefour/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -120,7 +120,7 @@
   "dates": {
     "collecte": "2026-11-23",
     "publication": "2026-11-23",
-    "maj": "2026-11-24"
+    "maj": "2026-12-13"
   },
   "source": "google-places",
   "avis_detail": {

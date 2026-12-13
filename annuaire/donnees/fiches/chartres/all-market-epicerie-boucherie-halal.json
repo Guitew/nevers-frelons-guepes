@@ -1,0 +1,302 @@
+{
+  "id": "ChIJXQ6-ubwN5EcRCkT53UyGRO4",
+  "slug": "all-market-epicerie-boucherie-halal",
+  "nom": "All Market Épicerie Boucherie Halal",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Épicerie",
+  "type_principal": "grocery_store",
+  "types": [
+    "grocery_store",
+    "food_store",
+    "food",
+    "point_of_interest",
+    "store",
+    "establishment"
+  ],
+  "ville": "Chartres",
+  "ville_slug": "chartres",
+  "adresse": {
+    "rue": "22 Rue Francis Vovelle",
+    "code_postal": "28000",
+    "departement": "28",
+    "region": "Centre-Val de Loire",
+    "pays": "France",
+    "complete": "22 Rue Francis Vovelle, 28000 Chartres"
+  },
+  "telephone": "02 37 84 58 93",
+  "geo": {
+    "latitude": 48.4395193,
+    "longitude": 1.5153113
+  },
+  "note": 3.6,
+  "avis": 249,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "15:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:30",
+          "12:30"
+        ],
+        [
+          "15:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:30",
+          "12:30"
+        ],
+        [
+          "15:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:30",
+          "12:30"
+        ],
+        [
+          "15:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:30",
+          "13:00"
+        ],
+        [
+          "15:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:30",
+          "13:00"
+        ],
+        [
+          "15:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:30",
+          "13:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=17168995344142910474&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-13T19:52:20.064Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-13"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-13",
+    "publication": "2026-12-13",
+    "maj": "2026-12-13"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-13",
+    "liste": [
+      {
+        "note": 4,
+        "texte": "Vraiment pas mal on y retrouve un peu de tout. Les prix ne sont pas excessif, c'est abordable",
+        "langue": "fr",
+        "date": "2026-09-26",
+        "auteur": "Yas al",
+        "auteur_lien": "https://www.google.com/maps/contrib/114189573463515720754/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5M1IxVnFXVVpXUkhGSlFVWlFkMFF6Y1dKWGJrRRAB!2m1!1s0x47e40dbcb9be0e5d:0xee44864cddf9440a"
+      },
+      {
+        "note": 5,
+        "texte": "Caissière super agréable à très souvent le sourire j adore le personnel continuez ainsi",
+        "langue": "fr",
+        "date": "2026-09-04",
+        "auteur": "Karine Petin",
+        "auteur_lien": "https://www.google.com/maps/contrib/102417918209771493863/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21FM2JYUnNlbVpyVDBodmMwcHVTbUpuWVVaWk5rRRAB!2m1!1s0x47e40dbcb9be0e5d:0xee44864cddf9440a"
+      },
+      {
+        "note": 5,
+        "texte": "Très bon magasin, et personnel très professionnel et agréable !",
+        "langue": "fr",
+        "date": "2026-09-04",
+        "auteur": "Maëlyss Halgrain",
+        "auteur_lien": "https://www.google.com/maps/contrib/104261108931759859445/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25RM1RWUmtiMUJoTVdZeWNYTXROMk5qVjBWNmFVRRAB!2m1!1s0x47e40dbcb9be0e5d:0xee44864cddf9440a"
+      },
+      {
+        "note": 5,
+        "texte": "Vraiment pour la première fois les prix de la viande sont interressant",
+        "langue": "fr",
+        "date": "2026-07-05",
+        "auteur": "Marc “Rat musqué” Brown",
+        "auteur_lien": "https://www.google.com/maps/contrib/108241648117242318357/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25WVGFURTJhM1YwV25sbk9YWndha2xYT0dwTlRsRRAB!2m1!1s0x47e40dbcb9be0e5d:0xee44864cddf9440a"
+      },
+      {
+        "note": 1,
+        "texte": "J'ai été accueilli par un \"Tu veux quoi ?\". Je comprends que la politesse ne soit pas innée chez tout le monde, mais si tu n'aimes pas ton travail, ne viens pas.",
+        "langue": "fr",
+        "date": "2025-02-12",
+        "auteur": "MrMonday2012",
+        "auteur_lien": "https://www.google.com/maps/contrib/109232280133247700014/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTURBcDdUWmpRRRAB!2m1!1s0x47e40dbcb9be0e5d:0xee44864cddf9440a"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-13",
+    "options": {
+      "delivery": false,
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "All Market Épicerie Boucherie Halal — Commerce d'alimentation à Chartres",
+    "meta_titre": "All Market Épicerie Boucherie Halal à Chartres",
+    "meta_description": "All Market Épicerie Boucherie Halal, commerce d'alimentation à Chartres : horaires d'ouverture, téléphone, adresse et itinéraire.",
+    "chapo": "All Market Épicerie Boucherie Halal exerce l'activité de commerce d'alimentation au 22 Rue Francis Vovelle, à Chartres. Ouvert sept jours sur sept au relevé du 13 décembre 2026. Téléphone : 02 37 84 58 93. Note Google : 3,6 sur 5 pour 249 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "All Market Épicerie Boucherie Halal en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Épicerie », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 13 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de All Market Épicerie Boucherie Halal",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : livraison et toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 13 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 22 Rue Francis Vovelle, 28000 Chartres.",
+          "Coordonnées GPS : 48.43952, 1.51531. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter All Market Épicerie Boucherie Halal",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 37 84 58 93, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de All Market Épicerie Boucherie Halal",
+        "paragraphes": [
+          "Note de 3,6 sur 5 pour 249 avis Google au relevé du 13 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de All Market Épicerie Boucherie Halal ?",
+        "r": "Au relevé du 13 décembre 2026, All Market Épicerie Boucherie Halal était ouvert sept jours sur sept. Dans le détail — lundi : de 15 h 30 à 19 h 30 ; mardi : de 9 h 30 à 12 h 30 et de 15 h 30 à 19 h 30 ; mercredi : de 9 h 30 à 12 h 30 et de 15 h 30 à 19 h 30 ; jeudi : de 9 h 30 à 12 h 30 et de 15 h 30 à 19 h 30 ; vendredi : de 9 h 30 à 13 h et de 15 h 30 à 19 h 30 ; samedi : de 9 h 30 à 13 h et de 15 h 30 à 19 h 30 ; dimanche : de 9 h 30 à 13 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "All Market Épicerie Boucherie Halal est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, All Market Épicerie Boucherie Halal est ouvert de 9 h 30 à 13 h (horaires relevés le 13 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve All Market Épicerie Boucherie Halal ?",
+        "r": "All Market Épicerie Boucherie Halal se trouve 22 Rue Francis Vovelle, 28000 Chartres. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter All Market Épicerie Boucherie Halal ?",
+        "r": "Par téléphone au 02 37 84 58 93, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "All Market Épicerie Boucherie Halal propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 13 décembre 2026) — livraison : non."
+      },
+      {
+        "q": "All Market Épicerie Boucherie Halal est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-13"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-13"
+  }
+}

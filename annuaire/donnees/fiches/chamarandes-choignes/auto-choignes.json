@@ -1,0 +1,288 @@
+{
+  "id": "ChIJwYl6UJTl7EcRGALQ7IAWT3c",
+  "slug": "auto-choignes",
+  "nom": "Auto Choignes",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_dealer",
+    "auto_parts_store",
+    "car_repair",
+    "point_of_interest",
+    "service",
+    "store",
+    "establishment"
+  ],
+  "ville": "Chamarandes-Choignes",
+  "ville_slug": "chamarandes-choignes",
+  "adresse": {
+    "rue": "Chemin des Jardins",
+    "code_postal": "52000",
+    "departement": "52",
+    "region": "Grand Est",
+    "pays": "France",
+    "complete": "Chem. des Jardins, 52000 Chamarandes-Choignes"
+  },
+  "telephone": "03 25 01 12 10",
+  "geo": {
+    "latitude": 48.106639799999996,
+    "longitude": 5.1703462
+  },
+  "note": 4.6,
+  "avis": 51,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=8597114956658246168&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-13T19:52:20.064Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-13"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-13",
+    "publication": "2026-12-13",
+    "maj": "2026-12-13"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-13",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Garage très compétent pour la réparation difficile de mon fourgon. Le prix final n'a pas dépassé le devis . Je recommande ce garage.",
+        "langue": "fr",
+        "date": "2026-10-01",
+        "auteur": "Pat REG",
+        "auteur_lien": "https://www.google.com/maps/contrib/111041838674817887077/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xOS1gwcEdOSFJQWkZCTFIyVnRhRVJOZUdOMFgwRRAB!2m1!1s0x47ece594507a89c1:0x774f1680ecd00218"
+      },
+      {
+        "note": 5,
+        "texte": "Très contente du service rendu pour m enmenner et venir me rechercher  pour récupérer  mon véhicule  très bon travail  .les propriétaires madame et monsieur  très sympathique. Je recommande  vivement..",
+        "langue": "fr",
+        "date": "2026-09-24",
+        "auteur": "Muriel Darcq",
+        "auteur_lien": "https://www.google.com/maps/contrib/107390309336897065355/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25SNVJrTTRZV2xOUkRkNVYwUlZkSE5wVjNWVUxWRRAB!2m1!1s0x47ece594507a89c1:0x774f1680ecd00218"
+      },
+      {
+        "note": 5,
+        "texte": "Super  , après avoir fait trois garages c'est le seul qui a eu les compétences pour  dépanner mon camping car\nAccueil chaleureux à chaque visite\n\nMerci à toute l'équipe",
+        "langue": "fr",
+        "date": "2025-09-10",
+        "auteur": "Marie-Cécile Vidal",
+        "auteur_lien": "https://www.google.com/maps/contrib/106866992165287270043/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25WdGRYQTNaR1F4UW1ONE5VNVhXVU4xZWtONldGRRAB!2m1!1s0x47ece594507a89c1:0x774f1680ecd00218"
+      },
+      {
+        "note": 5,
+        "texte": "Très contente de m'être tournée vers ce garage. Sérieux tant sur le devis que sur la réparation. Equipe sympathique. Prêt d'une voiture sans problème. Je recommande.",
+        "langue": "fr",
+        "date": "2024-06-28",
+        "auteur": "Clem Msk",
+        "auteur_lien": "https://www.google.com/maps/contrib/110234495820016294342/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURMcWRManNBRRAB!2m1!1s0x47ece594507a89c1:0x774f1680ecd00218"
+      },
+      {
+        "note": 1,
+        "texte": "Grosse déception malgré les bons avis sur cet établissement visibles sur internet. Devis fait à l'emporte-pièce et complétement exagéré par rapport au travail à faire. On sent bien que le fait d'être une femme seule a dû me faire passer pour un pigeon. Au final, 1h de mon temps m'aura fait économiser la bagatelle de 310€. Au moins je sais comment me débrouiller et ne plus me faire abuser à présent.",
+        "langue": "fr",
+        "date": "2020-02-13",
+        "auteur": "stef colt",
+        "auteur_lien": "https://www.google.com/maps/contrib/105942528772661987163/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChRDSUhNMG9nS0VJQ0FnSUNzMC1rcxAB!2m1!1s0x47ece594507a89c1:0x774f1680ecd00218"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-13",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Auto Choignes — Garage et automobile à Chamarandes-Choignes",
+    "meta_titre": "Auto Choignes à Chamarandes-Choignes : horaires, avis",
+    "meta_description": "Auto Choignes, garage et automobile à Chamarandes-Choignes : horaires d'ouverture, note Google 4,6/5 (51 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Auto Choignes exerce l'activité de garage et automobile au Chemin des Jardins, à Chamarandes-Choignes. Fermé le samedi et le dimanche au relevé du 13 décembre 2026. Téléphone : 03 25 01 12 10. Note Google : 4,6 sur 5 pour 51 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Auto Choignes en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 13 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Auto Choignes",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 13 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au Chemin des Jardins, 52000 Chamarandes-Choignes.",
+          "Coordonnées GPS : 48.10664, 5.17035. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Auto Choignes",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 25 01 12 10, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Auto Choignes",
+        "paragraphes": [
+          "Note de 4,6 sur 5 pour 51 avis Google au relevé du 13 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Auto Choignes ?",
+        "r": "Au relevé du 13 décembre 2026, Auto Choignes était fermé le samedi et le dimanche. Dans le détail — lundi : de 8 h à 12 h et de 14 h à 18 h ; mardi : de 8 h à 12 h et de 14 h à 18 h ; mercredi : de 8 h à 12 h et de 14 h à 18 h ; jeudi : de 8 h à 12 h et de 14 h à 18 h ; vendredi : de 8 h à 12 h et de 14 h à 17 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Auto Choignes est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 13 décembre 2026, Auto Choignes est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Auto Choignes ?",
+        "r": "Auto Choignes se trouve Chem. des Jardins, 52000 Chamarandes-Choignes. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Auto Choignes ?",
+        "r": "Par téléphone au 03 25 01 12 10, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Auto Choignes est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-13"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-13"
+  }
+}

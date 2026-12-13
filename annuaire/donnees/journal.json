@@ -1,5 +1,149 @@
 [
   {
+    "date": "2026-12-13T19:52:57.265Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJF7RZgDBT80cR2cAy62_Orp8",
+    "nom": "IDÉAL SUPERMARCHÉ Bourg-en-Bresse",
+    "url": "/commerces-alimentation/bourg-en-bresse/ideal-supermarche-bourg-en-bresse/"
+  },
+  {
+    "date": "2026-12-13T19:52:57.214Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJp2Htj2d9shIRqNQWGR4le0Q",
+    "nom": "Espace Souss",
+    "url": "/commerces-alimentation/onet-le-chateau/espace-souss/"
+  },
+  {
+    "date": "2026-12-13T19:52:57.164Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJeQELuHNv_0cRav39-c2uCf0",
+    "nom": "Trelissac",
+    "url": "/commerces-alimentation/trelissac/trelissac/"
+  },
+  {
+    "date": "2026-12-13T19:52:57.109Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJv_Bj-39VAUgR3e9gscbW_yU",
+    "nom": "Chez Pichette",
+    "url": "/restaurants/l-houmeau/chez-pichette/"
+  },
+  {
+    "date": "2026-12-13T19:52:57.048Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJ6RwQnkTQzRIROJP6caW9xgk",
+    "nom": "Boucherie Hallal SAMARA حلال",
+    "url": "/commerces-alimentation/nice/boucherie-hallal-samara/"
+  },
+  {
+    "date": "2026-12-13T19:52:20.166Z",
+    "type": "backlink-absent",
+    "id": "ChIJXQ6-ubwN5EcRCkT53UyGRO4",
+    "nom": "All Market Épicerie Boucherie Halal",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-13T19:52:20.252Z",
+    "type": "backlink-absent",
+    "id": "ChIJwYl6UJTl7EcRGALQ7IAWT3c",
+    "nom": "Auto Choignes",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-13T19:52:20.304Z",
+    "type": "backlink-absent",
+    "id": "ChIJGbc0CU2NkkcRE4aS0OsB73o",
+    "nom": "Garage Marchiori",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-13T19:52:20.353Z",
+    "type": "backlink-absent",
+    "id": "ChIJNVvq_0OQi0cRvA6S7ZnJhUg",
+    "nom": "Isabel-Maria Torres-Hureau",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-13T19:52:20.431Z",
+    "type": "backlink-absent",
+    "id": "ChIJg8U6625v5kcRyOznTI7-kw8",
+    "nom": "NINA BAZAR VOLTAIRE",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-13T19:52:20.564Z",
+    "type": "backlink-present",
+    "id": "ChIJobBhRDadqRIRW9FjJ3BB3KM",
+    "nom": "Net et Pressing Carrefour",
+    "url": "https://andpro.fr/vitrine-locale/nettoyage-hygiene/auch/net-et-pressing-carrefour/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-13T19:52:20.622Z",
+    "type": "backlink-present",
+    "id": "ChIJu2uIa91_-UcROnKcSBBj9AQ",
+    "nom": "Station Lavage LE RORQUAL - Self-service 24h/24h 7j/7",
+    "url": "https://andpro.fr/vitrine-locale/garages-automobile/gueret/station-lavage-le-rorqual-self-service-24h-24h-7j-7/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-13T19:52:21.232Z",
+    "type": "backlink-externe",
+    "id": "ChIJo0ObIp4frBIR0JHDNX9tBns",
+    "nom": "Transports Alain Barrau SARL",
+    "url": "https://www.linkedin.com/company/sarl-transports-alain-barrau",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-13T19:52:19.377Z",
+    "type": "publication",
+    "id": "ChIJXQ6-ubwN5EcRCkT53UyGRO4",
+    "nom": "All Market Épicerie Boucherie Halal",
+    "url": "/commerces-alimentation/chartres/all-market-epicerie-boucherie-halal/",
+    "categorie": "commerces-alimentation",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-13T19:52:19.484Z",
+    "type": "publication",
+    "id": "ChIJwYl6UJTl7EcRGALQ7IAWT3c",
+    "nom": "Auto Choignes",
+    "url": "/garages-automobile/chamarandes-choignes/auto-choignes/",
+    "categorie": "garages-automobile",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-13T19:52:19.591Z",
+    "type": "publication",
+    "id": "ChIJGbc0CU2NkkcRE4aS0OsB73o",
+    "nom": "Garage Marchiori",
+    "url": "/garages-automobile/echenoz-la-meline/garage-marchiori/",
+    "categorie": "garages-automobile",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-13T19:52:19.813Z",
+    "type": "publication",
+    "id": "ChIJNVvq_0OQi0cRvA6S7ZnJhUg",
+    "nom": "Isabel-Maria Torres-Hureau",
+    "url": "/nettoyage-hygiene/sevrier/isabel-maria-torres-hureau/",
+    "categorie": "nettoyage-hygiene",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-13T19:52:19.925Z",
+    "type": "publication",
+    "id": "ChIJg8U6625v5kcRyOznTI7-kw8",
+    "nom": "NINA BAZAR VOLTAIRE",
+    "url": "/commerces-alimentation/asnieres-sur-seine/nina-bazar-voltaire/",
+    "categorie": "commerces-alimentation",
+    "source": "google-places"
+  },
+  {
     "date": "2026-12-13T01:59:45.294Z",
     "type": "suggestion-soumise",
     "id": "ChIJFwWr57BVrRIRzAzLU9PVqNA",
