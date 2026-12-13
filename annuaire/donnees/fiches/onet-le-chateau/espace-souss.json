@@ -1,0 +1,307 @@
+{
+  "id": "ChIJp2Htj2d9shIRqNQWGR4le0Q",
+  "slug": "espace-souss",
+  "nom": "Espace Souss",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Supermarché",
+  "type_principal": "supermarket",
+  "types": [
+    "supermarket",
+    "grocery_store",
+    "food_store",
+    "food",
+    "store",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Onet-le-Château",
+  "ville_slug": "onet-le-chateau",
+  "adresse": {
+    "rue": "251 Rue de la Prade",
+    "code_postal": "12850",
+    "departement": "12",
+    "region": "Occitanie",
+    "pays": "France",
+    "complete": "251 Rue de la Prade, 12850 Onet-le-Château"
+  },
+  "telephone": "05 65 61 09 52",
+  "geo": {
+    "latitude": 44.361186599999996,
+    "longitude": 2.5969524
+  },
+  "note": 4.4,
+  "avis": 93,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "13:00"
+        ],
+        [
+          "14:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "13:00"
+        ],
+        [
+          "14:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "13:00"
+        ],
+        [
+          "14:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "13:00"
+        ],
+        [
+          "14:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "15:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "13:00"
+        ],
+        [
+          "14:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "13:00"
+        ],
+        [
+          "15:00",
+          "19:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=4934578627914683560&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-13T01:58:50.335Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-13"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-13",
+    "publication": "2026-12-13",
+    "maj": "2026-12-13"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-13",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Belle découverte ! Accueil au top et belle sélection culturelle, je recommande .",
+        "langue": "fr",
+        "date": "2026-11-19",
+        "auteur": "Chiraz Akrour",
+        "auteur_lien": "https://www.google.com/maps/contrib/114731256947578126550/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4YWJUWnROa3hGYWpSV00wb3lRVVF0UVZNMUxVRRAB!2m1!1s0x12b27d678fed61a7:0x447b251e1916d4a8"
+      },
+      {
+        "note": 5,
+        "texte": "Découvert lors d'un too good to go. Généreux et diversifié. Beaucoup de choix dans ce magasin impeccable. Accueil très agréable. Coin plats à emporter et vitrine pâtisserie orientale qui va certainement me faire revenir. Franchement : vaut le déplacement. À tester !",
+        "langue": "fr",
+        "date": "2026-09-20",
+        "auteur": "Claire Beranger",
+        "auteur_lien": "https://www.google.com/maps/contrib/114710400376629736155/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tabFpHVXlORFZsWVMxeGMzYzVhSEV0VWpKYVYzYxAB!2m1!1s0x12b27d678fed61a7:0x447b251e1916d4a8"
+      },
+      {
+        "note": 5,
+        "texte": "Après avoir testé leur pizza j’étais obligé de laisser un avis, rapport qualité/prix IMBATTABLE !!\nLes produits sont de très bonnes qualité et ça se sent, pâte, sauce et garnitures rien à dire !\nDe plus le personnel est très sympathique et professionnel, je recommande vivement !!",
+        "langue": "fr",
+        "date": "2026-03-29",
+        "auteur": "Reda",
+        "auteur_lien": "https://www.google.com/maps/contrib/110806918419638559471/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xWc1NISm1UMll4V1U5QlZWSk1UMU5WVkdwWlFtYxAB!2m1!1s0x12b27d678fed61a7:0x447b251e1916d4a8"
+      },
+      {
+        "note": 5,
+        "texte": "J’ai eu l’occasion de goûter plusieurs plats de son nouveau projet snack/traiteur qui est juste trop bon. Les pizza sont juste excellente ( surtout celle au kiri). Un nouveau projet sur Rodez qui nous régale.\nMerci au cuisinier.",
+        "langue": "fr",
+        "date": "2026-03-09",
+        "auteur": "yuness aicha",
+        "auteur_lien": "https://www.google.com/maps/contrib/107404612410289362337/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xRdFVsSlJUSEZ3UlhoWVpVa3RVSFZ6UzJWV05rRRAB!2m1!1s0x12b27d678fed61a7:0x447b251e1916d4a8"
+      },
+      {
+        "note": 5,
+        "texte": "Je recommande.\nLe magasin est ouvert tous les jours et même le dimanche . On y trouve des produits du monde entier, des produits surgelés et frais variés. Mes enfants raffolent de leurs tenders! La boucherie propose de la viande de qualité. Tout Le personnel est vraiment agréable et serviable.",
+        "langue": "fr",
+        "date": "2026-01-11",
+        "auteur": "Farida Zina",
+        "auteur_lien": "https://www.google.com/maps/contrib/104141966891369010717/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2swMVUzSlFPWEJ3VWtaVmFHTTNMVE5HUVcxRlYxRRAB!2m1!1s0x12b27d678fed61a7:0x447b251e1916d4a8"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-13",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Espace Souss — Commerce d'alimentation à Onet-le-Château",
+    "meta_titre": "Espace Souss à Onet-le-Château : horaires, avis, téléphone",
+    "meta_description": "Espace Souss, commerce d'alimentation à Onet-le-Château : horaires d'ouverture, note Google 4,4/5 (93 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Espace Souss, un commerce d'alimentation au 251 Rue de la Prade, à Onet-le-Château. Ouvert sept jours sur sept au relevé du 13 décembre 2026. Téléphone : 05 65 61 09 52. Note Google : 4,4 sur 5 pour 93 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Espace Souss en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Supermarché », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 13 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Espace Souss",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 13 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 251 Rue de la Prade, 12850 Onet-le-Château.",
+          "Coordonnées GPS : 44.36119, 2.59695. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Espace Souss",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 05 65 61 09 52, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Espace Souss",
+        "paragraphes": [
+          "Note de 4,4 sur 5 pour 93 avis Google au relevé du 13 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Espace Souss ?",
+        "r": "Au relevé du 13 décembre 2026, Espace Souss était ouvert sept jours sur sept. Dans le détail — lundi : de 9 h à 13 h et de 14 h 30 à 19 h 30 ; mardi : de 9 h à 13 h et de 14 h 30 à 19 h 30 ; mercredi : de 9 h à 13 h et de 14 h 30 à 19 h 30 ; jeudi : de 9 h à 13 h et de 14 h 30 à 19 h 30 ; vendredi : de 9 h à 12 h et de 15 h à 19 h 30 ; samedi : de 9 h à 13 h et de 14 h 30 à 19 h 30 ; dimanche : de 10 h à 13 h et de 15 h à 19 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Espace Souss est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Espace Souss est ouvert de 10 h à 13 h et de 15 h à 19 h (horaires relevés le 13 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Espace Souss ?",
+        "r": "Espace Souss se trouve 251 Rue de la Prade, 12850 Onet-le-Château. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Espace Souss ?",
+        "r": "Par téléphone au 05 65 61 09 52, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Espace Souss est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-13"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-13"
+  }
+}

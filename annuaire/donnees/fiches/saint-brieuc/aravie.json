@@ -110,8 +110,8 @@
     "etat": "absent",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-11-23T15:54:47.675Z",
-    "echecs": 2,
+    "derniere_verification": "2026-12-13T01:58:50.335Z",
+    "echecs": 3,
     "url_detectee": null
   },
   "suggestion": {
@@ -124,7 +124,7 @@
   "dates": {
     "collecte": "2026-11-04",
     "publication": "2026-11-04",
-    "maj": "2026-11-23"
+    "maj": "2026-12-13"
   },
   "source": "google-places",
   "avis_detail": {
@@ -268,13 +268,13 @@
   "statut_google": "OPERATIONAL",
   "audience": {
     "clics": 0,
-    "impressions": 374,
-    "position": 8.2,
+    "impressions": 385,
+    "position": 8.1,
     "fenetreJours": 90,
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   "indexation": {
     "etat": "indexee",
@@ -283,6 +283,6 @@
     "derniere_exploration": null,
     "canonique_google": null,
     "source": "impressions",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   }
 }

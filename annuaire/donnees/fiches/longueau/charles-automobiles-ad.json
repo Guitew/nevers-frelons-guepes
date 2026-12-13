@@ -27,7 +27,7 @@
     "longitude": 2.3574147
   },
   "note": 4.9,
-  "avis": 993,
+  "avis": 1020,
   "horaires": [
     {
       "jour": 0,
@@ -122,15 +122,15 @@
     "Places assises accessibles en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=13357077225669166256&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/garages-automobile/longueau/charles-automobiles-ad/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-11-23T15:54:47.675Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-13T01:58:50.335Z",
+    "derniere_detection": "2026-12-13T01:58:50.335Z",
+    "derniere_verification": "2026-12-13T01:58:50.335Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/garages-automobile/longueau/charles-automobiles-ad/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -142,7 +142,7 @@
   "dates": {
     "collecte": "2026-11-23",
     "publication": "2026-11-23",
-    "maj": "2026-11-24"
+    "maj": "2026-12-13"
   },
   "source": "google-places",
   "avis_detail": {
@@ -281,12 +281,12 @@
   "statut_google": "OPERATIONAL",
   "audience": {
     "clics": 18,
-    "impressions": 1298,
+    "impressions": 1399,
     "position": 3.3,
     "fenetreJours": 90,
     "clicsRecents": 18,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   }
 }

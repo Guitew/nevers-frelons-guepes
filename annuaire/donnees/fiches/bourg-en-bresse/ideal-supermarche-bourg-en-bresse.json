@@ -1,0 +1,287 @@
+{
+  "id": "ChIJF7RZgDBT80cR2cAy62_Orp8",
+  "slug": "ideal-supermarche-bourg-en-bresse",
+  "nom": "IDÉAL SUPERMARCHÉ Bourg-en-Bresse",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Supermarché",
+  "type_principal": "supermarket",
+  "types": [
+    "supermarket",
+    "grocery_store",
+    "food_store",
+    "food",
+    "point_of_interest",
+    "store",
+    "establishment"
+  ],
+  "ville": "Bourg-en-Bresse",
+  "ville_slug": "bourg-en-bresse",
+  "adresse": {
+    "rue": "11 Rue Jean Marie Goujon",
+    "code_postal": "01000",
+    "departement": "01",
+    "region": "Auvergne-Rhône-Alpes",
+    "pays": "France",
+    "complete": "11 Rue Jean Marie Goujon, 01000 Bourg-en-Bresse"
+  },
+  "telephone": "04 74 23 37 92",
+  "geo": {
+    "latitude": 46.202835,
+    "longitude": 5.2462959
+  },
+  "note": 4.3,
+  "avis": 156,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:45"
+        ],
+        [
+          "13:45",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=11506361078060859609&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-13T01:58:50.335Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-13"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-13",
+    "publication": "2026-12-13",
+    "maj": "2026-12-13"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-13",
+    "liste": [
+      {
+        "note": 1,
+        "texte": "Sa faisait longtemps que je n'avait pas manger des merguez aussi immonde. Déja leurs couleur rouge vif me paraissait pour le peu artificiel. J'ai demandé donc à sentir leurs odeur puisqu'elle me paraissait suspect, on me la refusé. J'aurai du me fié à mon instinct finalement par ce que meme les enfants ont en pas voulu.",
+        "langue": "fr",
+        "date": "2026-11-20",
+        "auteur": "fdgh rtfg",
+        "auteur_lien": "https://www.google.com/maps/contrib/107136620003578987265/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xCR04xVjRaME5UVTNwT05rWndabkIxVkZoTVdYYxAB!2m1!1s0x47f353308059b417:0x9faece6feb32c0d9"
+      },
+      {
+        "note": 4,
+        "texte": "Magasin avec boucherie: tres grande variétés de viandes.  Il y a pleins de produit orientale et turc. Reste que les prix sont plus ou moins abordable. Le plus: ils mettent souvent des promos tres intéressants a voir sur leur site !!",
+        "langue": "fr",
+        "date": "2026-07-24",
+        "auteur": "David Per",
+        "auteur_lien": "https://www.google.com/maps/contrib/115576186881558454053/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25OWVZFRTJibmRaUm1OSloyVkJTelZ4UlRoa1lXYxAB!2m1!1s0x47f353308059b417:0x9faece6feb32c0d9"
+      },
+      {
+        "note": 4,
+        "texte": "Ça fait déjà un bout de temps que j'y vais. Surtout pour la qualité de la viande. Ils sont vraiment o top et avec toute une équipe vraiment professionnelle.\nSeul point, j'ai pas encore compris comment profiter des promos sur la viande lors des 3kg = prix.\nSinon, vous pouvez y aller les yeux fermés",
+        "langue": "fr",
+        "date": "2026-06-14",
+        "auteur": "Steven Steven",
+        "auteur_lien": "https://www.google.com/maps/contrib/103542602526263881545/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKSGNtb3haVUZzUW5ZM09FeHpaRGxwZVd3d00wRRAB!2m1!1s0x47f353308059b417:0x9faece6feb32c0d9"
+      },
+      {
+        "note": 1,
+        "texte": "Très déçu par le rayon boucherie. On demande régulièrement de couper les blancs de poulet en escalopes, mais la viande n'est souvent pas nettoyée. En plus, les consignes données ne sont pas toujours respectées. Quand on demande un service précis, on s'attend à ce qu'il soit fait correctement. Un sérieux manque de professionnalisme et d'attention au client.",
+        "langue": "fr",
+        "date": "2026-06-08",
+        "auteur": "Yas Ji",
+        "auteur_lien": "https://www.google.com/maps/contrib/115023986474248974648/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25GdlIwdFBRMFEzTm1relZFMW1NRzVsYUhWbmFIYxAB!2m1!1s0x47f353308059b417:0x9faece6feb32c0d9"
+      },
+      {
+        "note": 4,
+        "texte": "Idéal Supermarché à BOURG-EN-BRESSE..\nC'est une supérette spécialisée dans la vente de produits oriental et turque..\nC'est surtout un magasin de produits alimentaire..\nIl dispose d'un très bon rayon boucherie,\nIl y a aussi un grand rayon fruits et légumes frais avec beaucoup de choix.\nLes prix sont à peu près les même que chez la concurrence.",
+        "langue": "fr",
+        "date": "2026-05-08",
+        "auteur": "Sam.D",
+        "auteur_lien": "https://www.google.com/maps/contrib/101974623129475795038/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xReGJVbENiVVJtU2tSaVRreHpOVFZyYVhCMmRsRRAB!2m1!1s0x47f353308059b417:0x9faece6feb32c0d9"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-13",
+    "options": {
+      "delivery": false,
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "IDÉAL SUPERMARCHÉ Bourg-en-Bresse — Commerce d'alimentation à Bourg-en-Bresse",
+    "meta_titre": "IDÉAL SUPERMARCHÉ Bourg-en-Bresse à Bourg-en-Bresse",
+    "meta_description": "IDÉAL SUPERMARCHÉ Bourg-en-Bresse, commerce d'alimentation à Bourg-en-Bresse : horaires d'ouverture, téléphone, adresse et itinéraire.",
+    "chapo": "IDÉAL SUPERMARCHÉ Bourg-en-Bresse, commerce d'alimentation au 11 Rue Jean Marie Goujon, à Bourg-en-Bresse. Ouvert sept jours sur sept au relevé du 13 décembre 2026. Téléphone : 04 74 23 37 92. Note Google : 4,3 sur 5 pour 156 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "IDÉAL SUPERMARCHÉ Bourg-en-Bresse en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Supermarché », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 13 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de IDÉAL SUPERMARCHÉ Bourg-en-Bresse",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : livraison et toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 13 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 11 Rue Jean Marie Goujon, 01000 Bourg-en-Bresse.",
+          "Coordonnées GPS : 46.20284, 5.24630. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter IDÉAL SUPERMARCHÉ Bourg-en-Bresse",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 04 74 23 37 92, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de IDÉAL SUPERMARCHÉ Bourg-en-Bresse",
+        "paragraphes": [
+          "Note de 4,3 sur 5 pour 156 avis Google au relevé du 13 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de IDÉAL SUPERMARCHÉ Bourg-en-Bresse ?",
+        "r": "Au relevé du 13 décembre 2026, IDÉAL SUPERMARCHÉ Bourg-en-Bresse était ouvert sept jours sur sept. Dans le détail — lundi : de 8 h 30 à 19 h 30 ; mardi : de 8 h 30 à 19 h 30 ; mercredi : de 8 h 30 à 19 h 30 ; jeudi : de 8 h 30 à 19 h 30 ; vendredi : de 8 h 30 à 12 h 45 et de 13 h 45 à 19 h 30 ; samedi : de 8 h 30 à 19 h 30 ; dimanche : de 9 h à 19 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "IDÉAL SUPERMARCHÉ Bourg-en-Bresse est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, IDÉAL SUPERMARCHÉ Bourg-en-Bresse est ouvert de 9 h à 19 h (horaires relevés le 13 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve IDÉAL SUPERMARCHÉ Bourg-en-Bresse ?",
+        "r": "IDÉAL SUPERMARCHÉ Bourg-en-Bresse se trouve 11 Rue Jean Marie Goujon, 01000 Bourg-en-Bresse. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter IDÉAL SUPERMARCHÉ Bourg-en-Bresse ?",
+        "r": "Par téléphone au 04 74 23 37 92, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "IDÉAL SUPERMARCHÉ Bourg-en-Bresse propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 13 décembre 2026) — livraison : non."
+      },
+      {
+        "q": "IDÉAL SUPERMARCHÉ Bourg-en-Bresse est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-13"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-13"
+  }
+}
