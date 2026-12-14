@@ -1,0 +1,309 @@
+{
+  "id": "ChIJVSfl02cdDkgRlJOMDf6Kw4A",
+  "slug": "beer-time",
+  "nom": "Beer Time",
+  "categorie": "cafes-bars",
+  "categorie_gmb": "Bar",
+  "type_principal": "bar",
+  "types": [
+    "bar",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Trégueux",
+  "ville_slug": "tregueux",
+  "adresse": {
+    "rue": "28 Avenue Pierre Mendès France",
+    "code_postal": "22950",
+    "departement": "22",
+    "region": "Bretagne",
+    "pays": "France",
+    "complete": "28 Av. Pierre Mendès France, 22950 Trégueux"
+  },
+  "telephone": "07 82 28 73 02",
+  "geo": {
+    "latitude": 48.4902267,
+    "longitude": -2.7682208999999998
+  },
+  "note": 4.5,
+  "avis": 226,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "16:00",
+          "23:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "16:00",
+          "23:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "16:00",
+          "01:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "16:00",
+          "01:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "16:00",
+          "01:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "16:00",
+          "01:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=9278412481066996628&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-14T22:24:18.984Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-14"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-14",
+    "publication": "2026-12-14",
+    "maj": "2026-12-14"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-14",
+    "liste": [
+      {
+        "note": 1,
+        "texte": "Arrivé a 21h45 pour jouer entre ami(e)s aux flechette et on a eu la surprise en commandant une planche apero que ca fermais a 23h15. Donc déçu on a fait 40 min de route parce que l'on aime venir chez vous. Cest bien indiqué que ca ferme a 1h du matin.",
+        "langue": "fr",
+        "date": "2026-07-11",
+        "auteur": "Emilie",
+        "auteur_lien": "https://www.google.com/maps/contrib/100487726159645156771/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21FeFlYVlJVVmhUU1RWTmMwa3lTbXN4TVdSUE1WRRAB!2m1!1s0x480e1d67d3e52755:0x80c38afe0d8c9394"
+      },
+      {
+        "note": 1,
+        "texte": "Bonsoir nous sommes arrivés à 21h45 en pensant rester jusqu’à 1h du matin mais en voulant commander une planche apéro on nous indique que le bar fermé à 23h15  dommage car nous avons fait  de la route pour venir",
+        "langue": "fr",
+        "date": "2026-07-11",
+        "auteur": "marie potdevin",
+        "auteur_lien": "https://www.google.com/maps/contrib/113719795918005866422/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25oeVpuUkVWakJaUm5KcVJrVjJUVXN4Y2xwdlNsRRAB!2m1!1s0x480e1d67d3e52755:0x80c38afe0d8c9394"
+      },
+      {
+        "note": 5,
+        "texte": "Un super bar familial et convivial ! Les gérants sont vraiment au top, très accueillant et chaleureux. Les serveurs sont à l’écoute et toujours souriants. On s’y sent comme à la maison. En plus, les prix sont très abordables, ce qui ne gâche rien ! Une belle adresse à recommander sans hésiter.",
+        "langue": "fr",
+        "date": "2025-08-18",
+        "auteur": "Le corre manon",
+        "auteur_lien": "https://www.google.com/maps/contrib/100054908833000900703/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOVE1sTmhZV05MVERCSVlYWmljVmQ0VnpaVlgzYxAB!2m1!1s0x480e1d67d3e52755:0x80c38afe0d8c9394"
+      },
+      {
+        "note": 5,
+        "texte": "Belles propositions de goûts. Jeux gratuits et terrasse avec vue. Pour 10mn, la journée ou la soirée, c’est un bon moment assuré. Weekends à thèmes: convivialité, tekno, métal ou reggae. Entré seul et sorti régalé voir avec plein de nouvelles amitiés.",
+        "langue": "fr",
+        "date": "2024-07-25",
+        "auteur": "Rémi Oger",
+        "auteur_lien": "https://www.google.com/maps/contrib/107762830307636036228/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNiZ3FHUldBEAE!2m1!1s0x480e1d67d3e52755:0x80c38afe0d8c9394"
+      },
+      {
+        "note": 5,
+        "texte": "Très bon bar, les bières sont excellente 🫶🏼 très bonne ambiance, les dames et les gars au bar sont gentil et généreux dans les verres. 🤤",
+        "langue": "fr",
+        "date": "2024-07-06",
+        "auteur": "Clément M",
+        "auteur_lien": "https://www.google.com/maps/contrib/112041407022365293005/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNyNXMzek5REAE!2m1!1s0x480e1d67d3e52755:0x80c38afe0d8c9394"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-14",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "curbsidePickup": false,
+      "reservable": true,
+      "outdoorSeating": true,
+      "servesBeer": true,
+      "servesWine": true,
+      "servesCocktails": true,
+      "goodForChildren": false,
+      "goodForGroups": true,
+      "goodForWatchingSports": true,
+      "liveMusic": true,
+      "allowsDogs": true,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Beer Time — Café ou bar à Trégueux",
+    "meta_titre": "Beer Time à Trégueux : horaires, avis, téléphone",
+    "meta_description": "Beer Time, café ou bar à Trégueux : horaires d'ouverture, note Google 4,5/5 (226 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Beer Time exerce l'activité de café ou bar au 28 Avenue Pierre Mendès France, à Trégueux. Ouvert sept jours sur sept au relevé du 14 décembre 2026. Téléphone : 07 82 28 73 02. Note Google : 4,5 sur 5 pour 226 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Beer Time en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Bar », dans notre rubrique Café ou bar.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 14 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Beer Time",
+        "paragraphes": [
+          "Proposé : sur place, à emporter, réservation possible, terrasse, bière, vin, cocktails, adapté aux groupes, retransmissions sportives, musique live, chiens acceptés et toilettes.",
+          "Non proposé selon la fiche Google : livraison, retrait en voiture et adapté aux enfants.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 14 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 28 Avenue Pierre Mendès France, 22950 Trégueux.",
+          "Coordonnées GPS : 48.49023, -2.76822. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Beer Time",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 07 82 28 73 02, ou directement sur place aux horaires d'ouverture.",
+          "La fiche Google indique que la réservation est possible."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Beer Time",
+        "paragraphes": [
+          "Note de 4,5 sur 5 pour 226 avis Google au relevé du 14 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Beer Time ?",
+        "r": "Au relevé du 14 décembre 2026, Beer Time était ouvert sept jours sur sept. Dans le détail — lundi : de 16 h à 23 h ; mardi : de 16 h à 23 h ; mercredi : de 16 h à 23 h 30 ; jeudi : de 16 h à 1 h ; vendredi : de 16 h à 1 h ; samedi : de 16 h à 1 h ; dimanche : de 16 h à 1 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Beer Time est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Beer Time est ouvert de 16 h à 1 h (horaires relevés le 14 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Beer Time ?",
+        "r": "Beer Time se trouve 28 Av. Pierre Mendès France, 22950 Trégueux. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Beer Time ?",
+        "r": "Par téléphone au 07 82 28 73 02, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez Beer Time ?",
+        "r": "Oui, la fiche Google de Beer Time indique que la réservation est possible, par téléphone au 07 82 28 73 02."
+      },
+      {
+        "q": "Beer Time propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 14 décembre 2026) — vente à emporter : oui ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de Beer Time ?",
+        "r": "Google classe Beer Time au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "Beer Time est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-14"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-14"
+  }
+}

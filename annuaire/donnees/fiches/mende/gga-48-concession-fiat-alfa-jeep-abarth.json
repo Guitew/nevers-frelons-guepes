@@ -128,15 +128,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=5072749333697442680&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": "https://andpro.fr/vitrine-locale/garages-automobile/mende/gga-48-concession-fiat-alfa-jeep-abarth/",
+  "site_web_gmb": null,
   "statut": "publiee",
   "backlink": {
-    "etat": "present",
+    "etat": "absent",
     "premiere_detection": "2026-10-05T19:16:50.211Z",
     "derniere_detection": "2026-11-25T15:31:01.414Z",
-    "derniere_verification": "2026-11-25T15:31:01.414Z",
-    "echecs": 0,
-    "url_detectee": "https://andpro.fr/vitrine-locale/garages-automobile/mende/gga-48-concession-fiat-alfa-jeep-abarth/"
+    "derniere_verification": "2026-12-14T22:24:18.984Z",
+    "echecs": 1,
+    "url_detectee": null
   },
   "suggestion": {
     "etat": "soumise",
@@ -148,7 +148,7 @@
   "dates": {
     "collecte": "2026-10-04",
     "publication": "2026-10-04",
-    "maj": "2026-11-25"
+    "maj": "2026-12-14"
   },
   "source": "google-places",
   "redaction": {

@@ -1,0 +1,310 @@
+{
+  "id": "ChIJzaeyGqpCCkgRrRD4VwH2UjY",
+  "slug": "pharmacie-champlain-7-7-caen",
+  "nom": "💊 PHARMACIE CHAMPLAIN 7/7 | Caen",
+  "categorie": "pharmacies-opticiens",
+  "categorie_gmb": "Pharmacie",
+  "type_principal": "pharmacy",
+  "types": [
+    "pharmacy",
+    "drugstore",
+    "medical_clinic",
+    "veterinary_care",
+    "consultant",
+    "wholesaler",
+    "point_of_interest",
+    "store",
+    "service",
+    "health",
+    "establishment"
+  ],
+  "ville": "Caen",
+  "ville_slug": "caen",
+  "adresse": {
+    "rue": "44 Place Champlain",
+    "code_postal": "14000",
+    "departement": "14",
+    "region": "Normandie",
+    "pays": "France",
+    "complete": "44 Pl. Champlain, 14000 Caen"
+  },
+  "telephone": "09 73 89 08 88",
+  "geo": {
+    "latitude": 49.197796999999994,
+    "longitude": -0.348379
+  },
+  "note": 4.8,
+  "avis": 123,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:30",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:30",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=3914461511769657517&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-14T22:24:18.984Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-14"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-14",
+    "publication": "2026-12-14",
+    "maj": "2026-12-14"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-14",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Une pharmacie de garde que je recommande. Suite passage aux urgences ce jour, une jeune fille nous a très bien conseillé sur l’utilisation de l’atelle Boa pour ma fille ayant une entorse. Merci pour votre accueil",
+        "langue": "fr",
+        "date": "2026-10-13",
+        "auteur": "C Mrtn",
+        "auteur_lien": "https://www.google.com/maps/contrib/112849366168426511132/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25KMk1HVXpOSEpQUlc5dFVWZ3hlVTloV1ZVMGRWRRAB!2m1!1s0x480a42aa1ab2a7cd:0x3652f60157f810ad"
+      },
+      {
+        "note": 1,
+        "texte": "Pharmacie de garde le 1er octobre, aucune réponse ni sur place ni au téléphone pour récupérer des médicaments en urgence. Aucun professionnalisme, sûrement trop occuper à dormir.",
+        "langue": "fr",
+        "date": "2026-10-01",
+        "auteur": "Andréa Chopin",
+        "auteur_lien": "https://www.google.com/maps/contrib/118358467980947220706/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pKUFNrUkdiREI2ZVd0cFptcEpkV2RuY1UxVU1sRRAB!2m1!1s0x480a42aa1ab2a7cd:0x3652f60157f810ad"
+      },
+      {
+        "note": 5,
+        "texte": "Pharmacie plus que recommandée !\nEn plus d’être ouverte 7j/7, l’équipe est bienveillante, à l’écoute et prend vraiment le temps de répondre aux questions et de donner de précieux conseils. On s’y sent très bien pris en charge !",
+        "langue": "fr",
+        "date": "2026-09-29",
+        "auteur": "Al Chirazi Hala",
+        "auteur_lien": "https://www.google.com/maps/contrib/113920644686522380577/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25WeVNEWnFTM1JSUmpSYWRXRkhRbEpCV2xabWFXYxAB!2m1!1s0x480a42aa1ab2a7cd:0x3652f60157f810ad"
+      },
+      {
+        "note": 5,
+        "texte": "Je suis venu un dimanche sans ma carte vitale, avec une ordonnance urgente à récupérer. L’équipe a été top : rapide, claire et très professionnelle. On m’a expliqué qu’avec seulement les numéros de la carte vitale et de la mutuelle, je pouvais repartir avec mes médicaments sans avancer de frais — une info précieuse que je n’avais jamais eue ailleurs !\n\nUn grand merci au jeune homme au pull rosé, vraiment sympathique et patient. Ça fait plaisir de tomber sur une pharmacie qui prend le temps avec ses clients.",
+        "langue": "fr",
+        "date": "2025-10-02",
+        "auteur": "Mireille 99",
+        "auteur_lien": "https://www.google.com/maps/contrib/111716308595507919892/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pJM2FtaEtTMDF1VmpSd1VUWllZa2RLT1U1WmNXYxAB!2m1!1s0x480a42aa1ab2a7cd:0x3652f60157f810ad"
+      },
+      {
+        "note": 5,
+        "texte": "Je recommande vivement cette pharmacie ! L'équipe officinale est vraiment au top, compétente et accueillante. La pharmacie est spacieuse et bien agencée, ce qui facilite la recherche des produits.\n\nLe pharmacien est véritablement exceptionnel, non seulement pour son expertise en matière de médicaments, mais aussi pour son empathie et son côté humain. J'ai rarement été aussi bien accueilli et pris en charge dans une officine.\n\nSi vous cherchez une pharmacie où vous vous sentirez bien et où vous serez écouté et conseillé de manière personnalisée, c'est définitivement celle-ci qu'il vous faut !",
+        "langue": "fr",
+        "date": "2025-08-31",
+        "auteur": "Ibrahim Niang",
+        "auteur_lien": "https://www.google.com/maps/contrib/104974786129889161505/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xRd09FdHVUMjk2VHpkc1dVWlRka3RLZFhFeE5sRRAB!2m1!1s0x480a42aa1ab2a7cd:0x3652f60157f810ad"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-14",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "💊 PHARMACIE CHAMPLAIN 7/7 | Caen — Pharmacie ou opticien à Caen",
+    "meta_titre": "💊 PHARMACIE CHAMPLAIN 7/7 | Caen à Caen : horaires, avis",
+    "meta_description": "💊 PHARMACIE CHAMPLAIN 7/7 | Caen, pharmacie ou opticien à Caen : horaires d'ouverture, note Google 4,8/5 (123 avis), téléphone, adresse et itinéraire.",
+    "chapo": "💊 PHARMACIE CHAMPLAIN 7/7 | Caen, pharmacie ou opticien au 44 Place Champlain, à Caen. Ouvert sept jours sur sept au relevé du 14 décembre 2026. Téléphone : 09 73 89 08 88. Note Google : 4,8 sur 5 pour 123 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "💊 PHARMACIE CHAMPLAIN 7/7 | Caen en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Pharmacie », dans notre rubrique Pharmacie ou opticien.",
+          "D'après le relevé du 14 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de 💊 PHARMACIE CHAMPLAIN 7/7 | Caen",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 14 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 44 Place Champlain, 14000 Caen.",
+          "Coordonnées GPS : 49.19780, -0.34838. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter 💊 PHARMACIE CHAMPLAIN 7/7 | Caen",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 09 73 89 08 88, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de 💊 PHARMACIE CHAMPLAIN 7/7 | Caen",
+        "paragraphes": [
+          "Note de 4,8 sur 5 pour 123 avis Google au relevé du 14 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de 💊 PHARMACIE CHAMPLAIN 7/7 | Caen ?",
+        "r": "Au relevé du 14 décembre 2026, 💊 PHARMACIE CHAMPLAIN 7/7 | Caen était ouvert sept jours sur sept. Dans le détail — lundi : de 9 h à 12 h 30 et de 14 h à 19 h ; mardi : de 9 h à 12 h 30 et de 14 h à 19 h ; mercredi : de 9 h à 12 h 30 et de 14 h à 19 h ; jeudi : de 9 h à 12 h 30 et de 14 h à 19 h ; vendredi : de 9 h à 12 h 30 et de 14 h à 19 h ; samedi : de 9 h 30 à 12 h 30 et de 14 h à 18 h ; dimanche : de 9 h 30 à 12 h 30 et de 14 h à 18 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "💊 PHARMACIE CHAMPLAIN 7/7 | Caen est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, 💊 PHARMACIE CHAMPLAIN 7/7 | Caen est ouvert de 9 h 30 à 12 h 30 et de 14 h à 18 h (horaires relevés le 14 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve 💊 PHARMACIE CHAMPLAIN 7/7 | Caen ?",
+        "r": "💊 PHARMACIE CHAMPLAIN 7/7 | Caen se trouve 44 Pl. Champlain, 14000 Caen. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter 💊 PHARMACIE CHAMPLAIN 7/7 | Caen ?",
+        "r": "Par téléphone au 09 73 89 08 88, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "💊 PHARMACIE CHAMPLAIN 7/7 | Caen est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-14"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-14"
+  }
+}

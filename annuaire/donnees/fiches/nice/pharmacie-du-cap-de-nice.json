@@ -1,0 +1,267 @@
+{
+  "id": "ChIJwRKuu-jazRIR5XRO88mq2tc",
+  "slug": "pharmacie-du-cap-de-nice",
+  "nom": "Pharmacie du Cap de Nice",
+  "categorie": "pharmacies-opticiens",
+  "categorie_gmb": "Pharmacie",
+  "type_principal": "pharmacy",
+  "types": [
+    "pharmacy",
+    "health",
+    "store",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Nice",
+  "ville_slug": "nice",
+  "adresse": {
+    "rue": "2 Boulevard du Mont-Boron",
+    "code_postal": "06300",
+    "departement": "06",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "pays": "France",
+    "complete": "2 Bd du Mont-Boron, 06300 Nice"
+  },
+  "telephone": "04 93 89 33 00",
+  "geo": {
+    "latitude": 43.6880433,
+    "longitude": 7.2968797
+  },
+  "note": 4.4,
+  "avis": 61,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=15553932047424582885&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-14T22:24:18.984Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-14"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-14",
+    "publication": "2026-12-14",
+    "maj": "2026-12-14"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-14",
+    "liste": [
+      {
+        "note": 4,
+        "texte": "Très belle pharmacie et l'équipe est à l'écoute. Je reviendrais :)",
+        "langue": "fr",
+        "date": "2026-10-12",
+        "auteur": "Vaiana Husson",
+        "auteur_lien": "https://www.google.com/maps/contrib/112047998532617190434/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5QlJUQm5NbkpRZEZGUlRXcFhNMUZuTkdsbFIxRRAB!2m1!1s0x12cddae8bbae12c1:0xd7daaac9f34e74e5"
+      },
+      {
+        "note": 5,
+        "texte": "Une excellente pharmacie que je recommande vivement ! La gérante est charmante, très à l’écoute et toujours de très bons conseils. Tout le personnel est également très compétent, souriant et accueillant, avec un grand sens du service.\nLa pharmacie est propre, très bien achalandée et offre un excellent rapport qualité-prix. Une adresse de confiance !",
+        "langue": "fr",
+        "date": "2026-09-03",
+        "auteur": "dominique",
+        "auteur_lien": "https://www.google.com/maps/contrib/102709472758053626791/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOS2QyVnZlbTVWVEZOZllVRjJaazlRT0VOQlZFRRAB!2m1!1s0x12cddae8bbae12c1:0xd7daaac9f34e74e5"
+      },
+      {
+        "note": 5,
+        "texte": "Super pharmacie. Chouette accueil avec du personnel compétent et sympa . Je recommande vivement",
+        "langue": "fr",
+        "date": "2026-09-03",
+        "auteur": "Théo MERCKLIN",
+        "auteur_lien": "https://www.google.com/maps/contrib/114632632309516957329/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21SVE4yazJNa05NTm5Gc2EwaFlRM1pCTXpobWExRRAB!2m1!1s0x12cddae8bbae12c1:0xd7daaac9f34e74e5"
+      },
+      {
+        "note": 5,
+        "texte": "Beaucoup de choix , prix imbattables, je conseille à tout le monde de faire leurs achats dans cette immense parapharmacie bien rangé, lumineux et propre.",
+        "langue": "fr",
+        "date": "2026-08-08",
+        "auteur": "First name",
+        "auteur_lien": "https://www.google.com/maps/contrib/104040523749594889883/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25RMU5HYzJZek5CTTJSamJYYzRRM05LUjJkeVFXYxAB!2m1!1s0x12cddae8bbae12c1:0xd7daaac9f34e74e5"
+      },
+      {
+        "note": 5,
+        "texte": "Le top des pharmacies d'une gentillesse rare et très professionnel  . Je suis sortie de la clinique après un infarctus je n'avais pas la possibilité d'envoyer quelqu'un pour récupérer mon traitement , une des jeunes femmes est venue me l'apporter a mon domicile  malgré un personnel en sous effectif  (Mois d'août ) .\nA recommander  👍👍👍👍👍",
+        "langue": "fr",
+        "date": "2025-08-11",
+        "auteur": "paul riva",
+        "auteur_lien": "https://www.google.com/maps/contrib/106430843753141586844/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xkMU5WZG9UazF2TWxoTlh6SnlNM05vY2pKWmVWRRAB!2m1!1s0x12cddae8bbae12c1:0xd7daaac9f34e74e5"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-14",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Pharmacie du Cap de Nice — Pharmacie ou opticien à Nice",
+    "meta_titre": "Pharmacie du Cap de Nice à Nice : horaires, avis, téléphone",
+    "meta_description": "Pharmacie du Cap de Nice, pharmacie ou opticien à Nice : horaires d'ouverture, note Google 4,4/5 (61 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Pharmacie du Cap de Nice est une pharmacie ou opticien au 2 Boulevard du Mont-Boron, à Nice. Ouvert tous les jours sauf le dimanche au relevé du 14 décembre 2026. Téléphone : 04 93 89 33 00. Note Google : 4,4 sur 5 pour 61 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Pharmacie du Cap de Nice en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Pharmacie », dans notre rubrique Pharmacie ou opticien.",
+          "D'après le relevé du 14 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Pharmacie du Cap de Nice",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 14 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 2 Boulevard du Mont-Boron, 06300 Nice.",
+          "Coordonnées GPS : 43.68804, 7.29688. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Pharmacie du Cap de Nice",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 04 93 89 33 00, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Pharmacie du Cap de Nice",
+        "paragraphes": [
+          "Note de 4,4 sur 5 pour 61 avis Google au relevé du 14 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Pharmacie du Cap de Nice ?",
+        "r": "Au relevé du 14 décembre 2026, Pharmacie du Cap de Nice était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 9 h à 19 h 30 ; mardi : de 9 h à 19 h 30 ; mercredi : de 9 h à 19 h 30 ; jeudi : de 9 h à 19 h 30 ; vendredi : de 9 h à 19 h 30 ; samedi : de 9 h à 19 h 30 ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Pharmacie du Cap de Nice est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 14 décembre 2026, Pharmacie du Cap de Nice est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Pharmacie du Cap de Nice ?",
+        "r": "Pharmacie du Cap de Nice se trouve 2 Bd du Mont-Boron, 06300 Nice. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Pharmacie du Cap de Nice ?",
+        "r": "Par téléphone au 04 93 89 33 00, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Pharmacie du Cap de Nice est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-14"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-14"
+  }
+}

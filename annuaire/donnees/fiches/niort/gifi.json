@@ -1,0 +1,282 @@
+{
+  "id": "ChIJY8rfM-gwB0gRyOXOkVMEVzQ",
+  "slug": "gifi",
+  "nom": "GiFi",
+  "categorie": "mode-equipement-maison",
+  "categorie_gmb": "Magasin d'ameublement et de décoration",
+  "type_principal": "home_goods_store",
+  "types": [
+    "home_goods_store",
+    "service",
+    "store",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Niort",
+  "ville_slug": "niort",
+  "adresse": {
+    "rue": "469D Avenue de Limoges",
+    "code_postal": "79000",
+    "departement": "79",
+    "region": "Nouvelle-Aquitaine",
+    "pays": "France",
+    "complete": "469D Av. de Limoges, 79000 Niort"
+  },
+  "telephone": "05 49 10 84 02",
+  "geo": {
+    "latitude": 46.318924599999995,
+    "longitude": -0.4140626
+  },
+  "note": 3.7,
+  "avis": 1029,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=3771487969921131976&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-14T22:24:18.984Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-14"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-14",
+    "publication": "2026-12-14",
+    "maj": "2026-12-14"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-14",
+    "liste": [
+      {
+        "note": 4,
+        "texte": "C est mon Temple. Je trouve toujours ce que je veux . Filé d attente longue aux caisses et quelques fois une seule caisse ouverte.\nDommage 😏",
+        "langue": "fr",
+        "date": "2026-10-31",
+        "auteur": "GABRIELLE",
+        "auteur_lien": "https://www.google.com/maps/contrib/109152835592026744518/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21rd2FFczRaVGwwTUdONmJYaDVTSFJFWldSbGRXYxAB!2m1!1s0x480730e833dfca63:0x3457045391cee5c8"
+      },
+      {
+        "note": 5,
+        "texte": "Nous avons été très bien accueilli par grégory pour une nappe de cuisine vraiment très sympa ainsi que gwendoline à la caisse c'est agréable de nos jours car tout les magasins ne sont pas comme ça merci à eux",
+        "langue": "fr",
+        "date": "2026-09-11",
+        "auteur": "Isabelle Sarcelle",
+        "auteur_lien": "https://www.google.com/maps/contrib/101103918064459541874/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t3MmJVVTRlRGRxYlhOTlVHMWZXbVF6YXpkTVNVRRAB!2m1!1s0x480730e833dfca63:0x3457045391cee5c8"
+      },
+      {
+        "note": 5,
+        "texte": "J'aime bien ce magasin même si souvent un peu plus cher que ces concurrents le personnel est sympa et z l'écoute",
+        "langue": "fr",
+        "date": "2026-08-28",
+        "auteur": "Sophie Prisset",
+        "auteur_lien": "https://www.google.com/maps/contrib/117838866176584096053/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21nemRrVlRWRkprU1Y5ck5IQlRTRmR3TlZBM2NGRRAB!2m1!1s0x480730e833dfca63:0x3457045391cee5c8"
+      },
+      {
+        "note": 2,
+        "texte": "Acheter un ventilateur, j’ai voulu me faire rembourser car pas assez puissant et on me dit que je doit retrouver le ticket sur l’application, sauf que cela fais plusieurs mois qu’il est impossible de s’y connecter et plusieurs personnes en témoignent sur internet, comment faire maintenant ??",
+        "langue": "fr",
+        "date": "2026-07-06",
+        "auteur": "Laury Baroin",
+        "auteur_lien": "https://www.google.com/maps/contrib/117411466933942715050/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25wSVdGcExUa3BCUTJaNWJETlhlVlYxUTBNeWJHYxAB!2m1!1s0x480730e833dfca63:0x3457045391cee5c8"
+      },
+      {
+        "note": 1,
+        "texte": "Une honte ! Berner des clients sans se faire remarquer.\nNous recherchons une pompes de piscine, la notre nous a lâcher.\nArrive dans le magasin, nous trouvons des pompes INTEZ a 74,99€, en observant d’un peu plus près le rayon nous remarquons qu’il y a des pompes :3,8m2/h, 2m2/h et 2,7m2/h, nous posons la question à un vendeur présent dans le rayon pour le prix de la 2,7m2/h. « c’est le même prix pour tous, 74,99€ »avec un ton condescendant.\nAprès recherche sur Amazon la même pompe 2,7m2/h est a 55€, et trouver à action pour la modique somme de 40€ ! le choix est vite fait…\nMagasin qui profite du packaging des pompes identiques pour faire un maximum de marges. On avait déjà eu le coup de publicité mensongère dans le même magasin !",
+        "langue": "fr",
+        "date": "2022-08-27",
+        "auteur": "Solène",
+        "auteur_lien": "https://www.google.com/maps/contrib/101825975777412065328/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUR1bm8tQnJnRRAB!2m1!1s0x480730e833dfca63:0x3457045391cee5c8"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-14",
+    "resume": "Chaîne proposant décorations et petit mobilier pour la maison et le jardin, vaisselle, rangements et jouets.",
+    "resume_langue": "fr",
+    "options": {
+      "delivery": false
+    },
+    "paiement": [
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "GiFi — Mode et équipement de la maison à Niort",
+    "meta_titre": "GiFi à Niort : horaires, avis, téléphone",
+    "meta_description": "GiFi, mode et équipement de la maison à Niort : horaires d'ouverture, note Google 3,7/5 (1029 avis), téléphone, adresse et itinéraire.",
+    "chapo": "GiFi exerce l'activité de mode et équipement de la maison au 469D Avenue de Limoges, à Niort. Ouvert sept jours sur sept au relevé du 14 décembre 2026. Téléphone : 05 49 10 84 02. Note Google : 3,7 sur 5 pour 1029 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "GiFi en quelques mots",
+        "paragraphes": [
+          "Présentation donnée par Google : « Chaîne proposant décorations et petit mobilier pour la maison et le jardin, vaisselle, rangements et jouets. »",
+          "Sur Google, l'établissement est classé « Magasin d'ameublement et de décoration », dans notre rubrique Mode et équipement de la maison.",
+          "D'après le relevé du 14 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de GiFi",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : livraison.",
+          "Moyens de paiement déclarés : carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 14 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 469D Avenue de Limoges, 79000 Niort.",
+          "Coordonnées GPS : 46.31892, -0.41406. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter GiFi",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 05 49 10 84 02, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de GiFi",
+        "paragraphes": [
+          "Note de 3,7 sur 5 pour 1029 avis Google au relevé du 14 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de GiFi ?",
+        "r": "Au relevé du 14 décembre 2026, GiFi était ouvert sept jours sur sept. Dans le détail — lundi : de 9 h 30 à 19 h ; mardi : de 9 h 30 à 19 h ; mercredi : de 9 h 30 à 19 h ; jeudi : de 9 h 30 à 19 h ; vendredi : de 9 h 30 à 19 h ; samedi : de 9 h 30 à 19 h ; dimanche : de 14 h à 18 h 30. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "GiFi est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, GiFi est ouvert de 14 h à 18 h 30 (horaires relevés le 14 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve GiFi ?",
+        "r": "GiFi se trouve 469D Av. de Limoges, 79000 Niort. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter GiFi ?",
+        "r": "Par téléphone au 05 49 10 84 02, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "GiFi propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 14 décembre 2026) — livraison : non."
+      },
+      {
+        "q": "GiFi est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-14"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-14"
+  }
+}
