@@ -277,13 +277,22 @@
   },
   "statut_google": "OPERATIONAL",
   "audience": {
-    "clics": 72,
-    "impressions": 1573,
+    "clics": 77,
+    "impressions": 1642,
     "position": 3.5,
     "fenetreJours": 90,
-    "clicsRecents": 72,
+    "clicsRecents": 75,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
+  },
+  "indexation": {
+    "etat": "indexee",
+    "verdict": null,
+    "couverture": "impressions dans la Search Console",
+    "derniere_exploration": null,
+    "canonique_google": null,
+    "source": "impressions",
+    "date": "2026-12-14"
   }
 }

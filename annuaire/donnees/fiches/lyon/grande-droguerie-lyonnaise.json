@@ -1,0 +1,270 @@
+{
+  "id": "ChIJE7D32xzr9EcR5TEy054Ci4w",
+  "slug": "grande-droguerie-lyonnaise",
+  "nom": "Grande Droguerie Lyonnaise",
+  "categorie": "mode-equipement-maison",
+  "categorie_gmb": "Quincaillerie",
+  "type_principal": "hardware_store",
+  "types": [
+    "hardware_store",
+    "garden_center",
+    "pet_store",
+    "building_materials_store",
+    "store",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Lyon",
+  "ville_slug": "lyon",
+  "adresse": {
+    "rue": "137 Boulevard de la Croix-Rousse",
+    "code_postal": "69004",
+    "departement": "69",
+    "region": "Auvergne-Rhône-Alpes",
+    "pays": "France",
+    "complete": "137 Bd de la Croix-Rousse, 69004 Lyon"
+  },
+  "telephone": "04 78 28 27 42",
+  "geo": {
+    "latitude": 45.7745928,
+    "longitude": 4.8280161999999995
+  },
+  "note": 4.3,
+  "avis": 430,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=10127191068244062693&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-14T01:51:54.070Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-14"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-14",
+    "publication": "2026-12-14",
+    "maj": "2026-12-14"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-14",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "On y trouve presque de tout ! Les employés sont vraiment du grande aide ; accompagnant mais aussi capable de donner des alternatives.\n\nRien n'est \"pas cher\" mais des quelques achats que j'ai fait, ça en valait le coup !",
+        "langue": "fr",
+        "date": "2026-10-11",
+        "auteur": "Sam",
+        "auteur_lien": "https://www.google.com/maps/contrib/110630132908772582032/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pkT00wUlRkMWRSVUhCMFFVTkVhSEJ0T0UxVVlrRRAB!2m1!1s0x47f4eb1cdbf7b013:0x8c8b029ed33231e5"
+      },
+      {
+        "note": 1,
+        "texte": "À FUIR !!! En lisant les commentaires je me rend compte que ma mauvaise expérience n’était pas un cas isolé. Je suis venu acheter des ustensiles de cuisine, je n’ai jamais connu un magasin aussi désagréable.\nQue ce soit la « patronne » ou bien les responsables, leur manière de s’adresser aux clients est une honte !\nDommage pour un commerce si pratique pour notre beau quartier. Je préfère commander sur internet ( beaucoup moins cher )",
+        "langue": "fr",
+        "date": "2026-05-11",
+        "auteur": "Tenzey._",
+        "auteur_lien": "https://www.google.com/maps/contrib/100731249652360324355/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25abGIxOXFPVlZYTW0xV01VZENTR0Y2TWpOQ1QyYxAB!2m1!1s0x47f4eb1cdbf7b013:0x8c8b029ed33231e5"
+      },
+      {
+        "note": 4,
+        "texte": "J' ai trouvé ce que je cherchais, première visite ...manque peut être quelques choses au niveau de l' accueil et à la caisse : sourire et bienveillance..dans ce magasin très grand où il y a pas mal de choses qu on peut trouver.\nJe reviendrais.",
+        "langue": "fr",
+        "date": "2026-04-29",
+        "auteur": "Christian DEDE",
+        "auteur_lien": "https://www.google.com/maps/contrib/118430330804784842273/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5MFdqWlFNV05HTmtGQlVXSnZZbWN0VGpZNWIyYxAB!2m1!1s0x47f4eb1cdbf7b013:0x8c8b029ed33231e5"
+      },
+      {
+        "note": 5,
+        "texte": "Magasin bien achalandé avec un choix intéressant de produits, ce qui est appréciable. En revanche, l’accueil de l’équipe laisse à désirer. On a parfois l’impression de déranger lorsque l’on pose une question ou que l’on demande un renseignement, ce qui est dommage.\n\nPar ailleurs, les avantages proposés par le magasin, comme le compte client ou les programmes associés, ne sont pas du tout mis en avant. C’est au client de se renseigner et de faire lui-même les démarches pour les découvrir. Une communication plus proactive de la part de l’équipe améliorerait clairement l’expérience.\n\nEnfin, des erreurs d’étiquetage ont été constatées et signalées en caisse, mais sans véritable réaction ni prise en compte, ce qui est également regrettable.\n\nJe mets malgré tout 5 étoiles à cet avis. Non pas parce que l’expérience mérite réellement cette note, mais parce que je suis conscient qu’il y a derrière ce commerce des femmes et des hommes qui travaillent, qui ont investi du temps, de l’énergie et de l’argent, et parfois pris des risques pour faire vivre leur activité. Je ne souhaite pas pénaliser injustement ces efforts.\nCela étant dit, si je devais évaluer uniquement l’expérience vécue, elle ne mériterait probablement pas plus de deux étoiles. Il me semblait donc important de partager ce retour de manière honnête afin que ces points puissent être entendus et, je l’espère, améliorés.",
+        "langue": "fr",
+        "date": "2026-03-16",
+        "auteur": "Dam Go",
+        "auteur_lien": "https://www.google.com/maps/contrib/115874931561637223907/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21wMk1UaFJRVEU0Y21WSWNVODRVVXBOVGxWMVpFRRAB!2m1!1s0x47f4eb1cdbf7b013:0x8c8b029ed33231e5"
+      },
+      {
+        "note": 3,
+        "texte": "Magasin sympa, articles variés et personnel très accueillant 👍\nJ’ai acheté hier une machine à crêpes à 45 € car j’étais pressée de faire des crêpes le jour même. En ouvrant l’appareil chez moi, j’ai constaté 4 pocs sur la machine. J’ai gardé le ticket mais je devais l’utiliser immédiatement.\n\nElle fonctionne, heureusement, mais l’article n’avait clairement pas l’air neuf (déjà abîmé ou ancien stock).\nDommage, car l’expérience en magasin était agréable. J’espère plus d’attention sur l’état des produits vendus comme neufs.",
+        "langue": "fr",
+        "date": "2026-01-08",
+        "auteur": "Tatiana",
+        "auteur_lien": "https://www.google.com/maps/contrib/118422160805362201307/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xoTk5YcHVjMUJmVmt0Q1ZYVXRaVEJ6WWpOVWJYYxAB!2m1!1s0x47f4eb1cdbf7b013:0x8c8b029ed33231e5"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-14",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Grande Droguerie Lyonnaise — Mode et équipement de la maison à Lyon",
+    "meta_titre": "Grande Droguerie Lyonnaise à Lyon : horaires, avis",
+    "meta_description": "Grande Droguerie Lyonnaise, mode et équipement de la maison à Lyon : horaires d'ouverture, note Google 4,3/5 (430 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Grande Droguerie Lyonnaise, une mode et équipement de la maison au 137 Boulevard de la Croix-Rousse, à Lyon. Ouvert tous les jours sauf le dimanche au relevé du 14 décembre 2026. Téléphone : 04 78 28 27 42. Note Google : 4,3 sur 5 pour 430 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Grande Droguerie Lyonnaise en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Quincaillerie », dans notre rubrique Mode et équipement de la maison.",
+          "D'après le relevé du 14 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Grande Droguerie Lyonnaise",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 14 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 137 Boulevard de la Croix-Rousse, 69004 Lyon.",
+          "Coordonnées GPS : 45.77459, 4.82802. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Grande Droguerie Lyonnaise",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 04 78 28 27 42, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Grande Droguerie Lyonnaise",
+        "paragraphes": [
+          "Note de 4,3 sur 5 pour 430 avis Google au relevé du 14 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Grande Droguerie Lyonnaise ?",
+        "r": "Au relevé du 14 décembre 2026, Grande Droguerie Lyonnaise était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 8 h 30 à 19 h ; mardi : de 8 h 30 à 19 h ; mercredi : de 8 h 30 à 19 h ; jeudi : de 8 h 30 à 19 h ; vendredi : de 8 h 30 à 19 h ; samedi : de 8 h 30 à 19 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Grande Droguerie Lyonnaise est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 14 décembre 2026, Grande Droguerie Lyonnaise est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Grande Droguerie Lyonnaise ?",
+        "r": "Grande Droguerie Lyonnaise se trouve 137 Bd de la Croix-Rousse, 69004 Lyon. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Grande Droguerie Lyonnaise ?",
+        "r": "Par téléphone au 04 78 28 27 42, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Grande Droguerie Lyonnaise est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-14"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-14"
+  }
+}

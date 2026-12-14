@@ -1,0 +1,325 @@
+{
+  "id": "ChIJMULhiZZlkUcRjHb13Ed93mM",
+  "slug": "aux-amis-de-la-lauch",
+  "nom": "Aux Amis de la Lauch",
+  "categorie": "restaurants",
+  "categorie_gmb": "Restaurant",
+  "type_principal": "restaurant",
+  "types": [
+    "restaurant",
+    "french_restaurant",
+    "mediterranean_restaurant",
+    "european_restaurant",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Colmar",
+  "ville_slug": "colmar",
+  "adresse": {
+    "rue": "80 Chemin Lauchwerb",
+    "code_postal": "68000",
+    "departement": "68",
+    "region": "Grand Est",
+    "pays": "France",
+    "complete": "80 Chem. Lauchwerb, 68000 Colmar"
+  },
+  "telephone": "03 89 41 88 32",
+  "geo": {
+    "latitude": 48.055981,
+    "longitude": 7.351451799999999
+  },
+  "note": 4.6,
+  "avis": 1066,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "13:30"
+        ],
+        [
+          "19:00",
+          "21:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "13:30"
+        ],
+        [
+          "19:00",
+          "21:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "13:30"
+        ],
+        [
+          "19:00",
+          "21:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "13:30"
+        ],
+        [
+          "19:00",
+          "21:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "13:30"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant",
+    "Places assises accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=7196327002187855500&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-14T01:51:54.070Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-14"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-14",
+    "publication": "2026-12-14",
+    "maj": "2026-12-14"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-14",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Aux Amis de la Lauch à Colmar, tout était parfait de l’entrée au dessert ! On s’est régalés avec des assiettes aussi délicieuses que copieuses. L’ambiance était chaleureuse et j’ai eu un petit coup de cœur pour Mike Brant  🎶 Une soirée qui donne envie de revenir ! ❤️❤️❤️",
+        "langue": "fr",
+        "date": "2026-11-26",
+        "auteur": "Sandrine Volders",
+        "auteur_lien": "https://www.google.com/maps/contrib/105535541279647768953/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tRM1lVODRUV3hPWm1OTU5VeFZYMVZPYUhoTU4wRRAB!2m1!1s0x4791659689e14231:0x63de7d47dcf5768c"
+      },
+      {
+        "note": 5,
+        "texte": "Bel endroit zu bord d'unétang. Les Plats et desserts sont bons. Pas de cocktail par contre. Dommage.",
+        "langue": "fr",
+        "date": "2026-07-28",
+        "auteur": "M Dénia",
+        "auteur_lien": "https://www.google.com/maps/contrib/105367940774247170600/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pkclRtZG1lR1V3VjAxVmRUUlZUMVZ1U2xSdVYwRRAB!2m1!1s0x4791659689e14231:0x63de7d47dcf5768c"
+      },
+      {
+        "note": 5,
+        "texte": "Restaurant très agréable où vous mangez des produits de qualité et faits maison, en terrasse ou en véranda climatisée. Le personnel est souriant et le service efficace.",
+        "langue": "fr",
+        "date": "2026-07-12",
+        "auteur": "Corinne Laemle",
+        "auteur_lien": "https://www.google.com/maps/contrib/100103076791219562678/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21Fd1VtTjZRVXRDYmtSd1EzVnFUbWwwVmtGdGNrRRAB!2m1!1s0x4791659689e14231:0x63de7d47dcf5768c"
+      },
+      {
+        "note": 5,
+        "texte": "Très beau cadre intérieur et extérieur.\nTrès bonne cuisine. Service agréable.",
+        "langue": "fr",
+        "date": "2026-06-25",
+        "auteur": "MARTINE KLEM",
+        "auteur_lien": "https://www.google.com/maps/contrib/118097175900326101897/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xKUlVVMWZUWHBGTVRrM1JYZFJaWEJQVFcxaU1sRRAB!2m1!1s0x4791659689e14231:0x63de7d47dcf5768c"
+      },
+      {
+        "note": 5,
+        "texte": "On a passé un très bon moment, avec des plats excellent, et un personnel agreable. Il nous reste plus qu'à essayer la terrasse.",
+        "langue": "fr",
+        "date": "2026-06-06",
+        "auteur": "Cindy Benedic",
+        "auteur_lien": "https://www.google.com/maps/contrib/108985718781445971521/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t0aWMwSTNYMUV3ZVZaT2NsZGxaWGRKZG5Wb01WRRAB!2m1!1s0x4791659689e14231:0x63de7d47dcf5768c"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-14",
+    "prix": "PRICE_LEVEL_MODERATE",
+    "options": {
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "reservable": true,
+      "outdoorSeating": true,
+      "servesBreakfast": false,
+      "servesBrunch": false,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesVegetarianFood": false,
+      "servesCoffee": true,
+      "servesBeer": true,
+      "servesWine": true,
+      "servesCocktails": true,
+      "menuForChildren": true,
+      "goodForChildren": true,
+      "goodForGroups": true,
+      "goodForWatchingSports": false,
+      "liveMusic": false,
+      "allowsDogs": true,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Aux Amis de la Lauch — Restaurant à Colmar",
+    "meta_titre": "Aux Amis de la Lauch à Colmar : horaires, avis, téléphone",
+    "meta_description": "Aux Amis de la Lauch, restaurant à Colmar : horaires d'ouverture, note Google 4,6/5 (1066 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Aux Amis de la Lauch, un restaurant au 80 Chemin Lauchwerb, à Colmar. Fermé le lundi et le mardi au relevé du 14 décembre 2026. Téléphone : 03 89 41 88 32. Note Google : 4,6 sur 5 pour 1066 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Aux Amis de la Lauch en quelques mots",
+        "paragraphes": [
+          "Niveau de prix indiqué sur la fiche Google : €€ (modéré).",
+          "D'après le relevé du 14 décembre 2026, l'établissement est fermé le lundi et le mardi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Aux Amis de la Lauch",
+        "paragraphes": [
+          "Proposé : sur place, réservation possible, terrasse, déjeuner, dîner, café, bière, vin, cocktails, menu enfant, adapté aux enfants, adapté aux groupes, chiens acceptés et toilettes.",
+          "Non proposé selon la fiche Google : à emporter, livraison, petit-déjeuner, brunch, plats végétariens, retransmissions sportives et musique live.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 14 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 80 Chemin Lauchwerb, 68000 Colmar.",
+          "Coordonnées GPS : 48.05598, 7.35145. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Aux Amis de la Lauch",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 89 41 88 32, ou directement sur place aux horaires d'ouverture.",
+          "La fiche Google indique que la réservation est possible."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Aux Amis de la Lauch",
+        "paragraphes": [
+          "Note de 4,6 sur 5 pour 1066 avis Google au relevé du 14 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Aux Amis de la Lauch ?",
+        "r": "Au relevé du 14 décembre 2026, Aux Amis de la Lauch était fermé le lundi et le mardi. Dans le détail — lundi : fermé ; mardi : fermé ; mercredi : de 12 h à 13 h 30 et de 19 h à 21 h 30 ; jeudi : de 12 h à 13 h 30 et de 19 h à 21 h 30 ; vendredi : de 12 h à 13 h 30 et de 19 h à 21 h 30 ; samedi : de 12 h à 13 h 30 et de 19 h à 21 h 30 ; dimanche : de 12 h à 13 h 30. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Aux Amis de la Lauch est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Aux Amis de la Lauch est ouvert de 12 h à 13 h 30 (horaires relevés le 14 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Aux Amis de la Lauch ?",
+        "r": "Aux Amis de la Lauch se trouve 80 Chem. Lauchwerb, 68000 Colmar. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Aux Amis de la Lauch ?",
+        "r": "Par téléphone au 03 89 41 88 32, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez Aux Amis de la Lauch ?",
+        "r": "Oui, la fiche Google de Aux Amis de la Lauch indique que la réservation est possible, par téléphone au 03 89 41 88 32."
+      },
+      {
+        "q": "Aux Amis de la Lauch propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 14 décembre 2026) — vente à emporter : non ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de Aux Amis de la Lauch ?",
+        "r": "Google classe Aux Amis de la Lauch au niveau de prix €€ (modéré), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "Aux Amis de la Lauch est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-14"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-14"
+  }
+}

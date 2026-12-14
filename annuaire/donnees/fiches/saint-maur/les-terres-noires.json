@@ -106,15 +106,15 @@
     "Places assises accessibles en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=10531001519492362014&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/restaurants/saint-maur/les-terres-noires/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-11-24T15:47:06.041Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-14T01:51:54.070Z",
+    "derniere_detection": "2026-12-14T01:51:54.070Z",
+    "derniere_verification": "2026-12-14T01:51:54.070Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/restaurants/saint-maur/les-terres-noires/"
   },
   "suggestion": {
     "etat": "en-attente",
@@ -126,7 +126,7 @@
   "dates": {
     "collecte": "2026-11-24",
     "publication": "2026-11-24",
-    "maj": "2026-11-24"
+    "maj": "2026-12-14"
   },
   "source": "google-places",
   "avis_detail": {
@@ -298,13 +298,13 @@
   },
   "statut_google": "OPERATIONAL",
   "audience": {
-    "clics": 8,
-    "impressions": 494,
-    "position": 4.4,
+    "clics": 13,
+    "impressions": 550,
+    "position": 4.2,
     "fenetreJours": 90,
-    "clicsRecents": 8,
+    "clicsRecents": 13,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   }
 }

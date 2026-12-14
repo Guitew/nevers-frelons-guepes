@@ -1,0 +1,294 @@
+{
+  "id": "ChIJE4d1RU3c4EcR9O-agQnKxcY",
+  "slug": "garage-de-bapeaume-citroen",
+  "nom": "GARAGE DE BAPEAUME - Citroën",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Concessionnaire automobile",
+  "type_principal": "car_dealer",
+  "types": [
+    "car_dealer",
+    "car_repair",
+    "service",
+    "store",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Bois-Guillaume",
+  "ville_slug": "bois-guillaume",
+  "adresse": {
+    "rue": "Rue Gustave Eiffel",
+    "code_postal": "76230",
+    "departement": "76",
+    "region": "Normandie",
+    "pays": "France",
+    "complete": "Zone Leader, Rue Gustave Eiffel, 76230 Bois-Guillaume"
+  },
+  "telephone": "02 35 59 69 09",
+  "geo": {
+    "latitude": 49.4749227,
+    "longitude": 1.1029495
+  },
+  "note": 3.7,
+  "avis": 194,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=14323076332099661812&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-14T01:51:54.070Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-14"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-14",
+    "publication": "2026-12-14",
+    "maj": "2026-12-14"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-14",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Très bon accueil, avec un patron présent et tres compétent. La panne de mon véhicule ( C5 aircross) été identifiée précisément.\net réparée dans des délais plus que corrects.\nBravo pour l excellente gestion de l equipe en place qui a fait le maximum auprès de mon assurance pour la prise en charge de cette panne importante.\nJe recommande le garage citroen de Bapeaume situé a BoisGuillaume\nMichel  M",
+        "langue": "fr",
+        "date": "2026-12-03",
+        "auteur": "mathurin mallet",
+        "auteur_lien": "https://www.google.com/maps/contrib/103832594754336513694/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xGM2VqVlRha2RMUlY4d01VdHRkMnh2UkdwamVsRRAB!2m1!1s0x47e0dc4d45758713:0xc6c5ca09819aeff4"
+      },
+      {
+        "note": 5,
+        "texte": "Un grand merci à Paul et la nouvelle direction du garage pour la qualité de service et d’accueil.\nVoyant en début de semaine sur notre Jumpy du Pressing Aqua Press, diagnostic fait immédiatement et intervention ce jour afin que nous soyons pas bloqués pour nos livraisons.\nDurant l’intervention j’ai pu rester sur place pour travailler avec un très bon café.\nMerci encore à toute l’équipe et pleine réussite pour la suite !",
+        "langue": "fr",
+        "date": "2026-11-20",
+        "auteur": "Steeve DUPARC",
+        "auteur_lien": "https://www.google.com/maps/contrib/115569475692271802143/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tsaVJXcE9jRXhaVW0wNVZucHJTbXByWDFKRmJXYxAB!2m1!1s0x47e0dc4d45758713:0xc6c5ca09819aeff4"
+      },
+      {
+        "note": 5,
+        "texte": "Bonjour\nNouvelle équipe jeune, agréable, accueillante et professionnelle.\nRévision de ma C5 bien gérée.\nCela fait plaisir de voir ce garage de proximité ,dont je suis une fidèle cliente, repris et en cours de modernisation et d 'améliorations.\nJe vous souhaite plein de bonnes choses dans votre projet professionnel.\nA bientôt",
+        "langue": "fr",
+        "date": "2026-11-03",
+        "auteur": "Sophie Tesniere",
+        "auteur_lien": "https://www.google.com/maps/contrib/114857534756073234928/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKblZuaEJSM0JLWWpSeWRrNUxZMHhIUnpCNFJsRRAB!2m1!1s0x47e0dc4d45758713:0xc6c5ca09819aeff4"
+      },
+      {
+        "note": 1,
+        "texte": "DU VOL !!!!\nComme je n’arrive pas à joindre par téléphone et qu’on ne me répond pas par mail, je vais laisser ici mon expérience.\nDe véritable menteur et arnaqueur ! Je ne rentrerai pas dans les détails mais j’avais demandé un changement de pneus avant le passage, ils m’ont dit qu’ils le feraient. J’ai payé 300 euros pour des pneus d’une marque inconnue bas de gamme ce qui est déjà très cher ! Sauf que je viens de voir qu’ils ont été monté après le passage ! J’ai donc payé pour rien !! Au lieu de me dire que ce n’était pas possible, ils préfèrent vendre de la « merde » à leur client et mettre en difficulté des personnes surtout en cette période compliquée.\nVraiment je vous concerne de fuir ce garage !",
+        "langue": "fr",
+        "date": "2026-10-18",
+        "auteur": "Timo Bloor",
+        "auteur_lien": "https://www.google.com/maps/contrib/102496324107649018279/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xobk4yOVBUa0ZVY2w4eWNqVkRTSGhtVEY5d05rRRAB!2m1!1s0x47e0dc4d45758713:0xc6c5ca09819aeff4"
+      },
+      {
+        "note": 5,
+        "texte": "Nous avions hésité à venir au vu des notes très moyennes. La révision de notre C5 Aircross a été rapide et soignée. Les propriétaires ont changé il y a quelques semaines. Accueil très sympathique par le jeune propriétaire et son père . Nous reviendrons.",
+        "langue": "fr",
+        "date": "2026-10-18",
+        "auteur": "Luc Rengner",
+        "auteur_lien": "https://www.google.com/maps/contrib/101449505673575089035/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4U2VXeDJXWFUzZVdKcWVubzFWV2RUTFZCMGMxRRAB!2m1!1s0x47e0dc4d45758713:0xc6c5ca09819aeff4"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-14",
+    "options": {
+      "delivery": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "GARAGE DE BAPEAUME - Citroën — Garage et automobile à Bois-Guillaume",
+    "meta_titre": "GARAGE DE BAPEAUME - Citroën : horaires, avis, téléphone",
+    "meta_description": "GARAGE DE BAPEAUME - Citroën, garage et automobile à Bois-Guillaume : horaires d'ouverture, note Google 3,7/5 (194 avis), téléphone, adresse et itinéraire.",
+    "chapo": "GARAGE DE BAPEAUME - Citroën, garage et automobile au Rue Gustave Eiffel, à Bois-Guillaume. Fermé le samedi et le dimanche au relevé du 14 décembre 2026. Téléphone : 02 35 59 69 09. Note Google : 3,7 sur 5 pour 194 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "GARAGE DE BAPEAUME - Citroën en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Concessionnaire automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 14 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de GARAGE DE BAPEAUME - Citroën",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : livraison.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 14 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au Rue Gustave Eiffel, 76230 Bois-Guillaume.",
+          "Coordonnées GPS : 49.47492, 1.10295. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter GARAGE DE BAPEAUME - Citroën",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 35 59 69 09, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de GARAGE DE BAPEAUME - Citroën",
+        "paragraphes": [
+          "Note de 3,7 sur 5 pour 194 avis Google au relevé du 14 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de GARAGE DE BAPEAUME - Citroën ?",
+        "r": "Au relevé du 14 décembre 2026, GARAGE DE BAPEAUME - Citroën était fermé le samedi et le dimanche. Dans le détail — lundi : de 8 h à 12 h et de 14 h à 18 h ; mardi : de 8 h à 12 h et de 14 h à 18 h ; mercredi : de 8 h à 12 h et de 14 h à 18 h ; jeudi : de 8 h à 12 h et de 14 h à 18 h ; vendredi : de 8 h à 12 h et de 14 h à 18 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "GARAGE DE BAPEAUME - Citroën est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 14 décembre 2026, GARAGE DE BAPEAUME - Citroën est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve GARAGE DE BAPEAUME - Citroën ?",
+        "r": "GARAGE DE BAPEAUME - Citroën se trouve Zone Leader, Rue Gustave Eiffel, 76230 Bois-Guillaume. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter GARAGE DE BAPEAUME - Citroën ?",
+        "r": "Par téléphone au 02 35 59 69 09, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "GARAGE DE BAPEAUME - Citroën propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 14 décembre 2026) — livraison : non."
+      },
+      {
+        "q": "GARAGE DE BAPEAUME - Citroën est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-14"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-14"
+  }
+}
