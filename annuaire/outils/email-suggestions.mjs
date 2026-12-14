@@ -84,12 +84,18 @@ function blocSms(fiche) {
   const entete = sms.mobile
     ? `<p style="margin:0 0 10px;font-size:14px;color:#444;"><strong>SMS au dirigeant</strong> (${echapper(sms.telephone)}) :</p>
     <p style="text-align:center;margin:0 0 14px;">
-      <a href="${echapper(sms.lien)}"
-         style="display:inline-block;background:#0d8a4a;color:#fff;padding:14px 32px;
+      <a href="${echapper(urlSuggerer(fiche) + "#sms")}"
+         style="display:inline-block;background:#0d8a4a;color:#fff;padding:14px 28px;margin:4px;
                 border-radius:10px;text-decoration:none;font-size:15px;font-weight:bold;">
         Envoyer le SMS &rarr;
       </a>
-    </p>`
+      <a href="${echapper(sms.whatsapp)}"
+         style="display:inline-block;background:#25d366;color:#fff;padding:14px 28px;margin:4px;
+                border-radius:10px;text-decoration:none;font-size:15px;font-weight:bold;">
+        Par WhatsApp &rarr;
+      </a>
+    </p>
+    <p style="margin:0 0 12px;font-size:12px;color:#888;text-align:center;">« Envoyer le SMS » ouvre la page d'aide, puis votre application SMS. Un lien sms: direct ne passe pas dans l'email (le suivi des clics le casse).</p>`
     : `<p style="margin:0 0 10px;font-size:14px;color:#444;"><strong>SMS au dirigeant</strong> :
        ${sms.telephone ? `le numéro (${echapper(sms.telephone)}) est une ligne fixe, pas de SMS possible — à lire au téléphone ou à envoyer si vous obtenez un mobile.` : "aucun numéro sur la fiche Google — texte à utiliser si vous en obtenez un."}</p>`;
   return `

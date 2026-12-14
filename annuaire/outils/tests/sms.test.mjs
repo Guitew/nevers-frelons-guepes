@@ -64,3 +64,11 @@ test("les SMS restent dans l'alphabet GSM : quatre segments pour l'initial, troi
   assert.equal(segments("a".repeat(161)), 2);
   assert.equal(segments("ê" + "a".repeat(70)), 2);
 });
+
+test("lienWhatsApp : https, chiffres seuls, texte encodé", async () => {
+  const { lienWhatsApp } = await import("../lib/sms.mjs");
+  const l = lienWhatsApp("+33643416344", "Bonjour & bienvenue");
+  assert.equal(l, "https://wa.me/33643416344?text=Bonjour%20%26%20bienvenue");
+  const m = preparerSms({ nom: "A", telephone: "06 00 00 00 00" }, "https://x.fr/a/", "Sig");
+  assert.ok(m.whatsapp.startsWith("https://wa.me/33600000000?text="));
+});

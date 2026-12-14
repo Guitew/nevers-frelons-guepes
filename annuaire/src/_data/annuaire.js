@@ -65,9 +65,40 @@ function enrichir(fiche) {
   };
 }
 
+/**
+ * Homonymes (deux « Tang Frères » à Paris, même catégorie) : on ajoute la rue
+ * au titre, au titre SERP et à la dernière étape du fil d'Ariane, sinon deux
+ * pages portent le même titre et le contrôle bloque toute la mise en ligne.
+ * Les fiches restent intactes sur le disque : la distinction est calculée ici.
+ */
+function distinguerHomonymes(fiches) {
+  const groupes = new Map();
+  for (const f of fiches) {
+    const cle = `${f.categorie}|${f.ville_slug}|${String(f.nom).toLowerCase()}`;
+    if (!groupes.has(cle)) groupes.set(cle, []);
+    groupes.get(cle).push(f);
+  }
+  for (const groupe of groupes.values()) {
+    if (groupe.length < 2) continue;
+    for (const f of groupe) {
+      const rue = (f.adresse?.rue || "").replace(/^\d+[a-zA-Z]?(\s*(bis|ter))?,?\s*/i, "").trim();
+      const precision = rue || f.adresse?.code_postal || f.slug;
+      f.nom_distinct = `${f.nom} (${precision})`;
+      const r = f.redaction ? { ...f.redaction } : {};
+      if (r.titre) r.titre = r.titre.split(f.nom).join(f.nom_distinct);
+      if (r.meta_titre) {
+        const t = r.meta_titre.split(f.nom).join(f.nom_distinct);
+        r.meta_titre = t.length <= 70 ? t : `${f.nom_distinct} à ${f.ville}`;
+      }
+      f.redaction = r;
+    }
+  }
+}
+
 export default function () {
   const toutes = lireFiches().map(enrichir);
   const publiees = toutes.filter((f) => f.statut === ETATS.PUBLIEE);
+  distinguerHomonymes(publiees);
   // Seules les fiches « retiree » produisent une règle dans le .htaccess.
   // Les « archivee » ont vu leur règle purgée : elles ne génèrent plus rien.
   const retirees = toutes.filter((f) => f.statut === ETATS.RETIREE);

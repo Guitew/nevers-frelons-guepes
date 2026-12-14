@@ -73,6 +73,7 @@ $sms_texte = "Bonjour, je suis " . SIGNATURE_SMS . ". Votre fiche Google ($nom) 
 $sms_relance = "Bonjour, suite à mon SMS : la page de $nom est toujours en ligne et votre fiche Google n'a toujours pas de site web. "
   . "L'ajouter prend une minute : $chemin. Pour la retirer, répondez STOP.\n$url_page";
 $sms_lien = $tel ? 'sms:' . $tel . '?body=' . rawurlencode($sms_texte) : '';
+$wa = $tel ? 'https://wa.me/' . preg_replace('/\D/', '', $tel) . '?text=' : '';
 ?>
 <!doctype html>
 <html lang="fr"><head>
@@ -116,6 +117,7 @@ h1{font-size:22px;color:#1a1a1a;margin-bottom:24px;line-height:1.3}
               font-weight:700;font-size:14px;cursor:pointer;text-decoration:none}
 .sms .copier{background:#eee;color:#333}
 .sms .envoyer{background:#0d8a4a;color:#fff}
+.sms .wa{background:#25d366}
 .sms .note{font-size:13px;color:#666;margin:14px 0 6px}
 </style>
 </head><body>
@@ -137,13 +139,14 @@ h1{font-size:22px;color:#1a1a1a;margin-bottom:24px;line-height:1.3}
     ✓ J'ai soumis la suggestion
   </a>
 <?php endif; ?>
-  <div class="sms">
+  <div class="sms" id="sms">
     <p class="label">SMS au dirigeant<?= $tel ? ' (' . htmlspecialchars($tel) . ')' : ' — pas de mobile connu : copiez le texte' ?> :</p>
     <textarea id="sms" readonly onclick="this.select()"><?= htmlspecialchars($sms_texte, ENT_QUOTES, 'UTF-8') ?></textarea>
     <div class="rangee">
       <button type="button" class="copier" onclick="copierTexte('sms', this)">Copier le SMS</button>
 <?php if ($sms_lien): ?>
       <a href="<?= htmlspecialchars($sms_lien, ENT_QUOTES, 'UTF-8') ?>" class="envoyer">Envoyer le SMS →</a>
+      <a href="<?= htmlspecialchars($wa . rawurlencode($sms_texte), ENT_QUOTES, 'UTF-8') ?>" class="envoyer wa" target="_blank" rel="noopener">WhatsApp →</a>
 <?php endif; ?>
     </div>
     <p class="note"><b>Relance</b>, quelques jours plus tard si le lien n'apparaît pas sur la fiche :</p>
@@ -152,6 +155,7 @@ h1{font-size:22px;color:#1a1a1a;margin-bottom:24px;line-height:1.3}
       <button type="button" class="copier" onclick="copierTexte('relance', this)">Copier la relance</button>
 <?php if ($tel): ?>
       <a href="<?= htmlspecialchars('sms:' . $tel . '?body=' . rawurlencode($sms_relance), ENT_QUOTES, 'UTF-8') ?>" class="envoyer">Envoyer la relance →</a>
+      <a href="<?= htmlspecialchars($wa . rawurlencode($sms_relance), ENT_QUOTES, 'UTF-8') ?>" class="envoyer wa" target="_blank" rel="noopener">WhatsApp →</a>
 <?php endif; ?>
     </div>
   </div>

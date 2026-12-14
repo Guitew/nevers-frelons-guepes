@@ -18,7 +18,7 @@ eleventyComputed:
 {% set ariane = [
   { titre: f.categorie_nom, url: "/" + f.categorie + "/" },
   { titre: f.ville, url: "/" + f.categorie + "/" + f.ville_slug + "/" },
-  { titre: f.nom, url: f.url }
+  { titre: f.nom_distinct or f.nom, url: f.url }
 ] %}
 {% include "partials/ariane.njk" %}
 

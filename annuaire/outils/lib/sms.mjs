@@ -66,6 +66,14 @@ export function lienSms(numero, texte) {
   return `sms:${numero}?body=${encodeURIComponent(texte)}`;
 }
 
+/**
+ * Lien WhatsApp (https) : contrairement à un lien sms:, il survit au suivi des
+ * clics de Brevo, qui remplace chaque lien de l'email par une redirection.
+ */
+export function lienWhatsApp(numero, texte) {
+  return `https://wa.me/${String(numero).replace(/\D/g, "")}?text=${encodeURIComponent(texte)}`;
+}
+
 /** Tout ce qu'il faut pour proposer le SMS dans un email ou une page d'aide. */
 export function preparerSms(fiche, url, signature) {
   const numero = numeroSms(fiche.telephone);
@@ -77,6 +85,7 @@ export function preparerSms(fiche, url, signature) {
     texte,
     relance: smsRelance({ nom: fiche.nom, url }),
     lien: numero ? lienSms(numero, texte) : null,
+    whatsapp: numero ? lienWhatsApp(numero, texte) : null,
   };
 }
 
