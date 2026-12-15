@@ -1,0 +1,284 @@
+{
+  "id": "ChIJ4QIuQAdY9UcRDqjDgZ5YSS8",
+  "slug": "morel-et-fils-drome-electro-diesel",
+  "nom": "Morel et Fils Drôme Electro Diesel",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_repair",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Valence",
+  "ville_slug": "valence",
+  "adresse": {
+    "rue": "Rue Jacquard",
+    "code_postal": "26000",
+    "departement": "26",
+    "region": "Auvergne-Rhône-Alpes",
+    "pays": "France",
+    "complete": "27-13, Rue Jacquard, 26000 Valence"
+  },
+  "telephone": "04 75 81 70 60",
+  "geo": {
+    "latitude": 44.8980139,
+    "longitude": 4.886226700000001
+  },
+  "note": 4,
+  "avis": 95,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=3407352030887651342&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-15T07:36:46.489Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-15"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-15",
+    "publication": "2026-12-15",
+    "maj": "2026-12-15"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-15",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Accueil remarquable et conseils. Superbe entreprise je conseille vraiment . À très bientôt",
+        "langue": "fr",
+        "date": "2026-10-12",
+        "auteur": "MB Automobiles",
+        "auteur_lien": "https://www.google.com/maps/contrib/113536090455858101237/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21FMExWZFJZbXBPWDBOVU9VWlJOMmxDVFZkMVRIYxAB!2m1!1s0x47f55807402e02e1:0x2f49589e81c3a80e"
+      },
+      {
+        "note": 5,
+        "texte": "Arrivés à l'improviste sans rdv, à 10h30 avec une c4 Picasso en mode dégradée avec un trajet prévu sur Bordeaux. Très bien accueilli et surtout très pro . Pensions laisser notre véhicule quelques jours ( habitons à 700 km ) et conscient de notre désarroi le véhicule à été pris en charge très rapidement,  le diagnostic  a trouvé un injecteur deffectueux. En stock il à été changé aussitôt et après contrôle tout fonctionnait et avons récupéré notre véhicule à 14 heures.\nA recommander +++++ et avec tous nos remerciements pour votre professionnalisme et gentillesse.",
+        "langue": "fr",
+        "date": "2026-06-25",
+        "auteur": "patrick fohanno",
+        "auteur_lien": "https://www.google.com/maps/contrib/108570433498053256859/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pWd1QwbzJWa0YyTFhOMWIyOVJZMnN6WDB0M1kzYxAB!2m1!1s0x47f55807402e02e1:0x2f49589e81c3a80e"
+      },
+      {
+        "note": 5,
+        "texte": "Je suis passé pour tester les 4 injecteurs de ma rover 220 de 1999.\nJe Les ai démonté et remis car  pas de rdv dispo avant fin mai.\nMalgré cela ils répondent au téléphone rapidement et conseil. Ils ont trouvé une dispo pour faire le travail.\nContrôle, nettoyage et tarrage.\nLe problème de mauvaise combustion c'est réglé, le diagnostique était le bon. Et bonne réparation à un prix raisonnable",
+        "langue": "fr",
+        "date": "2026-04-11",
+        "auteur": "Joanan BUSSY",
+        "auteur_lien": "https://www.google.com/maps/contrib/117845516367553027727/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5R05XcHhhM2xqZVV4R1lYSlpabTl5Um0xc1kzYxAB!2m1!1s0x47f55807402e02e1:0x2f49589e81c3a80e"
+      },
+      {
+        "note": 5,
+        "texte": "réglage pompe a injection 325 tds impeccable , travail professionnelle",
+        "langue": "fr",
+        "date": "2025-10-31",
+        "auteur": "sirri turapoglu",
+        "auteur_lien": "https://www.google.com/maps/contrib/105085369523582151325/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOblYyOU9SMlpwWTBGUVJ6QjFRM0ZJTVdwS2VGRRAB!2m1!1s0x47f55807402e02e1:0x2f49589e81c3a80e"
+      },
+      {
+        "note": 5,
+        "texte": "Très satisfait du service ! Le vendeur a été réactif pour la commande des pièces de mon fourgon, ce qui est d’autant plus appréciable en cette période précédant les vacances estivales. Les pièces ont été livrées rapidement et ont pu être transmises sans retard au mécanicien pour être changées à temps. Professionnalisme et efficacité au rendez-vous !",
+        "langue": "fr",
+        "date": "2025-07-30",
+        "auteur": "Ambiance cuisine",
+        "auteur_lien": "https://www.google.com/maps/contrib/111906931329213625319/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t3eE9WaFJkWEYzYUc1M1luaHhjVk50VjFZd2JWRRAB!2m1!1s0x47f55807402e02e1:0x2f49589e81c3a80e"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-15",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Morel et Fils Drôme Electro Diesel — Garage et automobile à Valence",
+    "meta_titre": "Morel et Fils Drôme Electro Diesel à Valence",
+    "meta_description": "Morel et Fils Drôme Electro Diesel, garage et automobile à Valence : horaires d'ouverture, note Google 4/5 (95 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Morel et Fils Drôme Electro Diesel, un garage et automobile au Rue Jacquard, à Valence. Fermé le samedi et le dimanche au relevé du 15 décembre 2026. Téléphone : 04 75 81 70 60. Note Google : 4 sur 5 pour 95 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Morel et Fils Drôme Electro Diesel en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 15 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Morel et Fils Drôme Electro Diesel",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 15 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au Rue Jacquard, 26000 Valence.",
+          "Coordonnées GPS : 44.89801, 4.88623. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Morel et Fils Drôme Electro Diesel",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 04 75 81 70 60, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Morel et Fils Drôme Electro Diesel",
+        "paragraphes": [
+          "Note de 4 sur 5 pour 95 avis Google au relevé du 15 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Morel et Fils Drôme Electro Diesel ?",
+        "r": "Au relevé du 15 décembre 2026, Morel et Fils Drôme Electro Diesel était fermé le samedi et le dimanche. Dans le détail — lundi : de 8 h à 12 h et de 14 h à 18 h ; mardi : de 8 h à 12 h et de 14 h à 18 h ; mercredi : de 8 h à 12 h et de 14 h à 18 h ; jeudi : de 8 h à 12 h et de 14 h à 18 h ; vendredi : de 8 h à 12 h et de 14 h à 18 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Morel et Fils Drôme Electro Diesel est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 15 décembre 2026, Morel et Fils Drôme Electro Diesel est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Morel et Fils Drôme Electro Diesel ?",
+        "r": "Morel et Fils Drôme Electro Diesel se trouve 27-13, Rue Jacquard, 26000 Valence. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Morel et Fils Drôme Electro Diesel ?",
+        "r": "Par téléphone au 04 75 81 70 60, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Morel et Fils Drôme Electro Diesel est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-15"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-15"
+  }
+}

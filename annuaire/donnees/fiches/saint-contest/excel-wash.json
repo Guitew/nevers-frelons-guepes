@@ -27,19 +27,19 @@
     "longitude": -0.4003368
   },
   "note": 4,
-  "avis": 266,
+  "avis": 267,
   "horaires": null,
   "attributs": [],
   "lien_google": "https://maps.google.com/?cid=12694764043827225373&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/garages-automobile/saint-contest/excel-wash/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-11-26T15:04:58.563Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-15T07:36:46.489Z",
+    "derniere_detection": "2026-12-15T07:36:46.489Z",
+    "derniere_verification": "2026-12-15T07:36:46.489Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/garages-automobile/saint-contest/excel-wash/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -51,7 +51,7 @@
   "dates": {
     "collecte": "2026-11-26",
     "publication": "2026-11-26",
-    "maj": "2026-11-27"
+    "maj": "2026-12-15"
   },
   "source": "google-places",
   "avis_detail": {
@@ -173,12 +173,12 @@
   "statut_google": "OPERATIONAL",
   "audience": {
     "clics": 2,
-    "impressions": 145,
-    "position": 3.8,
+    "impressions": 158,
+    "position": 3.6,
     "fenetreJours": 90,
     "clicsRecents": 2,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   }
 }

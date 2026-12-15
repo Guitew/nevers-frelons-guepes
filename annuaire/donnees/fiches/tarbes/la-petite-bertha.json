@@ -31,7 +31,7 @@
     "longitude": 0.0787995
   },
   "note": 4,
-  "avis": 221,
+  "avis": 223,
   "horaires": [
     {
       "jour": 0,
@@ -107,15 +107,15 @@
     "Places assises accessibles en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=8715367090464836577&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": "https://andpro.fr/vitrine-locale/cafes-bars/tarbes/la-petite-bertha/",
+  "site_web_gmb": "https://reservationlapetitebertha.github.io/",
   "statut": "publiee",
   "backlink": {
-    "etat": "present",
+    "etat": "externe",
     "premiere_detection": "2026-09-27T15:08:55.510Z",
     "derniere_detection": "2026-11-26T15:04:58.563Z",
-    "derniere_verification": "2026-11-26T15:04:58.563Z",
-    "echecs": 0,
-    "url_detectee": "https://andpro.fr/vitrine-locale/cafes-bars/tarbes/la-petite-bertha/"
+    "derniere_verification": "2026-12-15T07:36:46.489Z",
+    "echecs": 1,
+    "url_detectee": "https://reservationlapetitebertha.github.io/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -127,7 +127,7 @@
   "dates": {
     "collecte": "2026-09-20",
     "publication": "2026-09-20",
-    "maj": "2026-11-26"
+    "maj": "2026-12-15"
   },
   "source": "google-places",
   "redaction": {
@@ -215,14 +215,14 @@
   },
   "statut_google": "OPERATIONAL",
   "audience": {
-    "clics": 1968,
-    "impressions": 12200,
+    "clics": 1970,
+    "impressions": 12355,
     "position": 2.6,
     "fenetreJours": 90,
-    "clicsRecents": 737,
+    "clicsRecents": 697,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   },
   "avis_detail": {
     "releve": "2026-10-21",
@@ -308,6 +308,6 @@
     "derniere_exploration": null,
     "canonique_google": null,
     "source": "impressions",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   }
 }

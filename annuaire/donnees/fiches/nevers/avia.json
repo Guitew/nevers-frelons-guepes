@@ -1,0 +1,275 @@
+{
+  "id": "ChIJY2VlTV9P8EcRJyzD21fNZNA",
+  "slug": "avia",
+  "nom": "Avia",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Station-service",
+  "type_principal": "gas_station",
+  "types": [
+    "gas_station",
+    "car_wash",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Nevers",
+  "ville_slug": "nevers",
+  "adresse": {
+    "rue": "2 Rue de Vauzelles",
+    "code_postal": "58000",
+    "departement": "58",
+    "region": "Bourgogne-Franche-Comté",
+    "pays": "France",
+    "complete": "2 Rue de Vauzelles, 58000 Nevers"
+  },
+  "telephone": "03 86 57 05 92",
+  "geo": {
+    "latitude": 47.0002778,
+    "longitude": 3.1552778
+  },
+  "note": 4,
+  "avis": 156,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Toilettes accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=15016352834792926247&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-15T07:36:46.489Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-15"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-15",
+    "publication": "2026-12-15",
+    "maj": "2026-12-15"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-15",
+    "liste": [
+      {
+        "note": 3,
+        "texte": "Station AVIA plutôt correcte dans l’ensemble, avec quelques points positifs mais également certains aspects qui pourraient être améliorés.\n\nLe principal point négatif pour moi concerne clairement le prix du carburant. Je trouve que les tarifs pratiqués sont assez élevés par rapport à d’autres stations du secteur. C’est évidemment un élément important lorsqu’on vient simplement faire le plein, et la différence de prix peut rapidement représenter une somme conséquente lorsqu’on remplit régulièrement son réservoir.\n\nEn revanche, gros point positif concernant le lavage automobile, qui est tout neuf. Les installations sont modernes, propres et agréables à utiliser. C’est vraiment un plus pour la station, surtout pour les personnes qui souhaitent profiter du passage à la pompe pour nettoyer leur véhicule. Le matériel étant récent, l’utilisation est également beaucoup plus agréable que dans certaines anciennes stations de lavage.\n\nLa station est globalement bien entretenue et pratique d’accès. L’ensemble est propre et les équipements sont correctement présentés.\n\nAu final, une station qui pourrait être très intéressante grâce à ses nouvelles installations de lavage, mais dont les prix du carburant restent pour moi le principal point faible. Si les tarifs étaient un peu plus compétitifs, l’expérience serait clairement meilleure.\n\nUne station correcte dans l’ensemble, avec un vrai plus pour le laveur auto neuf, mais des prix à la pompe que je trouve trop élevés.",
+        "langue": "fr",
+        "date": "2026-09-09",
+        "auteur": "Titouan",
+        "auteur_lien": "https://www.google.com/maps/contrib/116818896284331523683/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xsVGRIVmxNRE5mUzFWWVVWRlhWbkZ0TlVKdGJHYxAB!2m1!1s0x47f04f5f4d656563:0xd064cd57dbc32c27"
+      },
+      {
+        "note": 3,
+        "texte": "Rend service car ont peut payer en espèces 😉✌️",
+        "langue": "fr",
+        "date": "2026-07-30",
+        "auteur": "Katy Memmi",
+        "auteur_lien": "https://www.google.com/maps/contrib/110857543355071654618/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOUVpWZG1aRVJLTkVaU1lVRnVZMVkwYjI5SVNXYxAB!2m1!1s0x47f04f5f4d656563:0xd064cd57dbc32c27"
+      },
+      {
+        "note": 4,
+        "texte": "Un gestionnaire et un vendeur très sympas à votre écoute et à votre service mais surtout de ne pas s'y rendre le WE présence d'une vendeuse blonde dans sa tête ( et de cheveux ) qui a refusé de m'installer le pistolet GPL au motif que ce n'était pas inscrit sur son contrat et m'a conseillé de changer de voiture\nLa tête à claques parfaite !!! 😡😡😡",
+        "langue": "fr",
+        "date": "2026-06-20",
+        "auteur": "Catherine Bessemoulin",
+        "auteur_lien": "https://www.google.com/maps/contrib/115282985860793583305/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s5VWVUUkROVTFIVkdaV1RHRjJZMVZpWkdkWWJIYxAB!2m1!1s0x47f04f5f4d656563:0xd064cd57dbc32c27"
+      },
+      {
+        "note": 4,
+        "texte": "Personnes  sympa  bon accueil   jy vais souvent  pour gaz  , essence ,et petit bois",
+        "langue": "fr",
+        "date": "2026-03-28",
+        "auteur": "Regine Dupart",
+        "auteur_lien": "https://www.google.com/maps/contrib/104234664766248289954/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25kUU1UWnZSbXBvVm5oU01WUjFSRlZRUXpkU2RIYxAB!2m1!1s0x47f04f5f4d656563:0xd064cd57dbc32c27"
+      },
+      {
+        "note": 1,
+        "texte": "Impossible de faire le plein de gpl si c’est pas ouvert !!! Les stations 24/24 eux oui mais au vu du peu de stations qui font le gpl c’est décevant de perdre du temps et de ne pas pouvoir se servir et remplir son réservoir",
+        "langue": "fr",
+        "date": "2025-12-25",
+        "auteur": "MakSim",
+        "auteur_lien": "https://www.google.com/maps/contrib/101031428084779289479/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s1d05HbEhSVGRvUm5VMU1GQmpUSFY0U0V0NU1YYxAB!2m1!1s0x47f04f5f4d656563:0xd064cd57dbc32c27"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-15",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Avia — Garage et automobile à Nevers",
+    "meta_titre": "Avia à Nevers : horaires, avis, téléphone",
+    "meta_description": "Avia, garage et automobile à Nevers : horaires d'ouverture, note Google 4/5 (156 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Avia, un garage et automobile au 2 Rue de Vauzelles, à Nevers. Ouvert sept jours sur sept au relevé du 15 décembre 2026. Téléphone : 03 86 57 05 92. Note Google : 4 sur 5 pour 156 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Avia en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Station-service », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 15 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Avia",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 15 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 2 Rue de Vauzelles, 58000 Nevers.",
+          "Coordonnées GPS : 47.00028, 3.15528. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Avia",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 86 57 05 92, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Avia",
+        "paragraphes": [
+          "Note de 4 sur 5 pour 156 avis Google au relevé du 15 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Avia ?",
+        "r": "Au relevé du 15 décembre 2026, Avia était ouvert sept jours sur sept. Dans le détail — lundi : de 6 h 30 à 21 h ; mardi : de 6 h 30 à 21 h ; mercredi : de 6 h 30 à 21 h ; jeudi : de 6 h 30 à 21 h ; vendredi : de 6 h 30 à 21 h ; samedi : de 7 h à 20 h 30 ; dimanche : de 9 h à 20 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Avia est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Avia est ouvert de 9 h à 20 h (horaires relevés le 15 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Avia ?",
+        "r": "Avia se trouve 2 Rue de Vauzelles, 58000 Nevers. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Avia ?",
+        "r": "Par téléphone au 03 86 57 05 92, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Avia est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Toilettes accessibles en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-15"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-15"
+  }
+}

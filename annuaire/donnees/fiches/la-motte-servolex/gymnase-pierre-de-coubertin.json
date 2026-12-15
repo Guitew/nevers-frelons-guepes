@@ -37,7 +37,7 @@
   ],
   "lien_google": "https://maps.google.com/?cid=15034845486192985286&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
   "site_web_gmb": null,
-  "statut": "retiree",
+  "statut": "publiee",
   "backlink": {
     "etat": "absent",
     "premiere_detection": null,
@@ -52,16 +52,11 @@
     "tentatives": 0,
     "date_email": "2026-10-06"
   },
-  "retrait": {
-    "mode": "410",
-    "cible": null,
-    "date": "2026-11-20",
-    "motif": "backlink jamais posé après 45 jours de délai de grâce"
-  },
+  "retrait": null,
   "dates": {
     "collecte": "2026-10-06",
     "publication": "2026-10-06",
-    "maj": "2026-12-14"
+    "maj": "2026-12-15"
   },
   "source": "google-places",
   "redaction": {
@@ -123,14 +118,14 @@
   },
   "statut_google": "OPERATIONAL",
   "audience": {
-    "clics": 2,
-    "impressions": 135,
+    "clics": 4,
+    "impressions": 146,
     "position": 6.2,
     "fenetreJours": 90,
-    "clicsRecents": 2,
+    "clicsRecents": 4,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   },
   "avis_detail": {
     "releve": "2026-10-20",

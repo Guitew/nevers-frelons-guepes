@@ -117,15 +117,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=6082747003496959321&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/commerces-alimentation/pau/pau-exotic-23-boutique-exotique/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-11-25T15:31:01.414Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-15T07:36:46.489Z",
+    "derniere_detection": "2026-12-15T07:36:46.489Z",
+    "derniere_verification": "2026-12-15T07:36:46.489Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/commerces-alimentation/pau/pau-exotic-23-boutique-exotique/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -137,7 +137,7 @@
   "dates": {
     "collecte": "2026-11-25",
     "publication": "2026-11-25",
-    "maj": "2026-11-26"
+    "maj": "2026-12-15"
   },
   "source": "google-places",
   "avis_detail": {
@@ -285,13 +285,13 @@
   },
   "statut_google": "OPERATIONAL",
   "audience": {
-    "clics": 20,
-    "impressions": 625,
-    "position": 3.3,
+    "clics": 21,
+    "impressions": 714,
+    "position": 3.2,
     "fenetreJours": 90,
-    "clicsRecents": 20,
+    "clicsRecents": 21,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   }
 }

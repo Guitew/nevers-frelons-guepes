@@ -27,7 +27,7 @@
     "longitude": 0.6516811
   },
   "note": 4.7,
-  "avis": 109,
+  "avis": 110,
   "horaires": [
     {
       "jour": 0,
@@ -120,8 +120,8 @@
   "backlink": {
     "etat": "present",
     "premiere_detection": "2026-11-26T15:04:58.563Z",
-    "derniere_detection": "2026-11-26T15:04:58.563Z",
-    "derniere_verification": "2026-11-26T15:04:58.563Z",
+    "derniere_detection": "2026-12-15T07:36:46.489Z",
+    "derniere_verification": "2026-12-15T07:36:46.489Z",
     "echecs": 0,
     "url_detectee": "https://andpro.fr/vitrine-locale/garages-automobile/joue-les-tours/garage-auto-jocondien/"
   },
@@ -135,7 +135,7 @@
   "dates": {
     "collecte": "2026-11-06",
     "publication": "2026-11-06",
-    "maj": "2026-11-26"
+    "maj": "2026-12-15"
   },
   "source": "google-places",
   "avis_detail": {
@@ -274,13 +274,13 @@
   "statut_google": "OPERATIONAL",
   "audience": {
     "clics": 16,
-    "impressions": 1047,
+    "impressions": 1060,
     "position": 3,
     "fenetreJours": 90,
-    "clicsRecents": 15,
+    "clicsRecents": 14,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   },
   "indexation": {
     "etat": "indexee",
@@ -289,6 +289,6 @@
     "derniere_exploration": null,
     "canonique_google": null,
     "source": "impressions",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   }
 }

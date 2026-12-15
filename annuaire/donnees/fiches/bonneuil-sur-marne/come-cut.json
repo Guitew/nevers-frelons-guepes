@@ -1,0 +1,273 @@
+{
+  "id": "ChIJ8-IkFPwN5kcRciBqt1sIlJM",
+  "slug": "come-cut",
+  "nom": "Come Cut",
+  "categorie": "coiffure-beaute",
+  "categorie_gmb": "Salon de coiffure",
+  "type_principal": "hair_salon",
+  "types": [
+    "hair_salon",
+    "hair_care",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Bonneuil-sur-Marne",
+  "ville_slug": "bonneuil-sur-marne",
+  "adresse": {
+    "rue": "4 Rue de l'Église",
+    "code_postal": "94380",
+    "departement": "94",
+    "region": "Île-de-France",
+    "pays": "France",
+    "complete": "4 Rue de l'Église, 94380 Bonneuil-sur-Marne"
+  },
+  "telephone": "01 42 11 09 34",
+  "geo": {
+    "latitude": 48.7748315,
+    "longitude": 2.4884345
+  },
+  "note": 4.4,
+  "avis": 289,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "11:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [],
+  "lien_google": "https://maps.google.com/?cid=10634133810140815474&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-15T07:36:46.489Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-15"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-15",
+    "publication": "2026-12-15",
+    "maj": "2026-12-15"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-15",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Je suis parti me couper la bas, j’étais pressé et le coiffeur a pu me faire passer en priorité exceptionnellement\n. Les coiffeurs sont gentils, de bonne humeur, te mettent à l’aise et ils coupent très bien. La coupe est pas cher, 10€ en 2026 c’est dingue. Je fais un long déplacement mais il vaut le coup d’être fait.",
+        "langue": "fr",
+        "date": "2026-11-28",
+        "auteur": "FliXx",
+        "auteur_lien": "https://www.google.com/maps/contrib/113698329254375879487/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2psUmFuWkNhMlV0YVdRMWNuSnJWbU0yWmtWRGNYYxAB!2m1!1s0x47e60dfc1424e2f3:0x9394085bb76a2072"
+      },
+      {
+        "note": 5,
+        "texte": "Super salon !\n\nLe salon est très propre et l’accueil est vraiment chaleureux. On s’y sent tout de suite à l’aise !\n\nJe vous recommande vivement Christopher pour votre coiffure, il est vraiment au top !",
+        "langue": "fr",
+        "date": "2026-11-19",
+        "auteur": "Ibrahim Coulibaly",
+        "auteur_lien": "https://www.google.com/maps/contrib/105379268943740168162/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25wbFh6RnBVMmM0YUZCYU1VaExYM2MwUXpoWUxXYxAB!2m1!1s0x47e60dfc1424e2f3:0x9394085bb76a2072"
+      },
+      {
+        "note": 5,
+        "texte": "Très satisfait comme toujours ! Client fidèle de ce salon je le recommande vivement.\nMention spéciale à Christopher pour son professionnalisme, son écoute et son souci du détail. Un travail toujours soigné je recommande les yeux fermés !",
+        "langue": "fr",
+        "date": "2026-11-08",
+        "auteur": "Facourou Camara",
+        "auteur_lien": "https://www.google.com/maps/contrib/104828859084801367543/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2toU1pIaHZjR2xqTXpCQ2RGWlJaVEJsVWxkMFZHYxAB!2m1!1s0x47e60dfc1424e2f3:0x9394085bb76a2072"
+      },
+      {
+        "note": 5,
+        "texte": "Franchement très satisfait de ma coupe, c’est propre et bien fait. Le coiffeur est sympa et prend le temps de bien faire les choses. Je recomande je reviendrai sans hésiter , merci ASAP!!!",
+        "langue": "fr",
+        "date": "2026-09-30",
+        "auteur": "djibril koita",
+        "auteur_lien": "https://www.google.com/maps/contrib/110284868352483147546/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2toc1ZWcG9WVWhNTFZsamRVbGhRa1I0VldKbE9GRRAB!2m1!1s0x47e60dfc1424e2f3:0x9394085bb76a2072"
+      },
+      {
+        "note": 5,
+        "texte": "Excellente expérience chez Comcut ! Christopher est un coiffeur au top : à l’écoute, méticuleux et très talentueux. La coupe est impeccable et réalisée avec beaucoup de soin. Je suis vraiment ravi(e) du résultat. Je recommande les yeux fermés ! ⭐⭐⭐⭐⭐",
+        "langue": "fr",
+        "date": "2026-07-29",
+        "auteur": "Hugo Tavares",
+        "auteur_lien": "https://www.google.com/maps/contrib/109102256034143326060/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s1MFMyeGpNRGgwYWxWZmRsbHlNMGhwUW5KWUxXYxAB!2m1!1s0x47e60dfc1424e2f3:0x9394085bb76a2072"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-15",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "goodForChildren": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Come Cut — Coiffure et beauté à Bonneuil-sur-Marne",
+    "meta_titre": "Come Cut à Bonneuil-sur-Marne : horaires, avis, téléphone",
+    "meta_description": "Come Cut, coiffure et beauté à Bonneuil-sur-Marne : horaires d'ouverture, note Google 4,4/5 (289 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Come Cut est une coiffure et beauté au 4 Rue de l'Église, à Bonneuil-sur-Marne. Ouvert tous les jours sauf le lundi au relevé du 15 décembre 2026. Téléphone : 01 42 11 09 34. Note Google : 4,4 sur 5 pour 289 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Come Cut en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Salon de coiffure », dans notre rubrique Coiffure et beauté.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 15 décembre 2026, l'établissement est ouvert tous les jours sauf le lundi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Come Cut",
+        "paragraphes": [
+          "Proposé : adapté aux enfants.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 15 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 4 Rue de l'Église, 94380 Bonneuil-sur-Marne.",
+          "Coordonnées GPS : 48.77483, 2.48843. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Come Cut",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 01 42 11 09 34, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Come Cut",
+        "paragraphes": [
+          "Note de 4,4 sur 5 pour 289 avis Google au relevé du 15 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Come Cut ?",
+        "r": "Au relevé du 15 décembre 2026, Come Cut était ouvert tous les jours sauf le lundi. Dans le détail — lundi : fermé ; mardi : de 11 h à 20 h ; mercredi : de 11 h à 20 h ; jeudi : de 11 h à 20 h ; vendredi : de 11 h à 20 h ; samedi : de 10 h à 20 h ; dimanche : de 10 h à 20 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Come Cut est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Come Cut est ouvert de 10 h à 20 h (horaires relevés le 15 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Come Cut ?",
+        "r": "Come Cut se trouve 4 Rue de l'Église, 94380 Bonneuil-sur-Marne. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Come Cut ?",
+        "r": "Par téléphone au 01 42 11 09 34, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Quel est le niveau de prix de Come Cut ?",
+        "r": "Google classe Come Cut au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      }
+    ],
+    "genere_le": "2026-12-15"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-15"
+  }
+}

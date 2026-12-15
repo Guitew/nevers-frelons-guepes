@@ -115,15 +115,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=6255938706671043700&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/assurance-banque-finance/metz/centre-medico-social/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-11-26T15:04:58.563Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-15T07:36:46.489Z",
+    "derniere_detection": "2026-12-15T07:36:46.489Z",
+    "derniere_verification": "2026-12-15T07:36:46.489Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/assurance-banque-finance/metz/centre-medico-social/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -135,7 +135,7 @@
   "dates": {
     "collecte": "2026-11-26",
     "publication": "2026-11-26",
-    "maj": "2026-11-27"
+    "maj": "2026-12-15"
   },
   "source": "google-places",
   "avis_detail": {
@@ -253,12 +253,12 @@
   "statut_google": "OPERATIONAL",
   "audience": {
     "clics": 11,
-    "impressions": 813,
+    "impressions": 828,
     "position": 2.5,
     "fenetreJours": 90,
     "clicsRecents": 11,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   }
 }
