@@ -1,0 +1,282 @@
+{
+  "id": "ChIJaSbUT806tRIRLnlkImY0sE4",
+  "slug": "autoprimo-garage-sanial",
+  "nom": "Autoprimo - Garage SANIAL",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_repair",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Veyras",
+  "ville_slug": "veyras",
+  "adresse": {
+    "rue": "1 Avenue de la République",
+    "code_postal": "07000",
+    "departement": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "pays": "France",
+    "complete": "1 Av. de la République, 07000 Veyras"
+  },
+  "telephone": "04 75 64 64 37",
+  "geo": {
+    "latitude": 44.7290497,
+    "longitude": 4.5626454
+  },
+  "note": 4.7,
+  "avis": 28,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=5670089544127772974&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-16T15:55:42.613Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-16"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-16",
+    "publication": "2026-12-16",
+    "maj": "2026-12-16"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-16",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Très contente du service et du prix proposé  ! J’ai bien apprécié l’effort fourni pour trouver une de mes pièces à changer à la casse au lieu de me faire payer plaint pot !\nMerci et à bientôt (mais pas trop tôt) pour mes prochaines révisions/réparations :)",
+        "langue": "fr",
+        "date": "2025-06-25",
+        "auteur": "Eléonore Klein (Farore)",
+        "auteur_lien": "https://www.google.com/maps/contrib/116371686949233431965/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2psbE5URlZUbWhJTjAxcWRrdGtkVm90TlhkT0xVRRAB!2m1!1s0x12b53acd4fd42669:0x4eb034662264792e"
+      },
+      {
+        "note": 5,
+        "texte": "Venu en 10 minutes nous dépanner de batterie sur la route de l'escrinet.... Et ne veut pas être payé !!!! Et super sympa!!!! Mille mercis !!!!",
+        "langue": "fr",
+        "date": "2025-06-04",
+        "auteur": "Daniel Baobab",
+        "auteur_lien": "https://www.google.com/maps/contrib/112270752077403431408/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJN3BobzZFdzhUcjVBRRAB!2m1!1s0x12b53acd4fd42669:0x4eb034662264792e"
+      },
+      {
+        "note": 5,
+        "texte": "Personne très serviable et sympathique. Il m'a aidé et m'a rendu service sans rien me demander. Difficile de nos jours de tomber sur un garage honnête et de confiance. Je retournerais chez eux sans soucis si besoin.",
+        "langue": "fr",
+        "date": "2024-07-30",
+        "auteur": "Christophe Calligé",
+        "auteur_lien": "https://www.google.com/maps/contrib/107652205219257463659/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNiMjdEeWF3EAE!2m1!1s0x12b53acd4fd42669:0x4eb034662264792e"
+      },
+      {
+        "note": 5,
+        "texte": "Service rapide avec sens du service mécanique carrosserie toutes assurances tout type de chocs\nEt toutes marques\n\n2 ateliers Privas zi et Veyras village",
+        "langue": "fr",
+        "date": "2020-11-17",
+        "auteur": "Francois “François-Joseph” Bichet",
+        "auteur_lien": "https://www.google.com/maps/contrib/100425780291709185303/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNpeDR1OUxnEAE!2m1!1s0x12b53acd4fd42669:0x4eb034662264792e"
+      },
+      {
+        "note": 5,
+        "texte": "Merci encore!\nVenue car en galère avec un pneu crevé et pas les outils adéquats, il m'a non seulement aidé directement sans aucune attente mais j'ai bénéficié d'un accueil parfait et la personne qui m'a aidé s'est montré professionnel, gentil, sérieux et ne m'a même pas facturé son acte.\n\nMerci infiniment !!!",
+        "langue": "fr",
+        "date": "2020-05-15",
+        "auteur": "Morgane Genevre",
+        "auteur_lien": "https://www.google.com/maps/contrib/112508059006231117205/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURjc09TU3d3RRAB!2m1!1s0x12b53acd4fd42669:0x4eb034662264792e"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-16",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Autoprimo - Garage SANIAL — Garage et automobile à Veyras",
+    "meta_titre": "Autoprimo - Garage SANIAL à Veyras : horaires, avis",
+    "meta_description": "Autoprimo - Garage SANIAL, garage et automobile à Veyras : horaires d'ouverture, note Google 4,7/5 (28 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Autoprimo - Garage SANIAL, garage et automobile au 1 Avenue de la République, à Veyras. Fermé le samedi et le dimanche au relevé du 16 décembre 2026. Téléphone : 04 75 64 64 37. Note Google : 4,7 sur 5 pour 28 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Autoprimo - Garage SANIAL en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 16 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Autoprimo - Garage SANIAL",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 16 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 1 Avenue de la République, 07000 Veyras.",
+          "Coordonnées GPS : 44.72905, 4.56265. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Autoprimo - Garage SANIAL",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 04 75 64 64 37, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Autoprimo - Garage SANIAL",
+        "paragraphes": [
+          "Note de 4,7 sur 5 pour 28 avis Google au relevé du 16 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Autoprimo - Garage SANIAL ?",
+        "r": "Au relevé du 16 décembre 2026, Autoprimo - Garage SANIAL était fermé le samedi et le dimanche. Dans le détail — lundi : de 7 h 30 à 12 h et de 14 h à 18 h 30 ; mardi : de 7 h 30 à 12 h et de 14 h à 18 h 30 ; mercredi : de 7 h 30 à 12 h et de 14 h à 18 h 30 ; jeudi : de 7 h 30 à 12 h et de 14 h à 18 h 30 ; vendredi : de 7 h 30 à 12 h et de 14 h à 18 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Autoprimo - Garage SANIAL est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 16 décembre 2026, Autoprimo - Garage SANIAL est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Autoprimo - Garage SANIAL ?",
+        "r": "Autoprimo - Garage SANIAL se trouve 1 Av. de la République, 07000 Veyras. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Autoprimo - Garage SANIAL ?",
+        "r": "Par téléphone au 04 75 64 64 37, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Autoprimo - Garage SANIAL est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-16"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-16"
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "id": "ChIJD-1QNxUsrhIRycDAktjTyOM",
+  "slug": "epicerie-trivalle-alimentation",
+  "nom": "Épicerie Trivalle Alimentation",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Épicerie",
+  "type_principal": "grocery_store",
+  "types": [
+    "grocery_store",
+    "convenience_store",
+    "food_store",
+    "store",
+    "point_of_interest",
+    "food",
+    "establishment"
+  ],
+  "ville": "Carcassonne",
+  "ville_slug": "carcassonne",
+  "adresse": {
+    "rue": "64 Rue Trivalle",
+    "code_postal": "11000",
+    "departement": "11",
+    "region": "Occitanie",
+    "pays": "France",
+    "complete": "64 Rue Trivalle, 11000 Carcassonne"
+  },
+  "telephone": "04 22 91 10 35",
+  "geo": {
+    "latitude": 43.209094,
+    "longitude": 2.363186
+  },
+  "note": 4.5,
+  "avis": 62,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "13:00"
+        ],
+        [
+          "16:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "13:00"
+        ],
+        [
+          "16:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "13:00"
+        ],
+        [
+          "16:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "13:00"
+        ],
+        [
+          "16:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "13:00"
+        ],
+        [
+          "16:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "13:00"
+        ],
+        [
+          "16:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "13:00"
+        ],
+        [
+          "16:00",
+          "19:30"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=16413601769080275145&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-16T15:55:42.613Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-16"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-16",
+    "publication": "2026-12-16",
+    "maj": "2026-12-16"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-16",
+    "liste": [
+      {
+        "note": 4,
+        "texte": "Commerce pratique et horaires d’ouverture plutôt bien étudiés. Prix assez élevés mais cependant raisonnables pour le quartier…",
+        "langue": "fr",
+        "date": "2026-10-17",
+        "auteur": "Colt",
+        "auteur_lien": "https://www.google.com/maps/contrib/115944170696652214209/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT201R2QzRmljbmxtUzI5ZmIyaFZPVjlrUjBWeFNHYxAB!2m1!1s0x12ae2c153750ed0f:0xe3c8d3d892c0c0c9"
+      },
+      {
+        "note": 5,
+        "texte": "Le jeune homme est très sympathique, merci à lui pour sa gentillesse.\nVous y trouverez dans cette épicerie de quoi vous faire plaisir, y compris des souvenirs.",
+        "langue": "fr",
+        "date": "2026-07-04",
+        "auteur": "NoOneMan",
+        "auteur_lien": "https://www.google.com/maps/contrib/112365253490915166700/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2kxWWFWY3hNemgxY2xacFZuaDRkMFY1UldOWlIyYxAB!2m1!1s0x12ae2c153750ed0f:0xe3c8d3d892c0c0c9"
+      },
+      {
+        "note": 5,
+        "texte": "Très  bon accueil , grande épicerie avec des prix très  raisonnables",
+        "langue": "fr",
+        "date": "2026-05-13",
+        "auteur": "Maryline Lefebvre",
+        "auteur_lien": "https://www.google.com/maps/contrib/108200830596303947831/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xWRmJHVjNVMHcyVFZrMVRqbFlTQzF6U0VKd0xVRRAB!2m1!1s0x12ae2c153750ed0f:0xe3c8d3d892c0c0c9"
+      },
+      {
+        "note": 1,
+        "texte": "Devant moi se trouvaient deux vieilles dames qui avaient désespérément besoin de parler à un jeune vendeur pendant plus de dix minutes. Le vendeur était si lent que j'ai failli vieillir dans la file d'attente. Manque total de respect envers les clients, le pire magasin de Carcassonne. Arrogance. Dégoûtant. Le vendeur est si lent qu'il doit habiter à dix mètres du magasin. Sinon, il va travailler deux jours.",
+        "langue": "fr",
+        "date": "2025-09-01",
+        "auteur": "Otec Riju",
+        "auteur_lien": "https://www.google.com/maps/contrib/112273965770284896044/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2sxT1FrUkliVTFrVWt3NVNEbGZWWEptTTA1Q2VYYxAB!2m1!1s0x12ae2c153750ed0f:0xe3c8d3d892c0c0c9"
+      },
+      {
+        "note": 5,
+        "texte": "Excellent dépanneur. Il y a de tout - même des ustensiles jetables - juste à demander au proprio. Les fruits sont frais et le tout est franchement abordable pas une attrape-touriste. Merci de nous avoir procuré de bons aliments lors de notre séjour! Ps le monsieur a une machine expresso qui dépanne très bien.",
+        "langue": "fr",
+        "date": "2023-07-11",
+        "auteur": "Alexandre Cousineau",
+        "auteur_lien": "https://www.google.com/maps/contrib/101889128002353986350/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURKdEo2T3pRRRAB!2m1!1s0x12ae2c153750ed0f:0xe3c8d3d892c0c0c9"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-16",
+    "options": {
+      "delivery": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Épicerie Trivalle Alimentation — Commerce d'alimentation à Carcassonne",
+    "meta_titre": "Épicerie Trivalle Alimentation : horaires, avis, téléphone",
+    "meta_description": "Épicerie Trivalle Alimentation, commerce d'alimentation à Carcassonne : horaires d'ouverture, téléphone, adresse et itinéraire.",
+    "chapo": "Épicerie Trivalle Alimentation exerce l'activité de commerce d'alimentation au 64 Rue Trivalle, à Carcassonne. Ouvert sept jours sur sept au relevé du 16 décembre 2026. Téléphone : 04 22 91 10 35. Note Google : 4,5 sur 5 pour 62 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Épicerie Trivalle Alimentation en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Épicerie », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 16 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Épicerie Trivalle Alimentation",
+        "paragraphes": [
+          "Proposé : livraison.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 16 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 64 Rue Trivalle, 11000 Carcassonne.",
+          "Coordonnées GPS : 43.20909, 2.36319. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Épicerie Trivalle Alimentation",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 04 22 91 10 35, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Épicerie Trivalle Alimentation",
+        "paragraphes": [
+          "Note de 4,5 sur 5 pour 62 avis Google au relevé du 16 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Épicerie Trivalle Alimentation ?",
+        "r": "Au relevé du 16 décembre 2026, Épicerie Trivalle Alimentation était ouvert sept jours sur sept. Dans le détail — lundi : de 8 h 30 à 13 h et de 16 h à 19 h 30 ; mardi : de 8 h 30 à 13 h et de 16 h à 19 h 30 ; mercredi : de 8 h 30 à 13 h et de 16 h à 19 h 30 ; jeudi : de 8 h 30 à 13 h et de 16 h à 19 h 30 ; vendredi : de 8 h 30 à 13 h et de 16 h à 19 h 30 ; samedi : de 8 h 30 à 13 h et de 16 h à 19 h 30 ; dimanche : de 8 h 30 à 13 h et de 16 h à 19 h 30. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Épicerie Trivalle Alimentation est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Épicerie Trivalle Alimentation est ouvert de 8 h 30 à 13 h et de 16 h à 19 h 30 (horaires relevés le 16 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Épicerie Trivalle Alimentation ?",
+        "r": "Épicerie Trivalle Alimentation se trouve 64 Rue Trivalle, 11000 Carcassonne. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Épicerie Trivalle Alimentation ?",
+        "r": "Par téléphone au 04 22 91 10 35, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Épicerie Trivalle Alimentation propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 16 décembre 2026) — livraison : oui."
+      },
+      {
+        "q": "Épicerie Trivalle Alimentation est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-16"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-16"
+  }
+}

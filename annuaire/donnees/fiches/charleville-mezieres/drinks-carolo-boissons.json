@@ -1,0 +1,290 @@
+{
+  "id": "ChIJgwWXBAoO6kcRVp2pQVRiQyk",
+  "slug": "drinks-carolo-boissons",
+  "nom": "Drinks Carolo Boissons",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Magasin de vins et spiritueux",
+  "type_principal": "liquor_store",
+  "types": [
+    "liquor_store",
+    "store",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Charleville-Mézières",
+  "ville_slug": "charleville-mezieres",
+  "adresse": {
+    "rue": "19 Avenue de Montcy Notre Dame",
+    "code_postal": "08000",
+    "departement": "08",
+    "region": "Grand Est",
+    "pays": "France",
+    "complete": "19 Av. de Montcy Notre Dame, 08000 Charleville-Mézières"
+  },
+  "telephone": "03 24 42 02 78",
+  "geo": {
+    "latitude": 49.7741871,
+    "longitude": 4.7391941
+  },
+  "note": 4.5,
+  "avis": 211,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=2973328293013069142&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-16T15:55:42.613Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-16"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-16",
+    "publication": "2026-12-16",
+    "maj": "2026-12-16"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-16",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Un lieu à decouvrir, le palais de la biere, une cave à vin exceptionnel, je recommande à 1000%, de bons conseils sur les accords mets et vins......allez y les yeux fermés....",
+        "langue": "fr",
+        "date": "2026-12-02",
+        "auteur": "Cathy Halte",
+        "auteur_lien": "https://www.google.com/maps/contrib/101271309261685985816/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25kR1EwbEllbEZrVlc1elVFUjFURGxhTUhSRE1uYxAB!2m1!1s0x47ea0e0a04970583:0x2943625441a99d56"
+      },
+      {
+        "note": 5,
+        "texte": "Personnel compétent et super poli, grand choix de boisdons\nJ’y retournerai",
+        "langue": "fr",
+        "date": "2026-09-08",
+        "auteur": "Patrick Cueroni",
+        "auteur_lien": "https://www.google.com/maps/contrib/104066569128399348222/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25FNFJYRkZTRzEzWDFocVZGUmhNMGRCUzFGT1ltYxAB!2m1!1s0x47ea0e0a04970583:0x2943625441a99d56"
+      },
+      {
+        "note": 5,
+        "texte": "Une prestation qui s’est très bien passée pour notre mariage. Tout était bien organisé et nous avons été satisfaits de la prestation.\n\nMerci pour votre professionnalisme et d’avoir participé à la réussite de notre journée. Nous recommandons sans problème ! 🥂",
+        "langue": "fr",
+        "date": "2026-08-11",
+        "auteur": "Mégane ARNOULD",
+        "auteur_lien": "https://www.google.com/maps/contrib/103279874849111328499/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25KeU1rUm5SM2hCVldKM00waFFUVEZhWXpkSGRHYxAB!2m1!1s0x47ea0e0a04970583:0x2943625441a99d56"
+      },
+      {
+        "note": 5,
+        "texte": "J aime bien cet endroit et le personnes qui y travaillent sont sympathiques.\nChoix très variés",
+        "langue": "fr",
+        "date": "2024-05-30",
+        "auteur": "Julien Petitmangin",
+        "auteur_lien": "https://www.google.com/maps/contrib/111471532525826524734/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUN6c0tPZnVRRRAB!2m1!1s0x47ea0e0a04970583:0x2943625441a99d56"
+      },
+      {
+        "note": 5,
+        "texte": "Cet établissement devrait se renommer le temple de Dionysos !\nDes breuvages divers et variés, passant du houblon aux spiritueux jusqu’au nectar des dieux, le pinard !\nDes prix défiant toutes concurrences tant sur les bières belges que sur les vins.\nManon sera vous accueillir et vous conseiller si besoin, très commerçante et agréable, c’est toujours un plaisir de venir faire ses provisions.\n\nVous l’aurez compris je recommande vivement !",
+        "langue": "fr",
+        "date": "2023-09-30",
+        "auteur": "Loïc Bouglouan",
+        "auteur_lien": "https://www.google.com/maps/contrib/112698046751073353023/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURabHJ1RjRnRRAB!2m1!1s0x47ea0e0a04970583:0x2943625441a99d56"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-16",
+    "options": {
+      "delivery": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Drinks Carolo Boissons — Commerce d'alimentation à Charleville-Mézières",
+    "meta_titre": "Drinks Carolo Boissons : horaires, avis, téléphone",
+    "meta_description": "Drinks Carolo Boissons, commerce d'alimentation à Charleville-Mézières : horaires d'ouverture, téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Drinks Carolo Boissons, un commerce d'alimentation au 19 Avenue de Montcy Notre Dame, à Charleville-Mézières. Fermé le lundi et le dimanche au relevé du 16 décembre 2026. Téléphone : 03 24 42 02 78. Note Google : 4,5 sur 5 pour 211 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Drinks Carolo Boissons en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Magasin de vins et spiritueux », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 16 décembre 2026, l'établissement est fermé le lundi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Drinks Carolo Boissons",
+        "paragraphes": [
+          "Proposé : livraison.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 16 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 19 Avenue de Montcy Notre Dame, 08000 Charleville-Mézières.",
+          "Coordonnées GPS : 49.77419, 4.73919. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Drinks Carolo Boissons",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 24 42 02 78, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Drinks Carolo Boissons",
+        "paragraphes": [
+          "Note de 4,5 sur 5 pour 211 avis Google au relevé du 16 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Drinks Carolo Boissons ?",
+        "r": "Au relevé du 16 décembre 2026, Drinks Carolo Boissons était fermé le lundi et le dimanche. Dans le détail — lundi : fermé ; mardi : de 9 h à 12 h et de 14 h à 19 h ; mercredi : de 9 h à 12 h et de 14 h à 19 h ; jeudi : de 9 h à 12 h et de 14 h à 19 h ; vendredi : de 9 h à 12 h et de 14 h à 19 h ; samedi : de 9 h à 12 h et de 14 h à 19 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Drinks Carolo Boissons est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 16 décembre 2026, Drinks Carolo Boissons est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Drinks Carolo Boissons ?",
+        "r": "Drinks Carolo Boissons se trouve 19 Av. de Montcy Notre Dame, 08000 Charleville-Mézières. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Drinks Carolo Boissons ?",
+        "r": "Par téléphone au 03 24 42 02 78, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Drinks Carolo Boissons propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 16 décembre 2026) — livraison : oui."
+      },
+      {
+        "q": "Drinks Carolo Boissons est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-16"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-16"
+  }
+}

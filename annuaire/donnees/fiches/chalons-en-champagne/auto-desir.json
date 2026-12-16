@@ -27,7 +27,7 @@
     "longitude": 4.3325013
   },
   "note": 3.7,
-  "avis": 57,
+  "avis": 58,
   "horaires": [
     {
       "jour": 0,
@@ -120,15 +120,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=9459429707700607045&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/garages-automobile/chalons-en-champagne/auto-desir/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-11-28T14:07:17.273Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-16T15:55:42.613Z",
+    "derniere_detection": "2026-12-16T15:55:42.613Z",
+    "derniere_verification": "2026-12-16T15:55:42.613Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/garages-automobile/chalons-en-champagne/auto-desir/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -140,7 +140,7 @@
   "dates": {
     "collecte": "2026-11-28",
     "publication": "2026-11-28",
-    "maj": "2026-11-29"
+    "maj": "2026-12-16"
   },
   "source": "google-places",
   "avis_detail": {
