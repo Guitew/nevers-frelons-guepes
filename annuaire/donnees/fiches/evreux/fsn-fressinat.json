@@ -1,0 +1,280 @@
+{
+  "id": "ChIJYW3NESJH4UcR3jsuIAcHNsY",
+  "slug": "fsn-fressinat",
+  "nom": "FSN (Fressinat)",
+  "categorie": "mode-equipement-maison",
+  "categorie_gmb": "Magasin de vêtements",
+  "type_principal": "clothing_store",
+  "types": [
+    "clothing_store",
+    "store",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Évreux",
+  "ville_slug": "evreux",
+  "adresse": {
+    "rue": "26 Rue d'Avrilly",
+    "code_postal": "27000",
+    "departement": "27",
+    "region": "Normandie",
+    "pays": "France",
+    "complete": "26 Rue d'Avrilly, 27000 Évreux"
+  },
+  "telephone": "02 32 23 47 20",
+  "geo": {
+    "latitude": 48.9968,
+    "longitude": 1.152039
+  },
+  "note": 4.5,
+  "avis": 46,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "13:00",
+          "15:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "13:00",
+          "15:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "13:00",
+          "15:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "13:00",
+          "15:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "13:00",
+          "15:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=14282610995438173150&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-16T01:04:36.496Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-16"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-16",
+    "publication": "2026-12-16",
+    "maj": "2026-12-16"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-16",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Bon accueil, livraison aisée et personnel saimpa",
+        "langue": "fr",
+        "date": "2026-10-16",
+        "auteur": "Eric Mergirie",
+        "auteur_lien": "https://www.google.com/maps/contrib/107267773967695735539/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2taa1VqSmhVV3RUU2pKMlZqQnFSSFZUVEVkekxYYxAB!2m1!1s0x47e1472211cd6d61:0xc6360707202e3bde"
+      },
+      {
+        "note": 5,
+        "texte": "Ambiance génial 👍🏼\n\nEntreprise au top",
+        "langue": "fr",
+        "date": "2026-07-23",
+        "auteur": "Cheyenne Lecalier",
+        "auteur_lien": "https://www.google.com/maps/contrib/106957296984002750784/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tGd2RYZHhMWGRyTm5wMVV6QlZRbEZMVUhObFMzYxAB!2m1!1s0x47e1472211cd6d61:0xc6360707202e3bde"
+      },
+      {
+        "note": 5,
+        "texte": "Entreprise propre et dynamique, une bonne ambiance.\nBravo au responsable les Chef",
+        "langue": "fr",
+        "date": "2025-07-27",
+        "auteur": "tayeb guessaa",
+        "auteur_lien": "https://www.google.com/maps/contrib/104190362993136925016/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21SSVNFVkhMWHA1VDJreGVGUlNUVmd0YzJWcmNVRRAB!2m1!1s0x47e1472211cd6d61:0xc6360707202e3bde"
+      },
+      {
+        "note": 5,
+        "texte": "Une équipe très professionnelle, rapide et chaleureuse. J’adore aller charger chez ce client .",
+        "langue": "fr",
+        "date": "2024-08-03",
+        "auteur": "Alexia M",
+        "auteur_lien": "https://www.google.com/maps/contrib/112667502400125402695/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURiMHZiYmVREAE!2m1!1s0x47e1472211cd6d61:0xc6360707202e3bde"
+      },
+      {
+        "note": 5,
+        "texte": "Équipe au top très efficace est rapide très professionnel si ça pouvais ce passer comme ça chez toi les clients le transport serai mieux",
+        "langue": "fr",
+        "date": "2024-08-01",
+        "auteur": "Jonathan Govain",
+        "auteur_lien": "https://www.google.com/maps/contrib/111856346020578657876/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURiOEo3QUlnEAE!2m1!1s0x47e1472211cd6d61:0xc6360707202e3bde"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-16",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "FSN (Fressinat) — Mode et équipement de la maison à Évreux",
+    "meta_titre": "FSN (Fressinat) à Évreux : horaires, avis, téléphone",
+    "meta_description": "FSN (Fressinat), mode et équipement de la maison à Évreux : horaires d'ouverture, note Google 4,5/5 (46 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente FSN (Fressinat), une mode et équipement de la maison au 26 Rue d'Avrilly, à Évreux. Fermé le samedi et le dimanche au relevé du 16 décembre 2026. Téléphone : 02 32 23 47 20. Note Google : 4,5 sur 5 pour 46 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "FSN (Fressinat) en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Magasin de vêtements », dans notre rubrique Mode et équipement de la maison.",
+          "D'après le relevé du 16 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de FSN (Fressinat)",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 16 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 26 Rue d'Avrilly, 27000 Évreux.",
+          "Coordonnées GPS : 48.99680, 1.15204. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter FSN (Fressinat)",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 32 23 47 20, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de FSN (Fressinat)",
+        "paragraphes": [
+          "Note de 4,5 sur 5 pour 46 avis Google au relevé du 16 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de FSN (Fressinat) ?",
+        "r": "Au relevé du 16 décembre 2026, FSN (Fressinat) était fermé le samedi et le dimanche. Dans le détail — lundi : de 8 h à 12 h et de 13 h à 15 h 30 ; mardi : de 8 h à 12 h et de 13 h à 15 h 30 ; mercredi : de 8 h à 12 h et de 13 h à 15 h 30 ; jeudi : de 8 h à 12 h et de 13 h à 15 h 30 ; vendredi : de 8 h à 12 h et de 13 h à 15 h 30 ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "FSN (Fressinat) est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 16 décembre 2026, FSN (Fressinat) est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve FSN (Fressinat) ?",
+        "r": "FSN (Fressinat) se trouve 26 Rue d'Avrilly, 27000 Évreux. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter FSN (Fressinat) ?",
+        "r": "Par téléphone au 02 32 23 47 20, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "FSN (Fressinat) est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Parking accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-16"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-16"
+  }
+}

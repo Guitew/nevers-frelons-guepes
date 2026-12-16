@@ -1,0 +1,285 @@
+{
+  "id": "ChIJrca2e6Rv80cRwHUrL3dmuVM",
+  "slug": "carrosserie-chekkaf",
+  "nom": "Carrosserie Chekkaf",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_repair",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Mâcon",
+  "ville_slug": "macon",
+  "adresse": {
+    "rue": "242 Rue des Frères Lumière",
+    "code_postal": "71000",
+    "departement": "71",
+    "region": "Bourgogne-Franche-Comté",
+    "pays": "France",
+    "complete": "242 Rue des Frères Lumière, 71000 Mâcon"
+  },
+  "telephone": "03 85 20 19 42",
+  "geo": {
+    "latitude": 46.2854252,
+    "longitude": 4.8235545
+  },
+  "note": 4.7,
+  "avis": 42,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=6032965837918008768&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-16T01:04:36.496Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-16"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-16",
+    "publication": "2026-12-16",
+    "maj": "2026-12-16"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-16",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Un garage de confiance ou l'on peut poser sont véhicules en toutes confiance devis clair et honnête qualité des prestations vraiment au top je remercie le professionnalisme du carrossier peintre et de son mécano merci de prendre soin de mes véhicules",
+        "langue": "fr",
+        "date": "2026-09-19",
+        "auteur": "Jo Fe",
+        "auteur_lien": "https://www.google.com/maps/contrib/110530418887176374257/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t3dFowZFZjSFIzYlc5RVFVRlRkSEV5ZDAxVVZGRRAB!2m1!1s0x47f36fa47bb6c6ad:0x53b966772f2b75c0"
+      },
+      {
+        "note": 5,
+        "texte": "Très satisfait !\nAccueillant, Réactif, Suivi et travail de qualité 🫡👍\nJe recommande .",
+        "langue": "fr",
+        "date": "2026-07-21",
+        "auteur": "Amine RAHMOUN",
+        "auteur_lien": "https://www.google.com/maps/contrib/101732884204471990313/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT20xYVMxWllSRFF5YTNwMWNXUklWekpLUjNwSVQzYxAB!2m1!1s0x47f36fa47bb6c6ad:0x53b966772f2b75c0"
+      },
+      {
+        "note": 5,
+        "texte": "Je suis extrêmement satisfait de son travail, devis largement inférieur à la concurrence et travail très propre.\nEntreprise familiale digne de confiance\n\nLe propriétaire du Ford Kuga",
+        "langue": "fr",
+        "date": "2025-10-02",
+        "auteur": "recup disque",
+        "auteur_lien": "https://www.google.com/maps/contrib/108232389859950117810/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xGTlFUSjBhR3c0V1hWbVVVSkpXSFJhWW1SMk4zYxAB!2m1!1s0x47f36fa47bb6c6ad:0x53b966772f2b75c0"
+      },
+      {
+        "note": 5,
+        "texte": "Très content d'avoir confié ma voiture à cette carrosserie, pour l'excellent travail qu'il on fait et ils sont très serviable je vous la recommande",
+        "langue": "fr",
+        "date": "2024-07-24",
+        "auteur": "kirito 1994",
+        "auteur_lien": "https://www.google.com/maps/contrib/114130432306757264210/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNiM0tXaDR3RRAB!2m1!1s0x47f36fa47bb6c6ad:0x53b966772f2b75c0"
+      },
+      {
+        "note": 5,
+        "texte": "Vraiment contente d'avoir confié ma voiture à la carrosserie Chekkaf. Ils sont très accueillants, à l'écoute, sympathiques, et font un excellent travail. Je vous les recommande sans hésitation. On a  envie de cabosser sa voiture à nouveau pour y retourner... ;)",
+        "langue": "fr",
+        "date": "2022-04-28",
+        "auteur": "Gaëlle AC",
+        "auteur_lien": "https://www.google.com/maps/contrib/105368376934331160623/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUMydS1UdGtnRRAB!2m1!1s0x47f36fa47bb6c6ad:0x53b966772f2b75c0"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-16",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Carrosserie Chekkaf — Garage et automobile à Mâcon",
+    "meta_titre": "Carrosserie Chekkaf à Mâcon : horaires, avis, téléphone",
+    "meta_description": "Carrosserie Chekkaf, garage et automobile à Mâcon : horaires d'ouverture, note Google 4,7/5 (42 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Carrosserie Chekkaf, garage et automobile au 242 Rue des Frères Lumière, à Mâcon. Fermé le samedi et le dimanche au relevé du 16 décembre 2026. Téléphone : 03 85 20 19 42. Note Google : 4,7 sur 5 pour 42 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Carrosserie Chekkaf en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 16 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Carrosserie Chekkaf",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 16 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 242 Rue des Frères Lumière, 71000 Mâcon.",
+          "Coordonnées GPS : 46.28543, 4.82355. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Carrosserie Chekkaf",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 85 20 19 42, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Carrosserie Chekkaf",
+        "paragraphes": [
+          "Note de 4,7 sur 5 pour 42 avis Google au relevé du 16 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Carrosserie Chekkaf ?",
+        "r": "Au relevé du 16 décembre 2026, Carrosserie Chekkaf était fermé le samedi et le dimanche. Dans le détail — lundi : de 8 h à 12 h et de 14 h à 18 h ; mardi : de 8 h à 12 h et de 14 h à 18 h ; mercredi : de 8 h à 12 h et de 14 h à 18 h ; jeudi : de 8 h à 12 h et de 14 h à 18 h ; vendredi : de 8 h à 12 h et de 14 h à 18 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Carrosserie Chekkaf est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 16 décembre 2026, Carrosserie Chekkaf est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Carrosserie Chekkaf ?",
+        "r": "Carrosserie Chekkaf se trouve 242 Rue des Frères Lumière, 71000 Mâcon. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Carrosserie Chekkaf ?",
+        "r": "Par téléphone au 03 85 20 19 42, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Carrosserie Chekkaf est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-16"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-16"
+  }
+}

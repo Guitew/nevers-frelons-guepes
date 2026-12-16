@@ -1,0 +1,239 @@
+{
+  "id": "ChIJdzIGHiKZ7kcRBS1pQ792hWo",
+  "slug": "intermarche-station-service-saint-julien-les-villas",
+  "nom": "Intermarché Station Service - Saint-Julien-les-Villas",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Station-service",
+  "type_principal": "gas_station",
+  "types": [
+    "gas_station",
+    "car_wash",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Saint-Julien-les-Villas",
+  "ville_slug": "saint-julien-les-villas",
+  "adresse": {
+    "rue": "134 Avenue Michel Baroin",
+    "code_postal": "10800",
+    "departement": "10",
+    "region": "Grand Est",
+    "pays": "France",
+    "complete": "134 Av. Michel Baroin, 10800 Saint-Julien-les-Villas"
+  },
+  "telephone": "03 25 71 50 00",
+  "geo": {
+    "latitude": 48.281137699999995,
+    "longitude": 4.0951072
+  },
+  "note": 4,
+  "avis": 134,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 2,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 3,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 4,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "00:00",
+          "23:59"
+        ]
+      ]
+    }
+  ],
+  "attributs": [],
+  "lien_google": "https://maps.google.com/?cid=7675671703764675845&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-16T01:04:36.496Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-16"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-16",
+    "publication": "2026-12-16",
+    "maj": "2026-12-16"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-16",
+    "liste": [
+      {
+        "note": 1,
+        "texte": "Ce serait peut-être bien d'entretenir vos pompes non?\n5 litres de gasoil par terre car la pompe ne s'arrête pas !\nJ'aimerai le remboursement du préjudice!\nDe plus je me suis bloquée le dos en glissant sur le gasoil !",
+        "langue": "fr",
+        "date": "2026-12-04",
+        "auteur": "Margaux T-M",
+        "auteur_lien": "https://www.google.com/maps/contrib/103235871188397369017/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21vMGNrRkJUVVZUYkRGSlV6QmlRVkpXVlRkNVdrRRAB!2m1!1s0x47ee99221e063277:0x6a8576bf43692d05"
+      },
+      {
+        "note": 5,
+        "texte": "Très bien carburants sur place prix corrects",
+        "langue": "fr",
+        "date": "2026-04-26",
+        "auteur": "Pascal Oudin",
+        "auteur_lien": "https://www.google.com/maps/contrib/117000370307121704180/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xWUVluWXRTM2xOVmtSa1NESktaelpVYkUxcVZYYxAB!2m1!1s0x47ee99221e063277:0x6a8576bf43692d05"
+      },
+      {
+        "note": 5,
+        "texte": "Très bonne accueil et le bar très bon patron tout les deux félicitations pour tout se que vous faites.... Hervé le boucher",
+        "langue": "fr",
+        "date": "2025-12-03",
+        "auteur": "Hervé PAULUS",
+        "auteur_lien": "https://www.google.com/maps/contrib/106858634389171076811/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21obU9GZFhiMVJ6WTJGS1VucHRkME14TFhZelQwRRAB!2m1!1s0x47ee99221e063277:0x6a8576bf43692d05"
+      },
+      {
+        "note": 2,
+        "texte": "Un peu déçu, ma tante a perdu (ou s'est fait voler son sac à main dans le magasin) et à part une jeune femme qui mettait des articles en rayon, je n'ai pas senti le personnel ou la sécurité investi dans la recherche, je pensais qu'ils auraient pu au moins regarder sur les caméras de surveillance...",
+        "langue": "fr",
+        "date": "2025-05-12",
+        "auteur": "Fred Perso",
+        "auteur_lien": "https://www.google.com/maps/contrib/109516595369624101669/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VKZXhoSk9QNFpyNVhREAE!2m1!1s0x47ee99221e063277:0x6a8576bf43692d05"
+      },
+      {
+        "note": 5,
+        "texte": "Venu pour effectuer le lavage de mon véhicule, la station de lavage est très bien équipée, les tarifs sont raisonnables, et la piste est très propre,\nJe recommande cet endroit,",
+        "langue": "fr",
+        "date": "2022-03-22",
+        "auteur": "Thierry Thiriot",
+        "auteur_lien": "https://www.google.com/maps/contrib/104026746464311959202/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURXcHNTOWRREAE!2m1!1s0x47ee99221e063277:0x6a8576bf43692d05"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-16",
+    "options": {
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Intermarché Station Service - Saint-Julien-les-Villas — Garage et automobile à Saint-Julien-les-Villas",
+    "meta_titre": "Intermarché Station Service - Saint-Julien-les-Villas à…",
+    "meta_description": "Intermarché Station Service - Saint-Julien-les-Villas, garage et automobile à Saint-Julien-les-Villas : horaires d'ouverture, téléphone, adresse et…",
+    "chapo": "Intermarché Station Service - Saint-Julien-les-Villas est un garage et automobile au 134 Avenue Michel Baroin, à Saint-Julien-les-Villas. Ouvert le dimanche au relevé du 16 décembre 2026. Téléphone : 03 25 71 50 00. Note Google : 4 sur 5 pour 134 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Intermarché Station Service - Saint-Julien-les-Villas en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Station-service », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 16 décembre 2026, l'établissement est ouvert le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Intermarché Station Service - Saint-Julien-les-Villas",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 16 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 134 Avenue Michel Baroin, 10800 Saint-Julien-les-Villas.",
+          "Coordonnées GPS : 48.28114, 4.09511. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Intermarché Station Service - Saint-Julien-les-Villas",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 25 71 50 00, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Intermarché Station Service - Saint-Julien-les-Villas",
+        "paragraphes": [
+          "Note de 4 sur 5 pour 134 avis Google au relevé du 16 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Intermarché Station Service - Saint-Julien-les-Villas ?",
+        "r": "Au relevé du 16 décembre 2026, Intermarché Station Service - Saint-Julien-les-Villas était ouvert le dimanche. Dans le détail — lundi : fermé ; mardi : fermé ; mercredi : fermé ; jeudi : fermé ; vendredi : fermé ; samedi : fermé ; dimanche : de 0 h à 23 h 59. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Intermarché Station Service - Saint-Julien-les-Villas est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Intermarché Station Service - Saint-Julien-les-Villas est ouvert de 0 h à 23 h 59 (horaires relevés le 16 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Intermarché Station Service - Saint-Julien-les-Villas ?",
+        "r": "Intermarché Station Service - Saint-Julien-les-Villas se trouve 134 Av. Michel Baroin, 10800 Saint-Julien-les-Villas. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Intermarché Station Service - Saint-Julien-les-Villas ?",
+        "r": "Par téléphone au 03 25 71 50 00, ou directement sur place aux heures d'ouverture."
+      }
+    ],
+    "genere_le": "2026-12-16"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-16"
+  }
+}
