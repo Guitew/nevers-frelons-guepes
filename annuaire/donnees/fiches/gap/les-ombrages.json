@@ -1,0 +1,302 @@
+{
+  "id": "ChIJLw3UhlpAyxIRx4hxg-qdDw4",
+  "slug": "les-ombrages",
+  "nom": "LES OMBRAGES",
+  "categorie": "cafes-bars",
+  "categorie_gmb": "Bar",
+  "type_principal": "bar",
+  "types": [
+    "cafe",
+    "bar",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Gap",
+  "ville_slug": "gap",
+  "adresse": {
+    "rue": "82 Avenue d'Embrun",
+    "code_postal": "05000",
+    "departement": "05",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "pays": "France",
+    "complete": "82 Av. d'Embrun, 05000 Gap"
+  },
+  "telephone": "09 63 23 44 52",
+  "geo": {
+    "latitude": 44.567930499999996,
+    "longitude": 6.099016
+  },
+  "note": 4.4,
+  "avis": 262,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=1013202071734814919&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-17T11:37:42.229Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-17"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-17",
+    "publication": "2026-12-17",
+    "maj": "2026-12-17"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-17",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Super établissement,  personnel et patrons adorables, une terrasse accueillante, de plus un très bon café et qui plus est à 1.00€ !",
+        "langue": "fr",
+        "date": "2026-10-17",
+        "auteur": "Yann Lebrun",
+        "auteur_lien": "https://www.google.com/maps/contrib/111035778278082107657/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25kNmMyNWFjSGM1Y0c1d1lsUnBSRW81T0hkUWJYYxAB!2m1!1s0x12cb405a86d40d2f:0xe0f9dea837188c7"
+      },
+      {
+        "note": 5,
+        "texte": "Les Ombrages est une véritable pépite au cœur de Gap ! L’ambiance y est à la fois chaleureuse et conviviale, avec un décor soigné qui invite à la détente. Que ce soit pour un apéro entre amis ou un moment plus calme en terrasse, l’endroit est parfait.",
+        "langue": "fr",
+        "date": "2025-03-22",
+        "auteur": "Joël Maltese",
+        "auteur_lien": "https://www.google.com/maps/contrib/101019251001727247554/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTUR3c0plaVJBEAE!2m1!1s0x12cb405a86d40d2f:0xe0f9dea837188c7"
+      },
+      {
+        "note": 5,
+        "texte": "De passage à Gap avec mon amie Marie Justine, j'ai eu le plaisir de découvrir ce manignifique établissement bar tabac PMU. Quel bonheur de déguster une bonne mousse blonde en jouant son tiercé quotidien dans une ambiance feutrée où le son des discussions passionnées se mêle harmonieusement aux cris de joie de  gagnants aux petits chevaux.\n\nLe patron, véritable poète du comptoir, vous sert avec une précision millimétrée, tandis que les habitués vous accueillent avec ce regard bienveillant qui dit : \"Laisse-moi deviner, toi aussi tu vas perdre ton billet de 10 sur un canasson ?\".\n\nBref, un pur moment de bonheur, où l'on vient pour un café et où l'on repart avec des souvenirs (et parfois un découvert).",
+        "langue": "fr",
+        "date": "2025-03-20",
+        "auteur": "Robin Pianelli",
+        "auteur_lien": "https://www.google.com/maps/contrib/117422029943064669081/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTUN3dzRUcjh3RRAB!2m1!1s0x12cb405a86d40d2f:0xe0f9dea837188c7"
+      },
+      {
+        "note": 5,
+        "texte": "Lieu  très agréable et très  propre  patron et personnel accueillants et sympa toujours  un petit  mot gentil  pour  vous  remontez le moral merci !!!",
+        "langue": "fr",
+        "date": "2025-02-23",
+        "auteur": "Brigitte Morales",
+        "auteur_lien": "https://www.google.com/maps/contrib/113667193439433421339/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURiMGJmMTdBRRAB!2m1!1s0x12cb405a86d40d2f:0xe0f9dea837188c7"
+      },
+      {
+        "note": 4,
+        "texte": "Lieu sympa, terrasse extérieure ombragée . Personnel sympathique",
+        "langue": "fr",
+        "date": "2024-08-23",
+        "auteur": "Raphael plissonneau",
+        "auteur_lien": "https://www.google.com/maps/contrib/116940748727371215427/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURPd2MtS3FnRRAB!2m1!1s0x12cb405a86d40d2f:0xe0f9dea837188c7"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-17",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "dineIn": true,
+      "takeout": false,
+      "delivery": false,
+      "reservable": false,
+      "outdoorSeating": true,
+      "servesBeer": true,
+      "servesWine": true,
+      "servesCocktails": true,
+      "goodForChildren": false,
+      "goodForGroups": true,
+      "liveMusic": false,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "LES OMBRAGES — Café ou bar à Gap",
+    "meta_titre": "LES OMBRAGES à Gap : horaires, avis, téléphone",
+    "meta_description": "LES OMBRAGES, café ou bar à Gap : horaires d'ouverture, note Google 4,4/5 (262 avis), téléphone, adresse et itinéraire.",
+    "chapo": "LES OMBRAGES est un café ou bar au 82 Avenue d'Embrun, à Gap. Ouvert tous les jours sauf le dimanche au relevé du 17 décembre 2026. Téléphone : 09 63 23 44 52. Note Google : 4,4 sur 5 pour 262 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "LES OMBRAGES en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Bar », dans notre rubrique Café ou bar.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 17 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de LES OMBRAGES",
+        "paragraphes": [
+          "Proposé : sur place, terrasse, bière, vin, cocktails, adapté aux groupes et toilettes.",
+          "Non proposé selon la fiche Google : à emporter, livraison, réservation possible, adapté aux enfants et musique live.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 17 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 82 Avenue d'Embrun, 05000 Gap.",
+          "Coordonnées GPS : 44.56793, 6.09902. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter LES OMBRAGES",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 09 63 23 44 52, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de LES OMBRAGES",
+        "paragraphes": [
+          "Note de 4,4 sur 5 pour 262 avis Google au relevé du 17 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de LES OMBRAGES ?",
+        "r": "Au relevé du 17 décembre 2026, LES OMBRAGES était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 6 h à 20 h 30 ; mardi : de 6 h à 20 h 30 ; mercredi : de 6 h à 20 h 30 ; jeudi : de 6 h à 20 h 30 ; vendredi : de 6 h à 20 h 30 ; samedi : de 7 h à 20 h 30 ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "LES OMBRAGES est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 17 décembre 2026, LES OMBRAGES est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve LES OMBRAGES ?",
+        "r": "LES OMBRAGES se trouve 82 Av. d'Embrun, 05000 Gap. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter LES OMBRAGES ?",
+        "r": "Par téléphone au 09 63 23 44 52, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez LES OMBRAGES ?",
+        "r": "La fiche Google de LES OMBRAGES indique que la réservation n'est pas proposée."
+      },
+      {
+        "q": "LES OMBRAGES propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 17 décembre 2026) — vente à emporter : non ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de LES OMBRAGES ?",
+        "r": "Google classe LES OMBRAGES au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "LES OMBRAGES est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-17"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-17"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "id": "ChIJobDfqEX0ikcRyIwJRp_MDAc",
+  "slug": "gymnase-faculte-de-medecine",
+  "nom": "Gymnase Faculté de Médecine",
+  "categorie": "loisirs-sport-culture",
+  "categorie_gmb": "Salle de gym",
+  "type_principal": "gym",
+  "types": [
+    "gym",
+    "sports_activity_location",
+    "health",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "La Tronche",
+  "ville_slug": "la-tronche",
+  "adresse": {
+    "rue": "1 Rue Eymard Duvernay",
+    "code_postal": "38700",
+    "departement": "38",
+    "region": "Auvergne-Rhône-Alpes",
+    "pays": "France",
+    "complete": "1 Rue Eymard Duvernay, 38700 La Tronche"
+  },
+  "telephone": "04 76 42 53 26",
+  "geo": {
+    "latitude": 45.2047615,
+    "longitude": 5.7439388
+  },
+  "note": 3.7,
+  "avis": 24,
+  "horaires": null,
+  "attributs": [
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=508005842432920776&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-17T11:37:42.229Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-17"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-17",
+    "publication": "2026-12-17",
+    "maj": "2026-12-17"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-17",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Lieux bien équipé. Parfait salle propre",
+        "langue": "fr",
+        "date": "2026-04-16",
+        "auteur": "La Fourmi",
+        "auteur_lien": "https://www.google.com/maps/contrib/117695146173024186024/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tsb04wRjVWWGN0TVZnM1pHUlFhakpVYURsUk9IYxAB!2m1!1s0x478af445a8dfb0a1:0x70ccc9f46098cc8"
+      },
+      {
+        "note": 4,
+        "texte": "Lieu assez sympa",
+        "langue": "fr",
+        "date": "2023-10-19",
+        "auteur": "Fatima AMADOU",
+        "auteur_lien": "https://www.google.com/maps/contrib/100405264820584659736/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUQ1cU1lTUR3EAE!2m1!1s0x478af445a8dfb0a1:0x70ccc9f46098cc8"
+      },
+      {
+        "note": 5,
+        "texte": "On s'amuse bien dans cette endroit on a découvert et échanger avec des collègues c'est génial pour de nouvelles rencontres amicales et scolaires.",
+        "langue": "fr",
+        "date": "2021-11-16",
+        "auteur": "Adji Assani",
+        "auteur_lien": "https://www.google.com/maps/contrib/109522614081411814316/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURHaU5Mdlh3EAE!2m1!1s0x478af445a8dfb0a1:0x70ccc9f46098cc8"
+      },
+      {
+        "note": 1,
+        "texte": "Claqué au sol ce gymnase, le terrain claqué, les vestiaires claqué, fac de médecine faudrait investir là",
+        "langue": "fr",
+        "date": "2021-10-26",
+        "auteur": "Stéphane Bonifacio",
+        "auteur_lien": "https://www.google.com/maps/contrib/110530767365827344722/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNHdW9DTk93EAE!2m1!1s0x478af445a8dfb0a1:0x70ccc9f46098cc8"
+      },
+      {
+        "note": 3,
+        "texte": "Plutôt vétuste, les toilettes et vestiaires sont vraiment basiques, style années 70-80 près trop rénové... La salle d'expression corporelle est bien grande mais manque vraiment de fenêtres.",
+        "langue": "fr",
+        "date": "2018-03-03",
+        "auteur": "Eleam Tedon",
+        "auteur_lien": "https://www.google.com/maps/contrib/115103185526281940885/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNBa3FUaEdBEAE!2m1!1s0x478af445a8dfb0a1:0x70ccc9f46098cc8"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-17",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Gymnase Faculté de Médecine — Loisirs, sport et culture à La Tronche",
+    "meta_titre": "Gymnase Faculté de Médecine à La Tronche : avis, téléphone",
+    "meta_description": "Gymnase Faculté de Médecine, loisirs, sport et culture à La Tronche : note Google 3,7/5 (24 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Gymnase Faculté de Médecine exerce l'activité de loisirs, sport et culture au 1 Rue Eymard Duvernay, à La Tronche. Téléphone : 04 76 42 53 26. Note Google : 3,7 sur 5 pour 24 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Gymnase Faculté de Médecine en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Salle de gym », dans notre rubrique Loisirs, sport et culture."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Gymnase Faculté de Médecine",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 17 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 1 Rue Eymard Duvernay, 38700 La Tronche.",
+          "Coordonnées GPS : 45.20476, 5.74394. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Gymnase Faculté de Médecine",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 04 76 42 53 26, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Gymnase Faculté de Médecine",
+        "paragraphes": [
+          "Note de 3,7 sur 5 pour 24 avis Google au relevé du 17 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Où se trouve Gymnase Faculté de Médecine ?",
+        "r": "Gymnase Faculté de Médecine se trouve 1 Rue Eymard Duvernay, 38700 La Tronche. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Gymnase Faculté de Médecine ?",
+        "r": "Par téléphone au 04 76 42 53 26, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Gymnase Faculté de Médecine est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Parking accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-17"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-17"
+  }
+}

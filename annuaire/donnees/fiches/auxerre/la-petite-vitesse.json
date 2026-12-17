@@ -1,0 +1,300 @@
+{
+  "id": "ChIJuxyYydJI7kcRNGIxVkZgCKs",
+  "slug": "la-petite-vitesse",
+  "nom": "LA PETITE VITESSE",
+  "categorie": "cafes-bars",
+  "categorie_gmb": "Bar",
+  "type_principal": "bar",
+  "types": [
+    "bar",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Auxerre",
+  "ville_slug": "auxerre",
+  "adresse": {
+    "rue": "44 Avenue de la Puisaye",
+    "code_postal": "89000",
+    "departement": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "pays": "France",
+    "complete": "44 Av. de la Puisaye, 89000 Auxerre"
+  },
+  "telephone": "03 86 51 79 15",
+  "geo": {
+    "latitude": 47.787204499999994,
+    "longitude": 3.5631478
+  },
+  "note": 4.4,
+  "avis": 180,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Places assises accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=12324206235509416500&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-17T11:37:42.229Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-17"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-17",
+    "publication": "2026-12-17",
+    "maj": "2026-12-17"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-17",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Super bar super ambiance super prix tres bonne pizza",
+        "langue": "fr",
+        "date": "2026-10-12",
+        "auteur": "Gabin Dufour",
+        "auteur_lien": "https://www.google.com/maps/contrib/112251063696884156611/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25oaU9YbEljVzEzTldkRmVGaE5kMUpCWnpWc2VYYxAB!2m1!1s0x47ee48d2c9981cbb:0xab08604656316234"
+      },
+      {
+        "note": 5,
+        "texte": "Le bar le plus cool d'Auxerre, un service au top.",
+        "langue": "fr",
+        "date": "2026-10-12",
+        "auteur": "Alain",
+        "auteur_lien": "https://www.google.com/maps/contrib/109876524043143470445/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwalZrcDVRbkEzVUZoTmRqSm1ObTk0Wm10ZmJVRRAB!2m1!1s0x47ee48d2c9981cbb:0xab08604656316234"
+      },
+      {
+        "note": 5,
+        "texte": "Bières 🍻 très fraîches !!\nEt des prix abordables contrairement aux terrasses de la ville\n1/2 pelfort blonde 2,50€ 🤩\nPersonnel très sympathique\nTabac\nEliquides\nFrigo avec boissons fraîches en vente\n10/10",
+        "langue": "fr",
+        "date": "2026-06-27",
+        "auteur": "chaussette",
+        "auteur_lien": "https://www.google.com/maps/contrib/105376427095490928068/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21waWVuWTNOV2hQT0dSalFVUTRYM1ZUUW5FeFpuYxAB!2m1!1s0x47ee48d2c9981cbb:0xab08604656316234"
+      },
+      {
+        "note": 1,
+        "texte": "Je ne recommande absolument pas ce lieux! Les nouvelles gérantes sont peut-être jeunes mais elles proposent un accueil déplorable (blonde à lunette) en se moquant ouvertement des clients (moi) dès le pas de la porte avec les piliers de bars! Je ne reviendrai plus jamais. Être commerçant c'est avant tout savoir accueillir tout les clients malgré leur physique!",
+        "langue": "fr",
+        "date": "2026-03-15",
+        "auteur": "Jennifer Perrin",
+        "auteur_lien": "https://www.google.com/maps/contrib/108619757037899426509/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pjM2IxTkxjVGt0UjNWWWFqQjNibTlMVFhGV2VtYxAB!2m1!1s0x47ee48d2c9981cbb:0xab08604656316234"
+      },
+      {
+        "note": 5,
+        "texte": "Sympathique, drôle, on a limite envie de rester. Je préfère faire un détour et passer par eux, toujours souriant. Au top je vous le conseille.",
+        "langue": "fr",
+        "date": "2024-09-04",
+        "auteur": "Ad Wi",
+        "auteur_lien": "https://www.google.com/maps/contrib/105603957670645438842/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNIbHMySEdBEAE!2m1!1s0x47ee48d2c9981cbb:0xab08604656316234"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-17",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "curbsidePickup": false,
+      "reservable": false,
+      "servesBeer": true,
+      "servesWine": true,
+      "servesCocktails": true,
+      "goodForGroups": true,
+      "liveMusic": true,
+      "allowsDogs": true,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "LA PETITE VITESSE — Café ou bar à Auxerre",
+    "meta_titre": "LA PETITE VITESSE à Auxerre : horaires, avis, téléphone",
+    "meta_description": "LA PETITE VITESSE, café ou bar à Auxerre : horaires d'ouverture, note Google 4,4/5 (180 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente LA PETITE VITESSE, un café ou bar au 44 Avenue de la Puisaye, à Auxerre. Ouvert tous les jours sauf le dimanche au relevé du 17 décembre 2026. Téléphone : 03 86 51 79 15. Note Google : 4,4 sur 5 pour 180 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "LA PETITE VITESSE en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Bar », dans notre rubrique Café ou bar.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 17 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de LA PETITE VITESSE",
+        "paragraphes": [
+          "Proposé : sur place, à emporter, bière, vin, cocktails, adapté aux groupes, musique live, chiens acceptés et toilettes.",
+          "Non proposé selon la fiche Google : livraison, retrait en voiture et réservation possible.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 17 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 44 Avenue de la Puisaye, 89000 Auxerre.",
+          "Coordonnées GPS : 47.78720, 3.56315. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter LA PETITE VITESSE",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 86 51 79 15, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de LA PETITE VITESSE",
+        "paragraphes": [
+          "Note de 4,4 sur 5 pour 180 avis Google au relevé du 17 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de LA PETITE VITESSE ?",
+        "r": "Au relevé du 17 décembre 2026, LA PETITE VITESSE était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 6 h 30 à 20 h ; mardi : de 6 h 30 à 20 h ; mercredi : de 6 h 30 à 20 h ; jeudi : de 6 h 30 à 20 h ; vendredi : de 6 h 30 à 20 h ; samedi : de 8 h à 19 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "LA PETITE VITESSE est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 17 décembre 2026, LA PETITE VITESSE est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve LA PETITE VITESSE ?",
+        "r": "LA PETITE VITESSE se trouve 44 Av. de la Puisaye, 89000 Auxerre. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter LA PETITE VITESSE ?",
+        "r": "Par téléphone au 03 86 51 79 15, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez LA PETITE VITESSE ?",
+        "r": "La fiche Google de LA PETITE VITESSE indique que la réservation n'est pas proposée."
+      },
+      {
+        "q": "LA PETITE VITESSE propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 17 décembre 2026) — vente à emporter : oui ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de LA PETITE VITESSE ?",
+        "r": "Google classe LA PETITE VITESSE au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "LA PETITE VITESSE est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-17"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-17"
+  }
+}

@@ -1,5 +1,151 @@
 [
   {
+    "date": "2026-12-17T11:38:32.865Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJD-1QNxUsrhIRycDAktjTyOM",
+    "nom": "Épicerie Trivalle Alimentation",
+    "url": "/commerces-alimentation/carcassonne/epicerie-trivalle-alimentation/"
+  },
+  {
+    "date": "2026-12-17T11:38:32.814Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJgwWXBAoO6kcRVp2pQVRiQyk",
+    "nom": "Drinks Carolo Boissons",
+    "url": "/commerces-alimentation/charleville-mezieres/drinks-carolo-boissons/"
+  },
+  {
+    "date": "2026-12-17T11:38:32.770Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJz5Z0LJpjjUcR18S8xFMo-eg",
+    "nom": "Clinique Vétérinaire Docteur Carlat",
+    "url": "/veterinaires-animaux/besancon/clinique-veterinaire-docteur-carlat/"
+  },
+  {
+    "date": "2026-12-17T11:38:32.722Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJaSbUT806tRIRLnlkImY0sE4",
+    "nom": "Autoprimo - Garage SANIAL",
+    "url": "/garages-automobile/veyras/autoprimo-garage-sanial/"
+  },
+  {
+    "date": "2026-12-17T11:38:32.668Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJ0RhrYaJv5kcRCklXQPhqMS8",
+    "nom": "💊 PHARMACIE DE LA PORTE D'ASNIÈRES 7J/7 | 96 Boulevard Berthier Paris 17ème",
+    "url": "/pharmacies-opticiens/paris/pharmacie-de-la-porte-d-asnieres-7j-7-96-boulevard-berthier-paris-17eme/"
+  },
+  {
+    "date": "2026-12-17T11:38:31.814Z",
+    "type": "retrait-410",
+    "id": "ChIJYwgluHQsrhIRUWITnI04k-0",
+    "nom": "Boulangerie l'Ancestrale",
+    "url": "/boulangeries-patisseries/carcassonne/boulangerie-l-ancestrale/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-17T11:38:31.817Z",
+    "type": "retrait-410",
+    "id": "ChIJk6UrMVBP7kcRrErw-H15tbY",
+    "nom": "Boulangerie Rive Droite",
+    "url": "/boulangeries-patisseries/auxerre/boulangerie-rive-droite/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-17T11:37:42.364Z",
+    "type": "backlink-absent",
+    "id": "ChIJobDfqEX0ikcRyIwJRp_MDAc",
+    "nom": "Gymnase Faculté de Médecine",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-17T11:37:42.419Z",
+    "type": "backlink-absent",
+    "id": "ChIJywt9gn4t_kcRRDj6mCb2kCc",
+    "nom": "Gymnase Pierre de Coubertin",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-17T11:37:42.478Z",
+    "type": "backlink-absent",
+    "id": "ChIJC-ZNEmrfDkgR7QAtLVaTDrM",
+    "nom": "Kiabi",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-17T11:37:42.557Z",
+    "type": "backlink-absent",
+    "id": "ChIJuxyYydJI7kcRNGIxVkZgCKs",
+    "nom": "LA PETITE VITESSE",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-17T11:37:42.610Z",
+    "type": "backlink-absent",
+    "id": "ChIJLw3UhlpAyxIRx4hxg-qdDw4",
+    "nom": "LES OMBRAGES",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-17T11:37:43.786Z",
+    "type": "backlink-present",
+    "id": "ChIJsaKAv_V9shIRirGcuPhM--k",
+    "nom": "Aire camping car Rodez",
+    "url": "https://andpro.fr/vitrine-locale/hebergement/rodez/aire-camping-car-rodez/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-17T11:37:41.686Z",
+    "type": "publication",
+    "id": "ChIJywt9gn4t_kcRRDj6mCb2kCc",
+    "nom": "Gymnase Pierre de Coubertin",
+    "url": "/loisirs-sport-culture/angouleme/gymnase-pierre-de-coubertin/",
+    "categorie": "loisirs-sport-culture",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-17T11:37:41.781Z",
+    "type": "publication",
+    "id": "ChIJobDfqEX0ikcRyIwJRp_MDAc",
+    "nom": "Gymnase Faculté de Médecine",
+    "url": "/loisirs-sport-culture/la-tronche/gymnase-faculte-de-medecine/",
+    "categorie": "loisirs-sport-culture",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-17T11:37:41.890Z",
+    "type": "publication",
+    "id": "ChIJuxyYydJI7kcRNGIxVkZgCKs",
+    "nom": "LA PETITE VITESSE",
+    "url": "/cafes-bars/auxerre/la-petite-vitesse/",
+    "categorie": "cafes-bars",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-17T11:37:42.002Z",
+    "type": "publication",
+    "id": "ChIJLw3UhlpAyxIRx4hxg-qdDw4",
+    "nom": "LES OMBRAGES",
+    "url": "/cafes-bars/gap/les-ombrages/",
+    "categorie": "cafes-bars",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-17T11:37:42.097Z",
+    "type": "publication",
+    "id": "ChIJC-ZNEmrfDkgR7QAtLVaTDrM",
+    "nom": "Kiabi",
+    "url": "/mode-equipement-maison/chantepie/kiabi/",
+    "categorie": "mode-equipement-maison",
+    "source": "google-places"
+  },
+  {
     "date": "2026-12-16T15:55:42.740Z",
     "type": "backlink-absent",
     "id": "ChIJ0RhrYaJv5kcRCklXQPhqMS8",
