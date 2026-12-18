@@ -1,0 +1,288 @@
+{
+  "id": "ChIJL0Tl-6rx5UcRyNw7hEpf478",
+  "slug": "boulangerie-mabrouk",
+  "nom": "BOULANGERIE MABROUK",
+  "categorie": "boulangeries-patisseries",
+  "categorie_gmb": "Boulangerie",
+  "type_principal": "bakery",
+  "types": [
+    "bakery",
+    "food_store",
+    "food",
+    "point_of_interest",
+    "store",
+    "establishment"
+  ],
+  "ville": "Vaux-le-Pénil",
+  "ville_slug": "vaux-le-penil",
+  "adresse": {
+    "rue": "59 Rue Germain Siraudin",
+    "code_postal": "77000",
+    "departement": "77",
+    "region": "Île-de-France",
+    "pays": "France",
+    "complete": "59 Rue Germain Siraudin, 77000 Vaux-le-Pénil"
+  },
+  "telephone": "09 80 44 44 94",
+  "geo": {
+    "latitude": 48.5262363,
+    "longitude": 2.6830347999999997
+  },
+  "note": 4.3,
+  "avis": 146,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=13827000054608288968&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-18T11:13:43.020Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-18"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-18",
+    "publication": "2026-12-18",
+    "maj": "2026-12-18"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-18",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "J'aime aller là bas, la baguette est très bonne, la tradition aussi les desserts succulents !\nL'accueil de la boulangère est parfait, elle est souriante et aimable c'est un plaisir de voir qu'il y a des gens encore commerçants !",
+        "langue": "fr",
+        "date": "2026-11-18",
+        "auteur": "Virginie Faynyx",
+        "auteur_lien": "https://www.google.com/maps/contrib/109159817922188068074/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21STVRVSnVhV0pMY2s1RFZIZFhXREYwVkdwS2JuYxAB!2m1!1s0x47e5f1aafbe5442f:0xbfe35f4a843bdcc8"
+      },
+      {
+        "note": 5,
+        "texte": "Très bonne boulangerie. Les pâtisseries sont délicieuses et les pains sont également très bons. L'accueil est chaleureux et la boulangerie est propre et bien agencé.",
+        "langue": "fr",
+        "date": "2026-08-18",
+        "auteur": "Sophie",
+        "auteur_lien": "https://www.google.com/maps/contrib/109551332167276206650/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25Sd2JHUklNSE4zTm1GT1JqbHJYM1pwVTFScVZFRRAB!2m1!1s0x47e5f1aafbe5442f:0xbfe35f4a843bdcc8"
+      },
+      {
+        "note": 1,
+        "texte": "Je viens pour acheter des chouquette et elle m’en propose 10 . J’accepte et paye 2€ .\nRésultat les chouquettes sont rassis et toutes secs en plus je me rends compte qu’elle m’en donner que 8!!",
+        "langue": "fr",
+        "date": "2026-07-10",
+        "auteur": "Samba",
+        "auteur_lien": "https://www.google.com/maps/contrib/106226514198883891758/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25SVVdrSjFibU5sWjIwMGFqWmpWRzkyUXpWalgyYxAB!2m1!1s0x47e5f1aafbe5442f:0xbfe35f4a843bdcc8"
+      },
+      {
+        "note": 1,
+        "texte": "Très déçue par la boulangerie qui vient d’ouvrir à côté de carrefour Market (dont vous êtes propriétaire).\nLa personne qui sert le pain a bien un gant alimentaire, mais tout se gâte lorsque l’on voit qu’elle rend la monnaie avec le gant en question. Il n’y a pas plus sale que les pièces et les billets. Franchement c’est vraiment une faute d’hygiène notoire.  Il serait juste simple de servir avec une pince (ça se fait partout).\nSincèrement quand je vois ça je me demande comment le reste de l’hygiène est respecté.",
+        "langue": "fr",
+        "date": "2026-05-23",
+        "auteur": "VALENTIN SYLVIE",
+        "auteur_lien": "https://www.google.com/maps/contrib/104290212805799682335/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xSVWRXc3hiRlZXZHpCNlNrTnpaRkV5TjBoNGQyYxAB!2m1!1s0x47e5f1aafbe5442f:0xbfe35f4a843bdcc8"
+      },
+      {
+        "note": 1,
+        "texte": "Alors je vais pour prendre un Paris Brest\nUne tarte au citron et une tarte framboise chantilly\nJe regarde un trompe l’œil je lui demande c’est quoi comme crème elle me parle de crème blanche …. Je suis du métier j’ai mes diplômes ça n’existe pas\nMon Paris Brest c’est de la crème au beurre\nSacrilège !!!!!\nDans ces cas là n’appeler pas ça un Paris Brest car les amateurs comme moi de Paris Brest ne veulent pas acheter de la la pâte à choux avec de la crème au beurre ….\nMême la chantilly à une texture solide ….\nMais le Paris Brest et la crème au beurre\nJe n’aurais jamais acheter\nC’est la dernière fois que j’achète chez eux\nNe mettez pas l’appellation Paris Brest si s’en ai pas une !!!\nPs: j’ai mon bel pâtissier chocolatier confiseur j’ai fais une école hôtelliere\nJe suis fort déçu",
+        "langue": "fr",
+        "date": "2025-09-14",
+        "auteur": "DAMEO Silversong",
+        "auteur_lien": "https://www.google.com/maps/contrib/108033536468642740561/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5TVFqUnhlV0UyWjJSZlVETnBPRWQ0V0V0Q1JHYxAB!2m1!1s0x47e5f1aafbe5442f:0xbfe35f4a843bdcc8"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-18",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "servesBreakfast": true,
+      "servesCoffee": true,
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "BOULANGERIE MABROUK — Boulangerie-pâtisserie à Vaux-le-Pénil",
+    "meta_titre": "BOULANGERIE MABROUK à Vaux-le-Pénil : horaires, avis",
+    "meta_description": "BOULANGERIE MABROUK, boulangerie-pâtisserie à Vaux-le-Pénil : horaires d'ouverture, note Google 4,3/5 (146 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente BOULANGERIE MABROUK, une boulangerie-pâtisserie au 59 Rue Germain Siraudin, à Vaux-le-Pénil. Ouvert tous les jours sauf le mardi au relevé du 18 décembre 2026. Téléphone : 09 80 44 44 94. Note Google : 4,3 sur 5 pour 146 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "BOULANGERIE MABROUK en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Boulangerie », dans notre rubrique Boulangerie-pâtisserie.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 18 décembre 2026, l'établissement est ouvert tous les jours sauf le mardi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de BOULANGERIE MABROUK",
+        "paragraphes": [
+          "Proposé : sur place, à emporter, petit-déjeuner et café.",
+          "Non proposé selon la fiche Google : livraison et toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 18 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 59 Rue Germain Siraudin, 77000 Vaux-le-Pénil.",
+          "Coordonnées GPS : 48.52624, 2.68303. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter BOULANGERIE MABROUK",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 09 80 44 44 94, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de BOULANGERIE MABROUK",
+        "paragraphes": [
+          "Note de 4,3 sur 5 pour 146 avis Google au relevé du 18 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de BOULANGERIE MABROUK ?",
+        "r": "Au relevé du 18 décembre 2026, BOULANGERIE MABROUK était ouvert tous les jours sauf le mardi. Dans le détail — lundi : de 7 h à 20 h ; mardi : fermé ; mercredi : de 7 h à 22 h ; jeudi : de 7 h à 20 h ; vendredi : de 7 h à 20 h ; samedi : de 7 h à 20 h ; dimanche : de 7 h à 20 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "BOULANGERIE MABROUK est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, BOULANGERIE MABROUK est ouvert de 7 h à 20 h (horaires relevés le 18 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve BOULANGERIE MABROUK ?",
+        "r": "BOULANGERIE MABROUK se trouve 59 Rue Germain Siraudin, 77000 Vaux-le-Pénil. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter BOULANGERIE MABROUK ?",
+        "r": "Par téléphone au 09 80 44 44 94, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "BOULANGERIE MABROUK propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 18 décembre 2026) — vente à emporter : oui ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de BOULANGERIE MABROUK ?",
+        "r": "Google classe BOULANGERIE MABROUK au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "BOULANGERIE MABROUK est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-18"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-18"
+  }
+}

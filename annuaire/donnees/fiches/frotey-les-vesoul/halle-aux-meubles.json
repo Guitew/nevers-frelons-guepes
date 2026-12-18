@@ -118,15 +118,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=1096450211430965755&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/mode-equipement-maison/frotey-les-vesoul/halle-aux-meubles/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-11-29T14:09:57.214Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-18T11:13:43.020Z",
+    "derniere_detection": "2026-12-18T11:13:43.020Z",
+    "derniere_verification": "2026-12-18T11:13:43.020Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/mode-equipement-maison/frotey-les-vesoul/halle-aux-meubles/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -138,7 +138,7 @@
   "dates": {
     "collecte": "2026-11-29",
     "publication": "2026-11-29",
-    "maj": "2026-11-30"
+    "maj": "2026-12-18"
   },
   "source": "google-places",
   "avis_detail": {
@@ -279,13 +279,13 @@
   },
   "statut_google": "OPERATIONAL",
   "audience": {
-    "clics": 16,
-    "impressions": 393,
+    "clics": 17,
+    "impressions": 426,
     "position": 3.2,
     "fenetreJours": 90,
-    "clicsRecents": 16,
+    "clicsRecents": 17,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   }
 }

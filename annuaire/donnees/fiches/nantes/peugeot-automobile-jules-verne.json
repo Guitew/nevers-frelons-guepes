@@ -1,0 +1,268 @@
+{
+  "id": "ChIJU0loQFbuBUgRyTlx980rT5w",
+  "slug": "peugeot-automobile-jules-verne",
+  "nom": "PEUGEOT - AUTOMOBILE JULES VERNE",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Concessionnaire automobile",
+  "type_principal": "car_dealer",
+  "types": [
+    "point_of_interest",
+    "car_dealer",
+    "store",
+    "establishment"
+  ],
+  "ville": "Nantes",
+  "ville_slug": "nantes",
+  "adresse": {
+    "rue": "163 bis Boulevard Jules Verne",
+    "code_postal": "44300",
+    "departement": "44",
+    "region": "Pays de la Loire",
+    "pays": "France",
+    "complete": "163 bis Bd Jules Verne, 44300 Nantes"
+  },
+  "telephone": "02 40 49 01 05",
+  "geo": {
+    "latitude": 47.24395,
+    "longitude": -1.5270299999999999
+  },
+  "note": 4.2,
+  "avis": 276,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=11263269356696582601&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-18T11:13:43.020Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-18"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-18",
+    "publication": "2026-12-18",
+    "maj": "2026-12-18"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-18",
+    "liste": [
+      {
+        "note": 3,
+        "texte": "J’ai déposé mon véhicule chez Peugeot à la suite d’une panne et je l’ai récupéré avec le réservoir de carburant dans le rouge.\nJe comprends parfaitement que des essais routiers soient nécessaires dans le cadre d’un diagnostic ou d’une réparation. Cela ne me pose aucun problème. En revanche, je trouve regrettable de restituer un véhicule à un client avec un niveau de carburant dans le rouge.",
+        "langue": "fr",
+        "date": "2026-12-08",
+        "auteur": "Onanih Kohueinui",
+        "auteur_lien": "https://www.google.com/maps/contrib/104427390334826220055/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KMGJIZDVSRXQzZG5NelpFVlBUSEZuY1ZJd2FGRRAB!2m1!1s0x4805ee5640684953:0x9c4f2bcdf77139c9"
+      },
+      {
+        "note": 5,
+        "texte": "Bonne expérience. Venu pour une vidange pour ma Peugeot à 170 euros. Un devis élevé à >1000€ euros pour d'autres réparations à prévoir, mais le garagiste a été honnête et transparent avec les réparations à faire en priorité et si non m'indiquant les risques potentiels.",
+        "langue": "fr",
+        "date": "2026-11-27",
+        "auteur": "Rudolph R",
+        "auteur_lien": "https://www.google.com/maps/contrib/110923292249695739661/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pOYWQyUlBUVTlvZFRJME5uSlFaVzB5U25aS09FRRAB!2m1!1s0x4805ee5640684953:0x9c4f2bcdf77139c9"
+      },
+      {
+        "note": 5,
+        "texte": "Première visite ( suite à la défaillance de Peugeot Nantes Est ) et vraiment un accueil et une efficacité super.\nUne excellente découverte,  trop tardive puisque j'ai quitté Peugeot sans regrets.",
+        "langue": "fr",
+        "date": "2026-10-20",
+        "auteur": "Laurent PEYGOURDI",
+        "auteur_lien": "https://www.google.com/maps/contrib/106827836038944510293/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xSdlNGTm1OSGRaUTFOcGMyUkRjMnRzYWtadFFVRRAB!2m1!1s0x4805ee5640684953:0x9c4f2bcdf77139c9"
+      },
+      {
+        "note": 3,
+        "texte": "J’ai même mon véhicule pour une distribution et d’autres travaux aucun souci pour l’instant, sauf que le jour que je récupère mon véhicule 23 jours. Après, je prends la route et je m’aperçois qu’ils ont pas resserré le cache moteur en dessous de la voiture, ils ont perdu des vis du coup sur l’autoroute, tout s’est arraché. J’ai marqué de faire un accident obligé d’aller m’arrêter sortie l’autoroute, péage etc. payant bien sûr donc que des galères un peu de sérieux serait pas de vigueur dans ce garage.",
+        "langue": "fr",
+        "date": "2026-09-18",
+        "auteur": "Guillaume Bnn",
+        "auteur_lien": "https://www.google.com/maps/contrib/102463419676717709981/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25kbE1tMUxkVlJwWkRndFJWSlZVbnBtV0ZSa1JFRRAB!2m1!1s0x4805ee5640684953:0x9c4f2bcdf77139c9"
+      },
+      {
+        "note": 5,
+        "texte": "Très bon garage : j' ai du changer en urgence ma courroie de distribution, délai d intervention très rapide, très bonnes expliquations de la panne, l ensemble du personnel est très gentil.\nJ ai donc décider de choisir ce garage pour mon entretien de ma voiture, j ai déjà changer mes pneus prix correct et rdv très rapide.\nJe conseille ce garage.\nMme Suaud",
+        "langue": "fr",
+        "date": "2026-05-22",
+        "auteur": "Cathy Suaud",
+        "auteur_lien": "https://www.google.com/maps/contrib/117715480234551778885/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s0MmIwMXBXVGwzVjJRMVdqQndPRFJUTmkxbU5XYxAB!2m1!1s0x4805ee5640684953:0x9c4f2bcdf77139c9"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-18",
+    "options": {
+      "delivery": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "PEUGEOT - AUTOMOBILE JULES VERNE — Garage et automobile à Nantes",
+    "meta_titre": "PEUGEOT - AUTOMOBILE JULES VERNE à Nantes : horaires, avis",
+    "meta_description": "PEUGEOT - AUTOMOBILE JULES VERNE, garage et automobile à Nantes : horaires d'ouverture, note Google 4,2/5 (276 avis), téléphone, adresse et itinéraire.",
+    "chapo": "PEUGEOT - AUTOMOBILE JULES VERNE est un garage et automobile au 163 bis Boulevard Jules Verne, à Nantes. Fermé le samedi et le dimanche au relevé du 18 décembre 2026. Téléphone : 02 40 49 01 05. Note Google : 4,2 sur 5 pour 276 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "PEUGEOT - AUTOMOBILE JULES VERNE en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Concessionnaire automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 18 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de PEUGEOT - AUTOMOBILE JULES VERNE",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : livraison.",
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 18 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 163 bis Boulevard Jules Verne, 44300 Nantes.",
+          "Coordonnées GPS : 47.24395, -1.52703. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter PEUGEOT - AUTOMOBILE JULES VERNE",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 40 49 01 05, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de PEUGEOT - AUTOMOBILE JULES VERNE",
+        "paragraphes": [
+          "Note de 4,2 sur 5 pour 276 avis Google au relevé du 18 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de PEUGEOT - AUTOMOBILE JULES VERNE ?",
+        "r": "Au relevé du 18 décembre 2026, PEUGEOT - AUTOMOBILE JULES VERNE était fermé le samedi et le dimanche. Dans le détail — lundi : de 7 h 30 à 18 h 30 ; mardi : de 7 h 30 à 18 h 30 ; mercredi : de 7 h 30 à 18 h 30 ; jeudi : de 7 h 30 à 18 h 30 ; vendredi : de 7 h 30 à 18 h 30 ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "PEUGEOT - AUTOMOBILE JULES VERNE est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 18 décembre 2026, PEUGEOT - AUTOMOBILE JULES VERNE est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve PEUGEOT - AUTOMOBILE JULES VERNE ?",
+        "r": "PEUGEOT - AUTOMOBILE JULES VERNE se trouve 163 bis Bd Jules Verne, 44300 Nantes. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter PEUGEOT - AUTOMOBILE JULES VERNE ?",
+        "r": "Par téléphone au 02 40 49 01 05, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "PEUGEOT - AUTOMOBILE JULES VERNE propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 18 décembre 2026) — livraison : non."
+      },
+      {
+        "q": "PEUGEOT - AUTOMOBILE JULES VERNE est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-18"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-18"
+  }
+}
