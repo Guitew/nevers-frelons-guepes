@@ -1,0 +1,301 @@
+{
+  "id": "ChIJRRWxyy_stRIReN_yiCEkN-4",
+  "slug": "ford-avignon-snma",
+  "nom": "Ford Avignon SNMA",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Concessionnaire automobile",
+  "type_principal": "car_dealer",
+  "types": [
+    "auto_parts_store",
+    "car_repair",
+    "car_dealer",
+    "point_of_interest",
+    "store",
+    "service",
+    "establishment"
+  ],
+  "ville": "Avignon",
+  "ville_slug": "avignon",
+  "adresse": {
+    "rue": "380 Chemin de la Croix de Noves",
+    "code_postal": "84000",
+    "departement": "84",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "pays": "France",
+    "complete": "380 Chem. de la Croix de Noves, 84000 Avignon"
+  },
+  "telephone": "04 90 13 82 82",
+  "geo": {
+    "latitude": 43.9258251,
+    "longitude": 4.8425037
+  },
+  "note": 4.5,
+  "avis": 759,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=17165228231196073848&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-19T10:42:20.878Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-19"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-19",
+    "publication": "2026-12-19",
+    "maj": "2026-12-19"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-19",
+    "liste": [
+      {
+        "note": 3,
+        "texte": "Accueil atelier et service commercial agréable, prestation révision à améliorer pas de nettoyage du véhicule et pas de recharge du véhicule hybride qui pourrait se faire pendant le temps de l’intervention\nJ’espère qu’une concession à Montélimar (26200) ouvrira rapidement et prendra en considération mes observations\nCordialement\nRichard Amara",
+        "langue": "fr",
+        "date": "2026-11-13",
+        "auteur": "Richard A",
+        "auteur_lien": "https://www.google.com/maps/contrib/100471022407635836974/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT20xNFJFRnVaV3BrZVhaVFp6aFJVbEl0Unkxd05IYxAB!2m1!1s0x12b5ec2fcbb11545:0xee37242188f2df78"
+      },
+      {
+        "note": 5,
+        "texte": "Je suis client de cette concession depuis des années. Je tiens à rendre un hommage appuyé à leur disponibilité, à leur professionnalisme et à leur efficacité. La relation avec les divers services est particulièrement agréable. Que ce soit avec l'atelier ou avec les commerciaux, on est toujours bien reçu. On sent une équipe investie et volontaire. C'est le résultat d'une direction présente et impliquée. De telles qualités sont suffisamment rares pour qu'on n'hésite pas à les signaler quand on les rencontre. Bravo et merci.",
+        "langue": "fr",
+        "date": "2026-10-13",
+        "auteur": "Didier Bréta",
+        "auteur_lien": "https://www.google.com/maps/contrib/112321321750101004249/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25GMlQzazBTR04yVG1KeVUwcEdTVWh2VnpOYVVGRRAB!2m1!1s0x12b5ec2fcbb11545:0xee37242188f2df78"
+      },
+      {
+        "note": 2,
+        "texte": "Je souligne ici un super parc occasion, dommage que le vendeur m’ait menti ouvertement sur une dispo de voiture en simulant un beug de mail pendant 2 semaines. Pas très honnête ! J’ai finis par acheter ailleurs…",
+        "langue": "fr",
+        "date": "2026-09-21",
+        "auteur": "Kerliboy !!",
+        "auteur_lien": "https://www.google.com/maps/contrib/115837374516567987189/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xsb2RUSlVlVTlKY0VORmMwMDNaMHBSV1dwdWVFRRAB!2m1!1s0x12b5ec2fcbb11545:0xee37242188f2df78"
+      },
+      {
+        "note": 5,
+        "texte": "J’ai acheté deux Ford Ranger chez Ford Avignon SNMA, un premier en 2005 et un second en 2025.\nMa première expérience m’avait laissé un goût assez mitigé, notamment concernant le rapport avec le commercial, le prix du véhicule et le suivi après-vente.\nEn revanche, pour mon achat de 2025, j’ai été agréablement surpris par le sérieux, l’écoute et le professionnalisme de l’équipe. Que ce soit lors de l’achat, du suivi après-vente ou encore lors de la première vidange de mon nouveau Ranger, tout s’est très bien passé.\nUne expérience totalement différente et beaucoup plus satisfaisante cette fois-ci. Je tiens à souligner cette nette amélioration et à remercier toute l’équipe pour son sérieux et son accompagnement. Je recommande Ford Avignon SNMA.",
+        "langue": "fr",
+        "date": "2026-08-08",
+        "auteur": "Pierre BARTOLOTTA",
+        "auteur_lien": "https://www.google.com/maps/contrib/108125091837048703960/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tsMFJWcFNiamR2YVVKclprZEhabXM1WDFOeVMwRRAB!2m1!1s0x12b5ec2fcbb11545:0xee37242188f2df78"
+      },
+      {
+        "note": 5,
+        "texte": "Rdv ultra rapide (c'était une cause exceptionnelle) mais ils ont répondu présent. Un acceuil très agréable et un rendu de service vraiment super. Et la petite vidéo qui de démonstration qui va bien. Pas déçu du tout",
+        "langue": "fr",
+        "date": "2026-07-03",
+        "auteur": "Evelyne Manette",
+        "auteur_lien": "https://www.google.com/maps/contrib/114065426980029870136/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21vemMwOHRORlphZDBZd1UwWmFjMlZRTFRScVIyYxAB!2m1!1s0x12b5ec2fcbb11545:0xee37242188f2df78"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-19",
+    "options": {
+      "delivery": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Ford Avignon SNMA — Garage et automobile à Avignon",
+    "meta_titre": "Ford Avignon SNMA à Avignon : horaires, avis, téléphone",
+    "meta_description": "Ford Avignon SNMA, garage et automobile à Avignon : horaires d'ouverture, note Google 4,5/5 (759 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Ford Avignon SNMA est un garage et automobile au 380 Chemin de la Croix de Noves, à Avignon. Ouvert tous les jours sauf le dimanche au relevé du 19 décembre 2026. Téléphone : 04 90 13 82 82. Note Google : 4,5 sur 5 pour 759 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Ford Avignon SNMA en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Concessionnaire automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 19 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Ford Avignon SNMA",
+        "paragraphes": [
+          "Proposé : livraison.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 19 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 380 Chemin de la Croix de Noves, 84000 Avignon.",
+          "Coordonnées GPS : 43.92583, 4.84250. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Ford Avignon SNMA",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 04 90 13 82 82, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Ford Avignon SNMA",
+        "paragraphes": [
+          "Note de 4,5 sur 5 pour 759 avis Google au relevé du 19 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Ford Avignon SNMA ?",
+        "r": "Au relevé du 19 décembre 2026, Ford Avignon SNMA était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 8 h à 12 h et de 14 h à 19 h ; mardi : de 8 h à 12 h et de 14 h à 19 h ; mercredi : de 8 h à 12 h et de 14 h à 19 h ; jeudi : de 8 h à 12 h et de 14 h à 19 h ; vendredi : de 8 h à 12 h et de 14 h à 19 h ; samedi : de 9 h à 12 h et de 14 h à 18 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Ford Avignon SNMA est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 19 décembre 2026, Ford Avignon SNMA est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Ford Avignon SNMA ?",
+        "r": "Ford Avignon SNMA se trouve 380 Chem. de la Croix de Noves, 84000 Avignon. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Ford Avignon SNMA ?",
+        "r": "Par téléphone au 04 90 13 82 82, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Ford Avignon SNMA propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 19 décembre 2026) — livraison : oui."
+      },
+      {
+        "q": "Ford Avignon SNMA est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-19"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-19"
+  }
+}

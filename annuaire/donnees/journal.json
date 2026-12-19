@@ -1,5 +1,152 @@
 [
   {
+    "date": "2026-12-19T10:43:10.507Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJU0loQFbuBUgRyTlx980rT5w",
+    "nom": "PEUGEOT - AUTOMOBILE JULES VERNE",
+    "url": "/garages-automobile/nantes/peugeot-automobile-jules-verne/"
+  },
+  {
+    "date": "2026-12-19T10:43:10.466Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJL0Tl-6rx5UcRyNw7hEpf478",
+    "nom": "BOULANGERIE MABROUK",
+    "url": "/boulangeries-patisseries/vaux-le-penil/boulangerie-mabrouk/"
+  },
+  {
+    "date": "2026-12-19T10:43:10.425Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJOY-u8tyn5EcR_ccy_lfJXn0",
+    "nom": "PEUGEOT Blois - Les Grands Garages du Loir et Cher",
+    "url": "/garages-automobile/la-chaussee-saint-victor/peugeot-blois-les-grands-garages-du-loir-et-cher/"
+  },
+  {
+    "date": "2026-12-19T10:43:10.373Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJF5nBEbHXjEcRzx20c0rgEOI",
+    "nom": "Bébé 9",
+    "url": "/services-aux-particuliers/montmorot/bebe-9/"
+  },
+  {
+    "date": "2026-12-19T10:43:09.645Z",
+    "type": "retrait-410",
+    "id": "ChIJRRWoYRzh5UcRL8cm3TcnMgE",
+    "nom": "FS AUTO",
+    "url": "/garages-automobile/corbeil-essonnes/fs-auto/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-19T10:43:09.649Z",
+    "type": "retrait-410",
+    "id": "ChIJpxfFWWC8rhIRyCW8WRyUJP4",
+    "nom": "Pharmacie du Pont des Demoiselles",
+    "url": "/pharmacies-opticiens/toulouse/pharmacie-du-pont-des-demoiselles/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-19T10:42:21.061Z",
+    "type": "backlink-absent",
+    "id": "ChIJYZlt82qdqRIRr6pJHLEzQJ4",
+    "nom": "Artisan Boulanger \"La Fontaine Aux Pains\"",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-19T10:42:21.120Z",
+    "type": "backlink-absent",
+    "id": "ChIJRRWxyy_stRIReN_yiCEkN-4",
+    "nom": "Ford Avignon SNMA",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-19T10:42:21.180Z",
+    "type": "backlink-absent",
+    "id": "ChIJHRENRwDVEEgR52GZO6YqH3U",
+    "nom": "La Laverie de Prat Maria",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-19T10:42:21.232Z",
+    "type": "backlink-absent",
+    "id": "ChIJiXFeKvxvsxIR2DnZpLC-7Po",
+    "nom": "Le chastellois",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-19T10:42:21.286Z",
+    "type": "backlink-absent",
+    "id": "ChIJC_YSBACX-kcRnaw7LSN3Zj0",
+    "nom": "Lidl",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-19T10:42:21.575Z",
+    "type": "backlink-present",
+    "id": "ChIJmxD9ays7tRIR0FYwnKQgv-8",
+    "nom": "LA COMBALLE",
+    "url": "https://andpro.fr/vitrine-locale/restaurants/veyras/la-comballe/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-19T10:42:21.747Z",
+    "type": "backlink-present",
+    "id": "ChIJ99kt3-FjjUcRDc7aOoUHUqo",
+    "nom": "Le Palais des pains",
+    "url": "https://andpro.fr/vitrine-locale/boulangeries-patisseries/besancon/le-palais-des-pains/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-19T10:42:20.376Z",
+    "type": "publication",
+    "id": "ChIJiXFeKvxvsxIR2DnZpLC-7Po",
+    "nom": "Le chastellois",
+    "url": "/boulangeries-patisseries/chastel-nouvel/le-chastellois/",
+    "categorie": "boulangeries-patisseries",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-19T10:42:20.460Z",
+    "type": "publication",
+    "id": "ChIJRRWxyy_stRIReN_yiCEkN-4",
+    "nom": "Ford Avignon SNMA",
+    "url": "/garages-automobile/avignon/ford-avignon-snma/",
+    "categorie": "garages-automobile",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-19T10:42:20.563Z",
+    "type": "publication",
+    "id": "ChIJYZlt82qdqRIRr6pJHLEzQJ4",
+    "nom": "Artisan Boulanger \"La Fontaine Aux Pains\"",
+    "url": "/boulangeries-patisseries/pavie/artisan-boulanger-la-fontaine-aux-pains/",
+    "categorie": "boulangeries-patisseries",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-19T10:42:20.668Z",
+    "type": "publication",
+    "id": "ChIJC_YSBACX-kcRnaw7LSN3Zj0",
+    "nom": "Lidl",
+    "url": "/commerces-alimentation/bourges/lidl/",
+    "categorie": "commerces-alimentation",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-19T10:42:20.768Z",
+    "type": "publication",
+    "id": "ChIJHRENRwDVEEgR52GZO6YqH3U",
+    "nom": "La Laverie de Prat Maria",
+    "url": "/nettoyage-hygiene/quimper/la-laverie-de-prat-maria/",
+    "categorie": "nettoyage-hygiene",
+    "source": "google-places"
+  },
+  {
     "date": "2026-12-18T11:14:40.665Z",
     "type": "suggestion-soumise",
     "id": "ChIJrca2e6Rv80cRwHUrL3dmuVM",

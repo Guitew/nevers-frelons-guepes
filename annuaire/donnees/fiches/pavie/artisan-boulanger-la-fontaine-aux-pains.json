@@ -1,0 +1,298 @@
+{
+  "id": "ChIJYZlt82qdqRIRr6pJHLEzQJ4",
+  "slug": "artisan-boulanger-la-fontaine-aux-pains",
+  "nom": "Artisan Boulanger \"La Fontaine Aux Pains\"",
+  "categorie": "boulangeries-patisseries",
+  "categorie_gmb": "Boulangerie",
+  "type_principal": "bakery",
+  "types": [
+    "bakery",
+    "sandwich_shop",
+    "pastry_shop",
+    "dessert_shop",
+    "confectionery",
+    "food_store",
+    "restaurant",
+    "food",
+    "store",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Pavie",
+  "ville_slug": "pavie",
+  "adresse": {
+    "rue": "Route d'Auch",
+    "code_postal": "32550",
+    "departement": "32",
+    "region": "Occitanie",
+    "pays": "France",
+    "complete": "Rte d'Auch, 32550 Pavie"
+  },
+  "telephone": "05 62 05 90 90",
+  "geo": {
+    "latitude": 43.6135652,
+    "longitude": 0.586575
+  },
+  "note": 4.4,
+  "avis": 192,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Places assises accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=11403171092278913711&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-19T10:42:20.878Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-19"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-19",
+    "publication": "2026-12-19",
+    "maj": "2026-12-19"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-19",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "J’ai testé le 3 chocolats c’est une tuerie comme leur flan\nJe recommande🤩🤩🤩",
+        "langue": "fr",
+        "date": "2026-09-25",
+        "auteur": "Francky Deubat",
+        "auteur_lien": "https://www.google.com/maps/contrib/115953478947027567053/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tWbmVVSXdja0V0WWtsRGRWaHFlV2hPZGxoQlNYYxAB!2m1!1s0x12a99d6af36d9961:0x9e4033b11c49aaaf"
+      },
+      {
+        "note": 5,
+        "texte": "Parfait incroyable j’adore, trop bon, et l’accueil et tellement gentille et agréable",
+        "langue": "fr",
+        "date": "2026-09-23",
+        "auteur": "elina viaud",
+        "auteur_lien": "https://www.google.com/maps/contrib/102572997101049163509/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t0b2QyeDFNMk5NVWtzNGIyTlljbXhqYjBaV04yYxAB!2m1!1s0x12a99d6af36d9961:0x9e4033b11c49aaaf"
+      },
+      {
+        "note": 5,
+        "texte": "Accueil chaleureux et personnel très sympathique.\nPaninis copieux et dessert très bon.\nJe recommande vivement.",
+        "langue": "fr",
+        "date": "2026-09-17",
+        "auteur": "Léa Pelissie",
+        "auteur_lien": "https://www.google.com/maps/contrib/118169132247926477571/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GdFkzZENSbWM0VlhkVE5rd3diWFZ5YkdOWlMxRRAB!2m1!1s0x12a99d6af36d9961:0x9e4033b11c49aaaf"
+      },
+      {
+        "note": 1,
+        "texte": "Baguette duo de blé, je dirais même trio avec l'humidité. Il s'agirait peut-être de les laisser reposer avant de les entasser dans les caisses, 1€40 pour une éponge, alors qu'il fait 40 degrés dehors — s'il pleuvait, à la limite.",
+        "langue": "fr",
+        "date": "2026-07-18",
+        "auteur": "Panams Thaï",
+        "auteur_lien": "https://www.google.com/maps/contrib/115912745075802805560/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pOdVQyeEhaek5hU1hwNmJuazJPSFpVUkRRMlpGRRAB!2m1!1s0x12a99d6af36d9961:0x9e4033b11c49aaaf"
+      },
+      {
+        "note": 5,
+        "texte": "Pour le baptême de notre fils, nous avons commandé des choux. Nous avons été reçu par Louis (pâtissier). Très gentil et à l'écoute de nos demandes.\nNous sommes venus le 3 mai et tout était parfait. Nos invités (et nous aussi) sommes unanimes : c'était délicieux !\nEn résumé de bons conseils, des choux excellents, et une idée de montage très sympa.\nJe recommande sans modération !",
+        "langue": "fr",
+        "date": "2025-05-04",
+        "auteur": "Jofraiscomme1gardon",
+        "auteur_lien": "https://www.google.com/maps/contrib/103227222337446352705/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTUNZd2FxSzJ3RRAB!2m1!1s0x12a99d6af36d9961:0x9e4033b11c49aaaf"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-19",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "takeout": true,
+      "delivery": false,
+      "curbsidePickup": false,
+      "servesBreakfast": true,
+      "servesCoffee": true,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Artisan Boulanger \"La Fontaine Aux Pains\" — Boulangerie-pâtisserie à Pavie",
+    "meta_titre": "Artisan Boulanger \"La Fontaine Aux Pains\" à Pavie",
+    "meta_description": "Artisan Boulanger \"La Fontaine Aux Pains\", boulangerie-pâtisserie à Pavie : horaires d'ouverture, téléphone, adresse et itinéraire.",
+    "chapo": "Artisan Boulanger \"La Fontaine Aux Pains\", boulangerie-pâtisserie au Route d'Auch, à Pavie. Ouvert tous les jours sauf le dimanche au relevé du 19 décembre 2026. Téléphone : 05 62 05 90 90. Note Google : 4,4 sur 5 pour 192 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Artisan Boulanger \"La Fontaine Aux Pains\" en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Boulangerie », dans notre rubrique Boulangerie-pâtisserie.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 19 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Artisan Boulanger \"La Fontaine Aux Pains\"",
+        "paragraphes": [
+          "Proposé : à emporter, petit-déjeuner, café et toilettes.",
+          "Non proposé selon la fiche Google : livraison et retrait en voiture.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 19 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au Route d'Auch, 32550 Pavie.",
+          "Coordonnées GPS : 43.61357, 0.58657. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Artisan Boulanger \"La Fontaine Aux Pains\"",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 05 62 05 90 90, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Artisan Boulanger \"La Fontaine Aux Pains\"",
+        "paragraphes": [
+          "Note de 4,4 sur 5 pour 192 avis Google au relevé du 19 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Artisan Boulanger \"La Fontaine Aux Pains\" ?",
+        "r": "Au relevé du 19 décembre 2026, Artisan Boulanger \"La Fontaine Aux Pains\" était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 6 h à 19 h ; mardi : de 6 h à 19 h ; mercredi : de 6 h à 19 h ; jeudi : de 6 h à 19 h ; vendredi : de 6 h à 19 h ; samedi : de 6 h à 19 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Artisan Boulanger \"La Fontaine Aux Pains\" est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 19 décembre 2026, Artisan Boulanger \"La Fontaine Aux Pains\" est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Artisan Boulanger \"La Fontaine Aux Pains\" ?",
+        "r": "Artisan Boulanger \"La Fontaine Aux Pains\" se trouve Rte d'Auch, 32550 Pavie. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Artisan Boulanger \"La Fontaine Aux Pains\" ?",
+        "r": "Par téléphone au 05 62 05 90 90, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Artisan Boulanger \"La Fontaine Aux Pains\" propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 19 décembre 2026) — vente à emporter : oui ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de Artisan Boulanger \"La Fontaine Aux Pains\" ?",
+        "r": "Google classe Artisan Boulanger \"La Fontaine Aux Pains\" au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "Artisan Boulanger \"La Fontaine Aux Pains\" est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-19"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-19"
+  }
+}

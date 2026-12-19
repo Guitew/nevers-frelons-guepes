@@ -29,7 +29,7 @@
     "longitude": 7.748850900000001
   },
   "note": 4.4,
-  "avis": 236,
+  "avis": 237,
   "horaires": [
     {
       "jour": 0,
@@ -109,8 +109,8 @@
   "backlink": {
     "etat": "present",
     "premiere_detection": "2026-11-30T16:49:42.987Z",
-    "derniere_detection": "2026-11-30T16:49:42.987Z",
-    "derniere_verification": "2026-11-30T16:49:42.987Z",
+    "derniere_detection": "2026-12-19T10:42:20.878Z",
+    "derniere_verification": "2026-12-19T10:42:20.878Z",
     "echecs": 0,
     "url_detectee": "https://andpro.fr/vitrine-locale/boulangeries-patisseries/strasbourg/la-gourmande/"
   },
@@ -124,7 +124,7 @@
   "dates": {
     "collecte": "2026-11-09",
     "publication": "2026-11-09",
-    "maj": "2026-11-30"
+    "maj": "2026-12-19"
   },
   "source": "google-places",
   "avis_detail": {
@@ -267,13 +267,13 @@
   "statut_google": "OPERATIONAL",
   "audience": {
     "clics": 44,
-    "impressions": 3194,
-    "position": 3,
+    "impressions": 3296,
+    "position": 2.9,
     "fenetreJours": 90,
-    "clicsRecents": 43,
+    "clicsRecents": 39,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   "indexation": {
     "etat": "indexee",
@@ -282,6 +282,6 @@
     "derniere_exploration": null,
     "canonique_google": null,
     "source": "impressions",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   }
 }

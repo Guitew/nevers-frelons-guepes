@@ -1,0 +1,247 @@
+{
+  "id": "ChIJHRENRwDVEEgR52GZO6YqH3U",
+  "slug": "la-laverie-de-prat-maria",
+  "nom": "La Laverie de Prat Maria",
+  "categorie": "nettoyage-hygiene",
+  "categorie_gmb": "Blanchisserie",
+  "type_principal": "laundry",
+  "types": [
+    "laundry",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Quimper",
+  "ville_slug": "quimper",
+  "adresse": {
+    "rue": "80 Rue de Bénodet",
+    "code_postal": "29000",
+    "departement": "29",
+    "region": "Bretagne",
+    "pays": "France",
+    "complete": "80 Rue de Bénodet, 29000 Quimper"
+  },
+  "telephone": "02 21 10 73 02",
+  "geo": {
+    "latitude": 47.983356099999995,
+    "longitude": -4.1037821
+  },
+  "note": 4.2,
+  "avis": 29,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "22:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [],
+  "lien_google": "https://maps.google.com/?cid=8439511120168444391&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-19T10:42:20.878Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-19"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-19",
+    "publication": "2026-12-19",
+    "maj": "2026-12-19"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-19",
+    "liste": [
+      {
+        "note": 1,
+        "texte": "J'ai pris et payé un café au lait (en grains). Rien de rien, au revoir café. Entre 12h15 et 12h 30. Merci. La dernière fois.",
+        "langue": "fr",
+        "date": "2026-10-24",
+        "auteur": "Gaelle Grenaut",
+        "auteur_lien": "https://www.google.com/maps/contrib/109638117570001867353/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GTFlUbEJMVzUxWTNsb1dreEtjazFCZFY5NU4xRRAB!2m1!1s0x4810d500470d111d:0x751f2aa63b9961e7"
+      },
+      {
+        "note": 5,
+        "texte": "Laverie au top. Mention particulière à la personne qui fait le nettoyage. Je recommande",
+        "langue": "fr",
+        "date": "2026-09-30",
+        "auteur": "Sonia Ra",
+        "auteur_lien": "https://www.google.com/maps/contrib/109973623338869926003/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25Ca1RWVXRWMmgzV1hGdk1sbGljRWN4YkZsSWFYYxAB!2m1!1s0x4810d500470d111d:0x751f2aa63b9961e7"
+      },
+      {
+        "note": 1,
+        "texte": "Belle laverie mais pour une première fois un peu déçue , je n’avais pas remarqué certes mais j’ai laver ma couette et oreillers sans lessive !! Un peu les boules que ce ne soit même pas proposer au paiement plus clairement . 14€ jeter par la fenêtre !",
+        "langue": "fr",
+        "date": "2026-08-16",
+        "auteur": "Alexandra Machado",
+        "auteur_lien": "https://www.google.com/maps/contrib/117558531717767777127/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s1RlNqTXdaVFU0Y2xWcVIwZHBTM0pIWVVGQk5sRRAB!2m1!1s0x4810d500470d111d:0x751f2aa63b9961e7"
+      },
+      {
+        "note": 5,
+        "texte": "Endroit agréable, machine à laver propre et facile d'utilisation.couettes impeccables en sortant ! Je recommande cette laverie",
+        "langue": "fr",
+        "date": "2026-06-28",
+        "auteur": "Danielle CHARROIN",
+        "auteur_lien": "https://www.google.com/maps/contrib/108169776863936737397/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25OM1RWcEpMVk41ZWxGa09XaDNWalp4ZUZkcE5GRRAB!2m1!1s0x4810d500470d111d:0x751f2aa63b9961e7"
+      },
+      {
+        "note": 5,
+        "texte": "Laverie de qualité, propre, et très facile d'utilisation. Peut-être faudrait-il mettre des marches à suivre explicites pour les personnes ne maîtrisant pas le français 👍  ex: des pictogrammes, des instructions en anglais ou en d'autres langues.\nNous avons dû accompagner une personne qui ne comprenait pas l'usage des machines ainsi que celle pour les paiements.\nMerci bien. Brigitte David",
+        "langue": "fr",
+        "date": "2025-12-18",
+        "auteur": "Brigitte David- Le Coq",
+        "auteur_lien": "https://www.google.com/maps/contrib/115373791450002402067/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xsbFdISnZTVVkxTUVaSU9YZFdibGd6WWpGc1ZYYxAB!2m1!1s0x4810d500470d111d:0x751f2aa63b9961e7"
+      }
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "La Laverie de Prat Maria — Nettoyage et hygiène à Quimper",
+    "meta_titre": "La Laverie de Prat Maria à Quimper : horaires, avis",
+    "meta_description": "La Laverie de Prat Maria, nettoyage et hygiène à Quimper : horaires d'ouverture, note Google 4,2/5 (29 avis), téléphone, adresse et itinéraire.",
+    "chapo": "La Laverie de Prat Maria, nettoyage et hygiène au 80 Rue de Bénodet, à Quimper. Ouvert sept jours sur sept au relevé du 19 décembre 2026. Téléphone : 02 21 10 73 02. Note Google : 4,2 sur 5 pour 29 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "La Laverie de Prat Maria en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Blanchisserie », dans notre rubrique Nettoyage et hygiène.",
+          "D'après le relevé du 19 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 80 Rue de Bénodet, 29000 Quimper.",
+          "Coordonnées GPS : 47.98336, -4.10378. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter La Laverie de Prat Maria",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 21 10 73 02, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de La Laverie de Prat Maria",
+        "paragraphes": [
+          "Note de 4,2 sur 5 pour 29 avis Google au relevé du 19 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de La Laverie de Prat Maria ?",
+        "r": "Au relevé du 19 décembre 2026, La Laverie de Prat Maria était ouvert sept jours sur sept. Dans le détail — lundi : de 7 h à 22 h ; mardi : de 7 h à 22 h ; mercredi : de 7 h à 22 h ; jeudi : de 7 h à 22 h ; vendredi : de 7 h à 22 h ; samedi : de 7 h à 22 h ; dimanche : de 7 h à 22 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "La Laverie de Prat Maria est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, La Laverie de Prat Maria est ouvert de 7 h à 22 h (horaires relevés le 19 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve La Laverie de Prat Maria ?",
+        "r": "La Laverie de Prat Maria se trouve 80 Rue de Bénodet, 29000 Quimper. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter La Laverie de Prat Maria ?",
+        "r": "Par téléphone au 02 21 10 73 02, ou directement sur place aux heures d'ouverture."
+      }
+    ],
+    "genere_le": "2026-12-19"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-19"
+  }
+}

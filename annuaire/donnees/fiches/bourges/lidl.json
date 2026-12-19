@@ -1,0 +1,279 @@
+{
+  "id": "ChIJC_YSBACX-kcRnaw7LSN3Zj0",
+  "slug": "lidl",
+  "nom": "Lidl",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Supermarché",
+  "type_principal": "supermarket",
+  "types": [
+    "supermarket",
+    "grocery_store",
+    "food_store",
+    "food",
+    "point_of_interest",
+    "store",
+    "establishment"
+  ],
+  "ville": "Bourges",
+  "ville_slug": "bourges",
+  "adresse": {
+    "rue": "11 Avenue de Robinson",
+    "code_postal": "18000",
+    "departement": "18",
+    "region": "Centre-Val de Loire",
+    "pays": "France",
+    "complete": "11 Av. de Robinson, 18000 Bourges"
+  },
+  "telephone": "",
+  "geo": {
+    "latitude": 47.0665164,
+    "longitude": 2.395782
+  },
+  "note": 3.7,
+  "avis": 50,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:15"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=4424354676904537245&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-19T10:42:20.878Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-19"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-19",
+    "publication": "2026-12-19",
+    "maj": "2026-12-19"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-19",
+    "liste": [
+      {
+        "note": 3,
+        "texte": "Si vous pouviez faire une caisse rapide...\nCar faire la queue juste pour 1 baguette derrière 3 caddies... C'est juste chiant !",
+        "langue": "fr",
+        "date": "2026-08-20",
+        "auteur": "P. Vincent",
+        "auteur_lien": "https://www.google.com/maps/contrib/112466744309853718576/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25OcWFIQmlOV3AxUnpWYVFUUnVWM1Y0WW5kZk9VRRAB!2m1!1s0x47fa97000412f60b:0x3d6677232d3bac9d"
+      },
+      {
+        "note": 1,
+        "texte": "Au Lidl du Valdo nous avons assisté à une scène où une employée (dame blonde à lunettes entre 40 et 50 ans avec une queue de cheval et des cheveux longs bouclés) a mal parlé et ignoré ce qu’une cliente toute calme lui disait. Nous n’avons rien pu entendre de la cliente, mais parler calmement ou sourire n’est pas son fort visiblement. Le fait d’ignorer ce que la dame lui disait en soupirant m’a étonnée. Je n’ose imaginer ce que cette pauvre dame a dû ressentir. J’espère que la cliente se reconnaîtra, et que la responsable changera de ton et de comportement à l’avenir.",
+        "langue": "fr",
+        "date": "2026-08-12",
+        "auteur": "Camille “Coco” Goin",
+        "auteur_lien": "https://www.google.com/maps/contrib/110930643761421892525/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25kVFMwOUJNR1ZxWHpCRGJVUlpOMVZ3VXpCUlZVRRAB!2m1!1s0x47fa97000412f60b:0x3d6677232d3bac9d"
+      },
+      {
+        "note": 5,
+        "texte": "Magasin sympa, nous y sommes allés en famille pour des courses rapides. Le personnel est agréable et on y trouve ce que l’on veut.",
+        "langue": "fr",
+        "date": "2026-08-11",
+        "auteur": "Aly",
+        "auteur_lien": "https://www.google.com/maps/contrib/109603979869052445175/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21sd1dYbzROWEkyWTFWNVpEQTFlRGRzYW1aNlFsRRAB!2m1!1s0x47fa97000412f60b:0x3d6677232d3bac9d"
+      },
+      {
+        "note": 5,
+        "texte": "Magasin propre et accueillant, des employés agréable à l’écoute et la pour vous aider\nLes rayons étaient propres et plein vraiment rien à redire\nPas d attente en caisse, vraiment rien à redire",
+        "langue": "fr",
+        "date": "2026-07-25",
+        "auteur": "Valentin Amelineau",
+        "auteur_lien": "https://www.google.com/maps/contrib/113703482067101420271/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21OMlNGZFhTMnhXT0haaVFrZDVhWEEzYW1sblRWRRAB!2m1!1s0x47fa97000412f60b:0x3d6677232d3bac9d"
+      },
+      {
+        "note": 1,
+        "texte": "Ce jeudi 2 août 2026, il y avait la vente de climatiseur, un homme s'est permis de demandé au livreur , s'il pouvait en avoir un avant les autres, monsieur se connaîtra s'il lis mon commentaire, car il a proféré des menaces lorsque les personnes sont arrivées en disant, qu'il frapperait toute personne qui essaierait, de rentrer avant lui ainsi que de prendre le climatiseur, monsieur a voulu jouer l'agent de sécurité en disant aux gens qu'il fallait se mettre en fil ce qui n'a pas été fait bien sûr car ce n'est pas à lui de faire sa loi, à l'ouverture du magasin un mouvement de foule s'est mise en place personne n'a fait attention aux personnes âgées aux personnes handicapées, je déplore le fait que l'on vende à l'heure actuelle en pénurie totale, à Lidl en physique des climatiseurs, ceci provoque des mouvements de foule et peut-être dangereux, pourquoi n'y a-t-il aucun agent de sécurité, pour contenir le monde, ou bien tout simplement les vendre en ligne, comme ça pas de mouvement de foule ! Mais est-ce trop compliquée pour la filière Lidl qui n'a même pas d'argent de sécurité ! Il y a des menaces et des bagarres un peu partout à cause de cela réfléchissez un petit peu !",
+        "langue": "fr",
+        "date": "2026-07-02",
+        "auteur": "Carolle Zenitude",
+        "auteur_lien": "https://www.google.com/maps/contrib/113803181149512959488/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21aV1NsSlJSSGQwWm5aQlowcGFRbVZZU1RJM2EwRRAB!2m1!1s0x47fa97000412f60b:0x3d6677232d3bac9d"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-19",
+    "options": {
+      "delivery": false,
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Lidl — Commerce d'alimentation à Bourges",
+    "meta_titre": "Lidl à Bourges : horaires, avis",
+    "meta_description": "Lidl, commerce d'alimentation à Bourges : horaires d'ouverture, note Google 3,7/5 (50 avis), adresse et itinéraire.",
+    "chapo": "Lidl est un commerce d'alimentation au 11 Avenue de Robinson, à Bourges. Ouvert sept jours sur sept au relevé du 19 décembre 2026. Note Google : 3,7 sur 5 pour 50 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Lidl en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Supermarché », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 19 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Lidl",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : livraison et toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 19 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 11 Avenue de Robinson, 18000 Bourges.",
+          "Coordonnées GPS : 47.06652, 2.39578. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Lidl",
+        "paragraphes": [
+          "Aucun numéro de téléphone n'est déclaré sur la fiche Google de l'établissement : le contact se fait sur place, aux horaires indiqués."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Lidl",
+        "paragraphes": [
+          "Note de 3,7 sur 5 pour 50 avis Google au relevé du 19 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Lidl ?",
+        "r": "Au relevé du 19 décembre 2026, Lidl était ouvert sept jours sur sept. Dans le détail — lundi : de 8 h 30 à 19 h 30 ; mardi : de 8 h 30 à 19 h 30 ; mercredi : de 8 h 30 à 19 h 30 ; jeudi : de 8 h 30 à 19 h 30 ; vendredi : de 8 h 30 à 19 h 30 ; samedi : de 8 h 30 à 19 h 30 ; dimanche : de 8 h 30 à 12 h 15. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Lidl est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Lidl est ouvert de 8 h 30 à 12 h 15 (horaires relevés le 19 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Lidl ?",
+        "r": "Lidl se trouve 11 Av. de Robinson, 18000 Bourges. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Lidl propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 19 décembre 2026) — livraison : non."
+      },
+      {
+        "q": "Lidl est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-19"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-19"
+  }
+}

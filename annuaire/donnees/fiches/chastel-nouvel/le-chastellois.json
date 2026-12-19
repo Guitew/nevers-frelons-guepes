@@ -1,0 +1,292 @@
+{
+  "id": "ChIJiXFeKvxvsxIR2DnZpLC-7Po",
+  "slug": "le-chastellois",
+  "nom": "Le chastellois",
+  "categorie": "boulangeries-patisseries",
+  "categorie_gmb": "Boulangerie",
+  "type_principal": "bakery",
+  "types": [
+    "bakery",
+    "food_store",
+    "store",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Chastel-Nouvel",
+  "ville_slug": "chastel-nouvel",
+  "adresse": {
+    "rue": "Impasse des Caires",
+    "code_postal": "48000",
+    "departement": "48",
+    "region": "Occitanie",
+    "pays": "France",
+    "complete": "Imp. des Caires, 48000 Chastel-Nouvel"
+  },
+  "telephone": "04 66 31 13 91",
+  "geo": {
+    "latitude": 44.5548888,
+    "longitude": 3.5036722
+  },
+  "note": 4.3,
+  "avis": 97,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "13:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "10:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant",
+    "Places assises accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=18081036269874919896&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-19T10:42:20.878Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-19"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-19",
+    "publication": "2026-12-19",
+    "maj": "2026-12-19"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-19",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Excellente boulangerie 🤙, j’la conseil pour commencer votre p’tite journée. Avec un très bon personnel apprenti.",
+        "langue": "fr",
+        "date": "2026-11-29",
+        "auteur": "Sacha Bury",
+        "auteur_lien": "https://www.google.com/maps/contrib/108321526155543232220/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xWdkxVRnVRelUzZWtwZldFUmZVbm93WVU4eVVXYxAB!2m1!1s0x12b36ffc2a5e7189:0xfaecbeb0a4d939d8"
+      },
+      {
+        "note": 2,
+        "texte": "Cette boulangerie est bonne mais j'ai peur quand je m'y rend de tomber sur la vendeuse qui laisse attendre, ne vous regarde même pas quand vous rentrez, ne dis pas bonjour et qui est vraiment méchante, elle me fait peur. Je demande juste un minimum de politesse et de considération, vous vivez grâce à vos clients. C'est dommage car les autres vendeuses sont adorables. À ma dernière visite je suis tombée sur elle, je n'ai même pas envie de lui parler et de la saluer, je n'ai pas répondu quand elle m'a parlé j'ai juste demander ce que j'avais besoin. Cela a eu l'air de la choquer, elle ne s'est pas gênée pour le faire remarquer bien fort. Madame vous ne m'avez pas salué de nombreuses fois donc je ne le fais plus non plus. Maintenant quand je vois que c'est elle je fais demi tour et je passe mon chemin",
+        "langue": "fr",
+        "date": "2026-10-02",
+        "auteur": "Lucky Elodie",
+        "auteur_lien": "https://www.google.com/maps/contrib/116142485513986164724/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT210dWFrcE9ZMjAzUjJkblVWQllhbWhxYlUxVlYzYxAB!2m1!1s0x12b36ffc2a5e7189:0xfaecbeb0a4d939d8"
+      },
+      {
+        "note": 1,
+        "texte": "Je suis passé ce matin prendre 2 croissants et un café très mal reçu même pas merci ni au-revoir la serveuse ou patronne très désagréable pas de sourires une tête à faire peur elle est pas faite pour ce métier j'ai failli lui dire d'avoir le sourire avec la clientèle",
+        "langue": "fr",
+        "date": "2026-06-23",
+        "auteur": "Jean François Charbonnier",
+        "auteur_lien": "https://www.google.com/maps/contrib/118228532116592797083/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tGb1NuZzVhbloxV1U5RlJETmxUR2R1VHpOTFlVRRAB!2m1!1s0x12b36ffc2a5e7189:0xfaecbeb0a4d939d8"
+      },
+      {
+        "note": 1,
+        "texte": "Arrêt pour manger un sandwich et boire quelques choses la serveuse ou la patronne un peu froide alors ne parlons pas des produits j'avais pris un pan bagnat qui n'es pas un pan bagnat le poulet plus sec tu meurs enfin rien a l'intérieur alors si vous passez par la ne vous arrêtez pas passées votre chemin",
+        "langue": "fr",
+        "date": "2026-05-30",
+        "auteur": "Frederic Voisot",
+        "auteur_lien": "https://www.google.com/maps/contrib/111578916013700830822/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205S1EyWnRSWFpsTWtsemNXOW5hVGxaYm5ndE9XYxAB!2m1!1s0x12b36ffc2a5e7189:0xfaecbeb0a4d939d8"
+      },
+      {
+        "note": 5,
+        "texte": "Enfin une boulangerie où on trouve de vrais pain au chocolats et croissants. On sent le fait maison. Le pain se mange sans faim. Un coin bar est agréable. Les serveuses sont agréables et souriantes. Je recommande vivement.",
+        "langue": "fr",
+        "date": "2025-10-04",
+        "auteur": "Noemie Arnal",
+        "auteur_lien": "https://www.google.com/maps/contrib/117096342523590474543/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25Cb09XNUlSMlpGTUdOcGFWVlNWMkZQT1hONFFtYxAB!2m1!1s0x12b36ffc2a5e7189:0xfaecbeb0a4d939d8"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-19",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "takeout": true,
+      "delivery": false,
+      "servesBreakfast": true,
+      "servesCoffee": true,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Le chastellois — Boulangerie-pâtisserie à Chastel-Nouvel",
+    "meta_titre": "Le chastellois à Chastel-Nouvel : horaires, avis, téléphone",
+    "meta_description": "Le chastellois, boulangerie-pâtisserie à Chastel-Nouvel : horaires d'ouverture, note Google 4,3/5 (97 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Le chastellois exerce l'activité de boulangerie-pâtisserie au Impasse des Caires, à Chastel-Nouvel. Ouvert tous les jours sauf le lundi au relevé du 19 décembre 2026. Téléphone : 04 66 31 13 91. Note Google : 4,3 sur 5 pour 97 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Le chastellois en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Boulangerie », dans notre rubrique Boulangerie-pâtisserie.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 19 décembre 2026, l'établissement est ouvert tous les jours sauf le lundi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Le chastellois",
+        "paragraphes": [
+          "Proposé : à emporter, petit-déjeuner, café et toilettes.",
+          "Non proposé selon la fiche Google : livraison.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 19 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au Impasse des Caires, 48000 Chastel-Nouvel.",
+          "Coordonnées GPS : 44.55489, 3.50367. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Le chastellois",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 04 66 31 13 91, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Le chastellois",
+        "paragraphes": [
+          "Note de 4,3 sur 5 pour 97 avis Google au relevé du 19 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Le chastellois ?",
+        "r": "Au relevé du 19 décembre 2026, Le chastellois était ouvert tous les jours sauf le lundi. Dans le détail — lundi : fermé ; mardi : de 6 h 30 à 20 h ; mercredi : de 6 h 30 à 20 h ; jeudi : de 6 h 30 à 20 h ; vendredi : de 6 h 30 à 19 h ; samedi : de 6 h 30 à 13 h ; dimanche : de 6 h 30 à 10 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Le chastellois est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Le chastellois est ouvert de 6 h 30 à 10 h (horaires relevés le 19 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Le chastellois ?",
+        "r": "Le chastellois se trouve Imp. des Caires, 48000 Chastel-Nouvel. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Le chastellois ?",
+        "r": "Par téléphone au 04 66 31 13 91, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Le chastellois propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 19 décembre 2026) — vente à emporter : oui ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de Le chastellois ?",
+        "r": "Google classe Le chastellois au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "Le chastellois est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-19"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-19"
+  }
+}
