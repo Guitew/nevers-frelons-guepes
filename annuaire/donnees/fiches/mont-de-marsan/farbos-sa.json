@@ -1,0 +1,291 @@
+{
+  "id": "ChIJLV52U27RVQ0Rayk8KYXTeNU",
+  "slug": "farbos-sa",
+  "nom": "Farbos SA",
+  "categorie": "mode-equipement-maison",
+  "categorie_gmb": "Quincaillerie",
+  "type_principal": "hardware_store",
+  "types": [
+    "hardware_store",
+    "building_materials_store",
+    "store",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Mont-de-Marsan",
+  "ville_slug": "mont-de-marsan",
+  "adresse": {
+    "rue": "399 Avenue Pierre Mendès France",
+    "code_postal": "40000",
+    "departement": "40",
+    "region": "Nouvelle-Aquitaine",
+    "pays": "France",
+    "complete": "399 Av. Pierre Mendès France, 40000 Mont-de-Marsan"
+  },
+  "telephone": "05 58 05 44 45",
+  "geo": {
+    "latitude": 43.8930824,
+    "longitude": -0.5136263
+  },
+  "note": 4.4,
+  "avis": 32,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "17:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "17:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "17:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "17:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=15382277096159848811&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-20T10:45:39.847Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-20"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-20",
+    "publication": "2026-12-20",
+    "maj": "2026-12-20"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-20",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Excellente quincaillerie perso très réactif et très aimable",
+        "langue": "fr",
+        "date": "2026-09-01",
+        "auteur": "Travaillot Nicolas",
+        "auteur_lien": "https://www.google.com/maps/contrib/107486590955418839111/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKek0wWmZVaTFaTldoRVdXSjVhblJPT1hoMk5HYxAB!2m1!1s0xd55d16e53765e2d:0xd578d385293c296b"
+      },
+      {
+        "note": 5,
+        "texte": "Achat d'accessoires de goutière.\nUne partie de la commande à été reçue car un oubli a été fait.\nUn mail au SAV envoyé et hop 48h plus tard le reste de ma commande était dans ma boîte aux lettres.\nIls sont compétitifs au niveau du tarif et très réactifs.\nBonne expérience suite à mon achat",
+        "langue": "fr",
+        "date": "2025-07-16",
+        "auteur": "Pascal P",
+        "auteur_lien": "https://www.google.com/maps/contrib/106816738667387974103/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xRM1FuQldOakZMTkVKV1YwMTNPVGh0YTBwR1JGRRAB!2m1!1s0xd55d16e53765e2d:0xd578d385293c296b"
+      },
+      {
+        "note": 5,
+        "texte": "Société spécialisée,  absolument parfaite!\nL'accueil est sympathique et professionnel.\nJe recommande cette société sans réserve.",
+        "langue": "fr",
+        "date": "2025-01-12",
+        "auteur": "DOM des Landes",
+        "auteur_lien": "https://www.google.com/maps/contrib/107259906176561188229/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNfbU1HY1pBEAE!2m1!1s0xd55d16e53765e2d:0xd578d385293c296b"
+      },
+      {
+        "note": 1,
+        "texte": "Qui est la personne écervelée qui, étant dans l'incapacité d'effectuer une coupe de pièce de fer, a interdit qu'elle soit faite par le client lui-même avec ses propres moyens sur le site de l'entreprise ? Cette personne aurait du mettre son intelligence au service des rapports humains plutôt qu'à celui du profit commercial. Je reste à sa disposition.",
+        "langue": "fr",
+        "date": "2023-06-20",
+        "auteur": "Philippe T",
+        "auteur_lien": "https://www.google.com/maps/contrib/101056193323086227766/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNKbU1ybEJ3EAE!2m1!1s0xd55d16e53765e2d:0xd578d385293c296b"
+      },
+      {
+        "note": 4,
+        "texte": "Bien achalandè. Un choix important de pièces pour portails. Du fer des tôles. Des vêtements de travail. Etc.",
+        "langue": "fr",
+        "date": "2017-07-16",
+        "auteur": "Benson Bullens",
+        "auteur_lien": "https://www.google.com/maps/contrib/114647591773169438821/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNBcGV5TWpRRRAB!2m1!1s0xd55d16e53765e2d:0xd578d385293c296b"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-20",
+    "options": {
+      "delivery": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Farbos SA — Mode et équipement de la maison à Mont-de-Marsan",
+    "meta_titre": "Farbos SA à Mont-de-Marsan : horaires, avis, téléphone",
+    "meta_description": "Farbos SA, mode et équipement de la maison à Mont-de-Marsan : horaires d'ouverture, note Google 4,4/5 (32 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Farbos SA, une mode et équipement de la maison au 399 Avenue Pierre Mendès France, à Mont-de-Marsan. Fermé le samedi et le dimanche au relevé du 20 décembre 2026. Téléphone : 05 58 05 44 45. Note Google : 4,4 sur 5 pour 32 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Farbos SA en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Quincaillerie », dans notre rubrique Mode et équipement de la maison.",
+          "D'après le relevé du 20 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Farbos SA",
+        "paragraphes": [
+          "Proposé : livraison.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 20 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 399 Avenue Pierre Mendès France, 40000 Mont-de-Marsan.",
+          "Coordonnées GPS : 43.89308, -0.51363. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Farbos SA",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 05 58 05 44 45, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Farbos SA",
+        "paragraphes": [
+          "Note de 4,4 sur 5 pour 32 avis Google au relevé du 20 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Farbos SA ?",
+        "r": "Au relevé du 20 décembre 2026, Farbos SA était fermé le samedi et le dimanche. Dans le détail — lundi : de 7 h 30 à 12 h et de 13 h 30 à 17 h 30 ; mardi : de 7 h 30 à 12 h et de 13 h 30 à 17 h 30 ; mercredi : de 7 h 30 à 12 h et de 13 h 30 à 17 h 30 ; jeudi : de 7 h 30 à 12 h et de 13 h 30 à 17 h 30 ; vendredi : de 7 h 30 à 12 h et de 13 h 30 à 17 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Farbos SA est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 20 décembre 2026, Farbos SA est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Farbos SA ?",
+        "r": "Farbos SA se trouve 399 Av. Pierre Mendès France, 40000 Mont-de-Marsan. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Farbos SA ?",
+        "r": "Par téléphone au 05 58 05 44 45, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Farbos SA propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 20 décembre 2026) — livraison : oui."
+      },
+      {
+        "q": "Farbos SA est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-20"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-20"
+  }
+}

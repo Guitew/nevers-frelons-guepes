@@ -31,7 +31,7 @@
   "attributs": [],
   "lien_google": "https://maps.google.com/?cid=14521477344333534229&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
   "site_web_gmb": null,
-  "statut": "publiee",
+  "statut": "retiree",
   "backlink": {
     "etat": "absent",
     "premiere_detection": null,
@@ -46,11 +46,16 @@
     "tentatives": 0,
     "date_email": "2026-11-05"
   },
-  "retrait": null,
+  "retrait": {
+    "mode": "410",
+    "cible": null,
+    "date": "2026-12-20",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce"
+  },
   "dates": {
     "collecte": "2026-11-05",
     "publication": "2026-11-05",
-    "maj": "2026-12-13"
+    "maj": "2026-12-20"
   },
   "source": "google-places",
   "avis_detail": {
@@ -157,7 +162,7 @@
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "indexation": {
     "etat": "indexee",
@@ -166,6 +171,6 @@
     "derniere_exploration": "2026-11-10T10:32:16Z",
     "canonique_google": "https://andpro.fr/vitrine-locale/hebergement/chateauroux/chateauroux/",
     "source": "inspection",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   }
 }

@@ -1,0 +1,283 @@
+{
+  "id": "ChIJFSN6xQmYlEcRlsBl6x89kWo",
+  "slug": "boulangerie-patisserie-nigon-nancy",
+  "nom": "Boulangerie Pâtisserie Nigon NANCY",
+  "categorie": "boulangeries-patisseries",
+  "categorie_gmb": "Boulangerie",
+  "type_principal": "bakery",
+  "types": [
+    "bakery",
+    "food_store",
+    "food",
+    "point_of_interest",
+    "store",
+    "establishment"
+  ],
+  "ville": "Nancy",
+  "ville_slug": "nancy",
+  "adresse": {
+    "rue": "53 Rue de Metz",
+    "code_postal": "54000",
+    "departement": "54",
+    "region": "Grand Est",
+    "pays": "France",
+    "complete": "53 Rue de Metz, 54000 Nancy"
+  },
+  "telephone": "03 83 32 23 63",
+  "geo": {
+    "latitude": 48.701713999999996,
+    "longitude": 6.1712511
+  },
+  "note": 4,
+  "avis": 205,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "05:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "05:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "05:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "05:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "05:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:00",
+          "13:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [],
+  "lien_google": "https://maps.google.com/?cid=7678986046946001046&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-20T10:45:39.847Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-20"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-20",
+    "publication": "2026-12-20",
+    "maj": "2026-12-20"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-20",
+    "liste": [
+      {
+        "note": 3,
+        "texte": "Les pâtés lorrains étaient super bons, tout comme les petits pains et les desserts. Nous nous sommes régalés sur ce point. 😊\n\nEn revanche, nous avons été déçus par les cafés. Le latte macchiato n’était vraiment pas bon et il y avait à peine de lait.\n\nJ’ai également trouvé assez désagréable de voir une vendeuse critiquer un client avec une autre personne, que ce soit un client ou une connaissance. Ce n’est pas très professionnel et ça met un peu mal à l’aise.\n\nDommage pour ces points, car les produits que nous avons mangés étaient vraiment très bons.",
+        "langue": "fr",
+        "date": "2026-09-30",
+        "auteur": "Faa_Maa",
+        "auteur_lien": "https://www.google.com/maps/contrib/115359192200656415622/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pkZk5HdDNTa2R3VDFNd1EwaG9RMUpmTVVabWNVRRAB!2m1!1s0x47949809c57a2315:0x6a913d1feb65c096"
+      },
+      {
+        "note": 5,
+        "texte": "Un grand merci pour ces deux superbes gâteaux d’anniversaire 🎂✨ Ils étaient magnifiques, délicieux et ont fait l’unanimité auprès de nos invités ! Une très belle réalisation qui a parfaitement contribué à la réussite de cette jolie fête. Nous recommandons les yeux fermés !",
+        "langue": "fr",
+        "date": "2026-08-23",
+        "auteur": "Amandine M",
+        "auteur_lien": "https://www.google.com/maps/contrib/115200324477093623719/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT210aWJWODVlRmhHTjJreFZUbFJSMlZtT1cxb2JYYxAB!2m1!1s0x47949809c57a2315:0x6a913d1feb65c096"
+      },
+      {
+        "note": 2,
+        "texte": "Les dimanche il mette pas d’affiche il est 8:30 c’est marqué sa ouvre à 6:00 toujour pas ouvert et le service quand on arrive il y a personne encaisse on doit attendre je ne sais combien de temps franchement manque de professionnalisme",
+        "langue": "fr",
+        "date": "2025-12-28",
+        "auteur": "Irina Bastos sampaio",
+        "auteur_lien": "https://www.google.com/maps/contrib/109216655185045801566/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT20xeVZFeEJUR1F0TUdSMmVtZGpXVUU1UTBWdVZIYxAB!2m1!1s0x47949809c57a2315:0x6a913d1feb65c096"
+      },
+      {
+        "note": 3,
+        "texte": "Je suis venu pour tester un trompe-l’œil et j’ai choisi celui à la cacahuète. Premier bémol : ceux exposés en vitrine sont nettement plus beaux que celui qui m’a été servi. Le goût était bon, certes, mais il ne justifie pas les 6,50 €. Et pour ne rien arranger, la vendeuse avait clairement l’air agacée de me servir.",
+        "langue": "fr",
+        "date": "2025-10-20",
+        "auteur": "emma mr",
+        "auteur_lien": "https://www.google.com/maps/contrib/110053067476296519880/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21oeU4zbGphVXBDYVdGSlRUUnVRazFhTTNKRExXYxAB!2m1!1s0x47949809c57a2315:0x6a913d1feb65c096"
+      },
+      {
+        "note": 5,
+        "texte": "Aussi beau que bon. J’ai pris 2 trompes l’œil et il était excellent, la cacahuète a un petit goût sucré salé qui la rend parfaite. L’insert au fruit de la passion dans la noix de coco apporte une très grande fraîcheur . La vendeuse présente le jour là était également extrêmement sympathique. Je recommande vivement",
+        "langue": "fr",
+        "date": "2025-07-29",
+        "auteur": "Salome Hans",
+        "auteur_lien": "https://www.google.com/maps/contrib/110859973414552897301/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tGZlNtdDROVEZsUkhrd2VHOVJRVmR5TjBOTVdtYxAB!2m1!1s0x47949809c57a2315:0x6a913d1feb65c096"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-20",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "takeout": true,
+      "delivery": false,
+      "servesBreakfast": true,
+      "servesCoffee": true,
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "stationnement payant dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Boulangerie Pâtisserie Nigon NANCY — Boulangerie-pâtisserie à Nancy",
+    "meta_titre": "Boulangerie Pâtisserie Nigon NANCY à Nancy : horaires, avis",
+    "meta_description": "Boulangerie Pâtisserie Nigon NANCY, boulangerie-pâtisserie à Nancy : horaires d'ouverture, note Google 4/5 (205 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Boulangerie Pâtisserie Nigon NANCY, une boulangerie-pâtisserie au 53 Rue de Metz, à Nancy. Ouvert tous les jours sauf le samedi au relevé du 20 décembre 2026. Téléphone : 03 83 32 23 63. Note Google : 4 sur 5 pour 205 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Boulangerie Pâtisserie Nigon NANCY en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Boulangerie », dans notre rubrique Boulangerie-pâtisserie.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 20 décembre 2026, l'établissement est ouvert tous les jours sauf le samedi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Boulangerie Pâtisserie Nigon NANCY",
+        "paragraphes": [
+          "Proposé : à emporter, petit-déjeuner et café.",
+          "Non proposé selon la fiche Google : livraison et toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : stationnement payant dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 20 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 53 Rue de Metz, 54000 Nancy.",
+          "Coordonnées GPS : 48.70171, 6.17125. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Boulangerie Pâtisserie Nigon NANCY",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 83 32 23 63, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Boulangerie Pâtisserie Nigon NANCY",
+        "paragraphes": [
+          "Note de 4 sur 5 pour 205 avis Google au relevé du 20 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Boulangerie Pâtisserie Nigon NANCY ?",
+        "r": "Au relevé du 20 décembre 2026, Boulangerie Pâtisserie Nigon NANCY était ouvert tous les jours sauf le samedi. Dans le détail — lundi : de 5 h 30 à 19 h ; mardi : de 5 h 30 à 19 h ; mercredi : de 5 h 30 à 19 h ; jeudi : de 5 h 30 à 19 h ; vendredi : de 5 h 30 à 19 h ; samedi : fermé ; dimanche : de 6 h à 13 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Boulangerie Pâtisserie Nigon NANCY est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Boulangerie Pâtisserie Nigon NANCY est ouvert de 6 h à 13 h (horaires relevés le 20 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Boulangerie Pâtisserie Nigon NANCY ?",
+        "r": "Boulangerie Pâtisserie Nigon NANCY se trouve 53 Rue de Metz, 54000 Nancy. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Boulangerie Pâtisserie Nigon NANCY ?",
+        "r": "Par téléphone au 03 83 32 23 63, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Boulangerie Pâtisserie Nigon NANCY propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 20 décembre 2026) — vente à emporter : oui ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de Boulangerie Pâtisserie Nigon NANCY ?",
+        "r": "Google classe Boulangerie Pâtisserie Nigon NANCY au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      }
+    ],
+    "genere_le": "2026-12-20"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-20"
+  }
+}

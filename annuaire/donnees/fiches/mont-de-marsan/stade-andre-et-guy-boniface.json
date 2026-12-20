@@ -112,15 +112,15 @@
     "Toilettes accessibles en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=7938419873249417751&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://www.montdemarsan.fr/equipements-sportifs-montois/",
   "statut": "retiree",
   "backlink": {
-    "etat": "absent",
+    "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-11-30T16:49:42.987Z",
-    "echecs": 67,
-    "url_detectee": null
+    "derniere_verification": "2026-12-20T10:45:39.847Z",
+    "echecs": 68,
+    "url_detectee": "https://www.montdemarsan.fr/equipements-sportifs-montois/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -136,7 +136,7 @@
   "dates": {
     "collecte": "2026-09-01",
     "publication": "2026-09-01",
-    "maj": "2026-11-30"
+    "maj": "2026-12-20"
   },
   "source": "google-places",
   "redaction": {
@@ -219,7 +219,7 @@
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "indexation": {
     "etat": "non-indexee",
