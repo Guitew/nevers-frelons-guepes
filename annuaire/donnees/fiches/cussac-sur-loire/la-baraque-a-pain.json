@@ -1,0 +1,300 @@
+{
+  "id": "ChIJo9LM3nL59UcRaS4_lF-iQhA",
+  "slug": "la-baraque-a-pain",
+  "nom": "La Baraque a pain",
+  "categorie": "boulangeries-patisseries",
+  "categorie_gmb": "Boulangerie",
+  "type_principal": "bakery",
+  "types": [
+    "bakery",
+    "tea_house",
+    "pastry_shop",
+    "sandwich_shop",
+    "deli",
+    "dessert_shop",
+    "confectionery",
+    "restaurant",
+    "food_store",
+    "store",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Cussac-sur-Loire",
+  "ville_slug": "cussac-sur-loire",
+  "adresse": {
+    "rue": "6 Route nationale",
+    "code_postal": "43370",
+    "departement": "43",
+    "region": "Auvergne-Rhône-Alpes",
+    "pays": "France",
+    "complete": "6 Rte nationale 88, 43370 Cussac-sur-Loire"
+  },
+  "telephone": "04 63 84 96 14",
+  "geo": {
+    "latitude": 44.991622,
+    "longitude": 3.8653259999999996
+  },
+  "note": 4.2,
+  "avis": 212,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "14:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant",
+    "Places assises accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=1171677384462511721&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-21T12:54:00.387Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-21"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-21",
+    "publication": "2026-12-21",
+    "maj": "2026-12-21"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-21",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Excellente boulangerie.\nSituée en bord de la RN88, facile d'accès.\nAcceuil chaleureux et sympathique.\nD'excellents produits\nMention spéciale pour le pain aux raisins 🤩 Une tuerie 🤩",
+        "langue": "fr",
+        "date": "2026-10-03",
+        "auteur": "Sandrine Vital",
+        "auteur_lien": "https://www.google.com/maps/contrib/100568460452613993476/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21OVlh6SnVXbWQ2T0dKMGIzTjFkVGhNUjFGZldHYxAB!2m1!1s0x47f5f972deccd2a3:0x1042a25f943f2e69"
+      },
+      {
+        "note": 5,
+        "texte": "On a fait une petite pause .C'était très sympa. Les toilettes sont propres : )",
+        "langue": "fr",
+        "date": "2026-08-28",
+        "auteur": "Angelika Lisiak",
+        "auteur_lien": "https://www.google.com/maps/contrib/118101878787159567091/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tGU09VSnRWM3BvWlhSVU1tRkVTWFF4VjJjNExVRRAB!2m1!1s0x47f5f972deccd2a3:0x1042a25f943f2e69"
+      },
+      {
+        "note": 5,
+        "texte": "Excellente boulangerie Découverte au hasard d’une promenade . je recommande pour vos buffets à commander qui sont excellents et magnifiques, mais aussi pour les petits plaisirs sucrés ou salés de tous les jours.",
+        "langue": "fr",
+        "date": "2026-05-02",
+        "auteur": "Brigitte Delarue",
+        "auteur_lien": "https://www.google.com/maps/contrib/115156727560511992146/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKdVpXMHhabGMxYlRObVpWcG1RVEJMU2t0MGJGRRAB!2m1!1s0x47f5f972deccd2a3:0x1042a25f943f2e69"
+      },
+      {
+        "note": 4,
+        "texte": "Merci pour l’accueil chaleureux et souriant. Nous étions passé un peu tard, et on a eu droit à des sandwich maison préparé dans la minute. Baguette croustillante à souhait et garniture généreuse. Quand on pousse la porte de la boulangerie on apprécie les étals avec les pâtisseries qui sont très alléchantes.",
+        "langue": "fr",
+        "date": "2025-05-15",
+        "auteur": "Mister Bobo",
+        "auteur_lien": "https://www.google.com/maps/contrib/107746174103939205860/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VLcUFpb2UwczhMQW53RRAB!2m1!1s0x47f5f972deccd2a3:0x1042a25f943f2e69"
+      },
+      {
+        "note": 5,
+        "texte": "Waouh qu'elle belle boulangerie, j'ai découvert le pain au chocolat aux framboises, c'était une tuerie. Et le chausson aux pommes myrtilles un vrai délice 🤤🤤\nDommage que vous soyez si loin de chez nous...\nLe service est agréable, donc vraiment c'est une adresse à découvrir.",
+        "langue": "fr",
+        "date": "2025-05-04",
+        "auteur": "Florence Fleurette69",
+        "auteur_lien": "https://www.google.com/maps/contrib/112778028848085759481/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTUNZbnJIS0xBEAE!2m1!1s0x47f5f972deccd2a3:0x1042a25f943f2e69"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-21",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "takeout": true,
+      "delivery": false,
+      "servesBreakfast": true,
+      "servesCoffee": true,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "La Baraque a pain — Boulangerie-pâtisserie à Cussac-sur-Loire",
+    "meta_titre": "La Baraque a pain à Cussac-sur-Loire : horaires, avis",
+    "meta_description": "La Baraque a pain, boulangerie-pâtisserie à Cussac-sur-Loire : horaires d'ouverture, note Google 4,2/5 (212 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente La Baraque a pain, une boulangerie-pâtisserie au 6 Route nationale, à Cussac-sur-Loire. Ouvert tous les jours sauf le dimanche au relevé du 21 décembre 2026. Téléphone : 04 63 84 96 14. Note Google : 4,2 sur 5 pour 212 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "La Baraque a pain en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Boulangerie », dans notre rubrique Boulangerie-pâtisserie.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 21 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de La Baraque a pain",
+        "paragraphes": [
+          "Proposé : à emporter, petit-déjeuner, café et toilettes.",
+          "Non proposé selon la fiche Google : livraison.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 21 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 6 Route nationale, 43370 Cussac-sur-Loire.",
+          "Coordonnées GPS : 44.99162, 3.86533. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter La Baraque a pain",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 04 63 84 96 14, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de La Baraque a pain",
+        "paragraphes": [
+          "Note de 4,2 sur 5 pour 212 avis Google au relevé du 21 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de La Baraque a pain ?",
+        "r": "Au relevé du 21 décembre 2026, La Baraque a pain était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 6 h 30 à 18 h 30 ; mardi : de 6 h 30 à 18 h 30 ; mercredi : de 6 h 30 à 18 h 30 ; jeudi : de 6 h 30 à 18 h 30 ; vendredi : de 6 h 30 à 18 h 30 ; samedi : de 6 h 30 à 14 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "La Baraque a pain est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 21 décembre 2026, La Baraque a pain est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve La Baraque a pain ?",
+        "r": "La Baraque a pain se trouve 6 Rte nationale 88, 43370 Cussac-sur-Loire. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter La Baraque a pain ?",
+        "r": "Par téléphone au 04 63 84 96 14, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "La Baraque a pain propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 21 décembre 2026) — vente à emporter : oui ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de La Baraque a pain ?",
+        "r": "Google classe La Baraque a pain au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "La Baraque a pain est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-21"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-21"
+  }
+}

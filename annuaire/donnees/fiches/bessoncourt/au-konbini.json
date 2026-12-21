@@ -1,0 +1,315 @@
+{
+  "id": "ChIJo093kAYjkkcRKP376OVNwk4",
+  "slug": "au-konbini",
+  "nom": "au konbini",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Restaurant de nouilles (ramen)",
+  "type_principal": "ramen_restaurant",
+  "types": [
+    "ramen_restaurant",
+    "asian_grocery_store",
+    "grocery_store",
+    "toy_store",
+    "japanese_restaurant",
+    "food_store",
+    "restaurant",
+    "food",
+    "point_of_interest",
+    "store",
+    "establishment"
+  ],
+  "ville": "Bessoncourt",
+  "ville_slug": "bessoncourt",
+  "adresse": {
+    "rue": "1 rte du strategique",
+    "code_postal": "90160",
+    "departement": "90",
+    "region": "Bourgogne-Franche-Comté",
+    "pays": "France",
+    "complete": "en face du poulaillon, 1 rte du strategique C.C AUCHAN, 90160 Bessoncourt"
+  },
+  "telephone": "06 52 65 37 17",
+  "geo": {
+    "latitude": 47.640664,
+    "longitude": 6.9144324
+  },
+  "note": 4.9,
+  "avis": 206,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "20:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=5675184130291924264&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-21T12:54:00.387Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-21"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-21",
+    "publication": "2026-12-21",
+    "maj": "2026-12-21"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-21",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Excellent petit coin pour manger, la nourriture es bonne et l'ambiance sympathique.\nJe n'ai goûter que les ramens pour l'instant mais il sont vraiment très bon.\nSi vous chercher un bonne endroit ou manger, vous pouvez y allez sans hésiter.",
+        "langue": "fr",
+        "date": "2026-12-11",
+        "auteur": "Keliane Schreiber",
+        "auteur_lien": "https://www.google.com/maps/contrib/116017029723662482072/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2w5TVMwODFWbkJNUVRsSlZEUm1jVkpzVldSMU1rRRAB!2m1!1s0x4792230690774fa3:0x4ec24de5e8fbfd28"
+      },
+      {
+        "note": 5,
+        "texte": "Les ramens ainsi que les gyoza étaient succulents !! 😍🍜\nJ'adore l’univers manga, et la nous sommes servis avec leurs choix de cartes pokemon, livres et autres ! 🤩\n美味しいお食事をありがとうございました。 🥰🙏🏼",
+        "langue": "fr",
+        "date": "2026-11-03",
+        "auteur": "Laura Z",
+        "auteur_lien": "https://www.google.com/maps/contrib/102237841301325620871/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25oQmExUTBha00yUm1GWE0zVmhTRGRRVFhsSWRGRRAB!2m1!1s0x4792230690774fa3:0x4ec24de5e8fbfd28"
+      },
+      {
+        "note": 5,
+        "texte": "Absolument délicieux!\nTout est parfait ! Les goûts sont équilibrés , les assiettes bien garnies et le prix tout à fait correct compte tenu de la qualité ! Je recommande +++",
+        "langue": "fr",
+        "date": "2026-11-03",
+        "auteur": "Mélanie S",
+        "auteur_lien": "https://www.google.com/maps/contrib/110184016279851358573/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kemVHUk9PV1YzWTFsTFprVnlMVGQ2VlROVlpuYxAB!2m1!1s0x4792230690774fa3:0x4ec24de5e8fbfd28"
+      },
+      {
+        "note": 5,
+        "texte": "J'ai dégusté un excellent ramen qui m'a fait découvrir de nouvelles saveurs sans avoir à prendre l'avion 😉 Mon mari a également apprécié la diversité des saveurs de son bento curry. Et le thé vert matcha au riz grillé parfait aussi. Le personnel est aimable et le service rapide. En prime on peut acheter quelques produits typiques comme les gauffres en forme de poisson.\nMerci !",
+        "langue": "fr",
+        "date": "2026-10-27",
+        "auteur": "Valérie L.",
+        "auteur_lien": "https://www.google.com/maps/contrib/100789855531667673088/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25kTVIzY3RWbVZIVHkxb2NIWlVPVXB6VGs4NU4zYxAB!2m1!1s0x4792230690774fa3:0x4ec24de5e8fbfd28"
+      },
+      {
+        "note": 5,
+        "texte": "Cela fait plusieurs fois que nous venons, et c’est toujours un plaisir. Nous habitons en Alsace et il nous arrive même de faire la route exprès pour venir manger dans le coin. La nourriture est toujours délicieuse. Quant au personnel, il est extrêmement sympathique. C’est une adresse que nous recommandons sans hésiter et qui fait désormais partie de nos valeurs sûres.",
+        "langue": "fr",
+        "date": "2026-06-23",
+        "auteur": "Alicia Schmitt",
+        "auteur_lien": "https://www.google.com/maps/contrib/110588778144850833312/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xvdFZFTlNhRzVtVlZGMk16VjBPQzFxVXpSWk5sRRAB!2m1!1s0x4792230690774fa3:0x4ec24de5e8fbfd28"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-21",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "dineIn": true,
+      "takeout": true,
+      "curbsidePickup": false,
+      "reservable": true,
+      "outdoorSeating": false,
+      "servesBreakfast": false,
+      "servesBrunch": false,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesVegetarianFood": true,
+      "servesCoffee": true,
+      "servesBeer": false,
+      "servesWine": false,
+      "servesCocktails": false,
+      "menuForChildren": false,
+      "goodForChildren": true,
+      "goodForWatchingSports": false,
+      "liveMusic": false,
+      "allowsDogs": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "au konbini — Commerce d'alimentation à Bessoncourt",
+    "meta_titre": "au konbini à Bessoncourt : horaires, avis, téléphone",
+    "meta_description": "au konbini, commerce d'alimentation à Bessoncourt : horaires d'ouverture, note Google 4,9/5 (206 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente au konbini, un commerce d'alimentation au 1 rte du strategique, à Bessoncourt. Ouvert tous les jours sauf le dimanche au relevé du 21 décembre 2026. Téléphone : 06 52 65 37 17. Note Google : 4,9 sur 5 pour 206 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "au konbini en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Restaurant de nouilles (ramen) », dans notre rubrique Commerce d'alimentation.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 21 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de au konbini",
+        "paragraphes": [
+          "Proposé : sur place, à emporter, réservation possible, déjeuner, dîner, plats végétariens, café et adapté aux enfants.",
+          "Non proposé selon la fiche Google : retrait en voiture, terrasse, petit-déjeuner, brunch, bière, vin, cocktails, menu enfant, retransmissions sportives, musique live et chiens acceptés.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 21 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 1 rte du strategique, 90160 Bessoncourt.",
+          "Coordonnées GPS : 47.64066, 6.91443. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter au konbini",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 06 52 65 37 17, ou directement sur place aux horaires d'ouverture.",
+          "La fiche Google indique que la réservation est possible."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de au konbini",
+        "paragraphes": [
+          "Note de 4,9 sur 5 pour 206 avis Google au relevé du 21 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de au konbini ?",
+        "r": "Au relevé du 21 décembre 2026, au konbini était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 10 h à 20 h 30 ; mardi : de 10 h à 20 h 30 ; mercredi : de 10 h à 20 h 30 ; jeudi : de 10 h à 20 h 30 ; vendredi : de 10 h à 20 h 30 ; samedi : de 10 h à 20 h 30 ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "au konbini est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 21 décembre 2026, au konbini est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve au konbini ?",
+        "r": "au konbini se trouve en face du poulaillon, 1 rte du strategique C.C AUCHAN, 90160 Bessoncourt. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter au konbini ?",
+        "r": "Par téléphone au 06 52 65 37 17, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez au konbini ?",
+        "r": "Oui, la fiche Google de au konbini indique que la réservation est possible, par téléphone au 06 52 65 37 17."
+      },
+      {
+        "q": "au konbini propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 21 décembre 2026) — vente à emporter : oui."
+      },
+      {
+        "q": "Quel est le niveau de prix de au konbini ?",
+        "r": "Google classe au konbini au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "au konbini est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-21"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-21"
+  }
+}

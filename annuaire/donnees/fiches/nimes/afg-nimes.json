@@ -1,0 +1,279 @@
+{
+  "id": "ChIJ3_sLHTgttBIReUkMpsHnjdA",
+  "slug": "afg-nimes",
+  "nom": "Afg Nîmes",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Supermarché",
+  "type_principal": "supermarket",
+  "types": [
+    "supermarket",
+    "grocery_store",
+    "food_store",
+    "food",
+    "store",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Nîmes",
+  "ville_slug": "nimes",
+  "adresse": {
+    "rue": "354 Rue Robert Schumann",
+    "code_postal": "30000",
+    "departement": "30",
+    "region": "Occitanie",
+    "pays": "France",
+    "complete": "354 Rue Robert Schumann, 30000 Nîmes"
+  },
+  "telephone": "",
+  "geo": {
+    "latitude": 43.8398621,
+    "longitude": 4.3872988
+  },
+  "note": 4,
+  "avis": 72,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "22:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=15027922350505740665&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-21T12:54:00.387Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-21"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-21",
+    "publication": "2026-12-21",
+    "maj": "2026-12-21"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-21",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Je récupère la totalité de mes colis chez eux. Ils sont polis et corrects.",
+        "langue": "fr",
+        "date": "2026-10-12",
+        "auteur": "Sasa M30",
+        "auteur_lien": "https://www.google.com/maps/contrib/115288221250055446242/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25CTWF6a3hka3B5WVU1MFdqZE1iakZzTUZoVWVrRRAB!2m1!1s0x12b42d381d0bfbdf:0xd08de7c1a60c4979"
+      },
+      {
+        "note": 5,
+        "texte": "Les meilleurs toujours très gentils,aimable et polis .\n1 fois ils m ont même remboursé un de mes colis.",
+        "langue": "fr",
+        "date": "2026-10-01",
+        "auteur": "Melissa Malapet",
+        "auteur_lien": "https://www.google.com/maps/contrib/115298378061117759101/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT210dlMzQlVTMDVaZDJkTVlub3pWbW95UzJJd1QwRRAB!2m1!1s0x12b42d381d0bfbdf:0xd08de7c1a60c4979"
+      },
+      {
+        "note": 5,
+        "texte": "Bon point relais sympathique,  bonne expérience pour ma part . Personne a la caisse tres polie . Et le magasin dispose d'articles divers ✅️",
+        "langue": "fr",
+        "date": "2026-08-20",
+        "auteur": "Akira Sämå",
+        "auteur_lien": "https://www.google.com/maps/contrib/110150869992634619258/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s4d2EyeENUVU5GYVhSa2NGSTVjazVJUlc5SldIYxAB!2m1!1s0x12b42d381d0bfbdf:0xd08de7c1a60c4979"
+      },
+      {
+        "note": 1,
+        "texte": "Je viens récupérer mon colis, mail de réception reçu, et le personnel de la supérette saisi le code de retrait et scanne mon qr code lorsque j’insiste y m’informe ne pas disposer de mon colis. J’insiste en demandant si je suis bien au bon endroit et que je trouve la situation étrange. Il ne bouge aucunement dans son stock pour aller vérifier. Le transporteur m’affirme que la supérette dispose bien de mon colis. Je suis ravie de lire des commentaires identiques à ma situation de colis perdu !!!",
+        "langue": "fr",
+        "date": "2026-07-09",
+        "auteur": "Michelle Fouix",
+        "auteur_lien": "https://www.google.com/maps/contrib/111959352816313844294/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t0eFNGbEhYMlZZZWpGa1ZVUkxWa2xHVUZRNFYyYxAB!2m1!1s0x12b42d381d0bfbdf:0xd08de7c1a60c4979"
+      },
+      {
+        "note": 5,
+        "texte": "Je viens récupérer à plusieurs reprises mes colis, et vraiment d’une gentillesse à vouloir m’aider à transporter mon colis assez lourd dans le coffre de ma voiture merci encore",
+        "langue": "fr",
+        "date": "2026-06-11",
+        "auteur": "Manel B",
+        "auteur_lien": "https://www.google.com/maps/contrib/101812177935079219192/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tvMlIwUnRkamd3YWxkc1JtVjVkbFZ6VEMxak5tYxAB!2m1!1s0x12b42d381d0bfbdf:0xd08de7c1a60c4979"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-21",
+    "options": {
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue",
+      "garage gratuit"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Afg Nîmes — Commerce d'alimentation à Nîmes",
+    "meta_titre": "Afg Nîmes à Nîmes : horaires, avis",
+    "meta_description": "Afg Nîmes, commerce d'alimentation à Nîmes : horaires d'ouverture, note Google 4/5 (72 avis), adresse et itinéraire.",
+    "chapo": "Afg Nîmes exerce l'activité de commerce d'alimentation au 354 Rue Robert Schumann, à Nîmes. Ouvert sept jours sur sept au relevé du 21 décembre 2026. Note Google : 4 sur 5 pour 72 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Afg Nîmes en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Supermarché », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 21 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Afg Nîmes",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit, stationnement gratuit dans la rue et garage gratuit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 21 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 354 Rue Robert Schumann, 30000 Nîmes.",
+          "Coordonnées GPS : 43.83986, 4.38730. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Afg Nîmes",
+        "paragraphes": [
+          "Aucun numéro de téléphone n'est déclaré sur la fiche Google de l'établissement : le contact se fait sur place, aux horaires indiqués."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Afg Nîmes",
+        "paragraphes": [
+          "Note de 4 sur 5 pour 72 avis Google au relevé du 21 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Afg Nîmes ?",
+        "r": "Au relevé du 21 décembre 2026, Afg Nîmes était ouvert sept jours sur sept. Dans le détail — lundi : de 9 h à 21 h ; mardi : de 9 h à 21 h ; mercredi : de 9 h à 21 h ; jeudi : de 9 h à 21 h ; vendredi : de 9 h à 21 h ; samedi : de 9 h à 21 h ; dimanche : de 9 h à 22 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Afg Nîmes est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Afg Nîmes est ouvert de 9 h à 22 h (horaires relevés le 21 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Afg Nîmes ?",
+        "r": "Afg Nîmes se trouve 354 Rue Robert Schumann, 30000 Nîmes. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Afg Nîmes est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-21"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-21"
+  }
+}
