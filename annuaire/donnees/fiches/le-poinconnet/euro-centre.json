@@ -1,0 +1,290 @@
+{
+  "id": "ChIJ1yNcwdum-0cR-SfazPwWs7A",
+  "slug": "euro-centre",
+  "nom": "Euro Centre",
+  "categorie": "mode-equipement-maison",
+  "categorie_gmb": "Magasin de materiaux de construction",
+  "type_principal": "building_materials_store",
+  "types": [
+    "building_materials_store",
+    "home_goods_store",
+    "store",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Le Poinçonnet",
+  "ville_slug": "le-poinconnet",
+  "adresse": {
+    "rue": "111 Avenue de la Forêt",
+    "code_postal": "36330",
+    "departement": "36",
+    "region": "Centre-Val de Loire",
+    "pays": "France",
+    "complete": "111 Av. de la Forêt, 36330 Le Poinçonnet"
+  },
+  "telephone": "02 54 35 46 15",
+  "geo": {
+    "latitude": 46.7680016,
+    "longitude": 1.7147188
+  },
+  "note": 4.6,
+  "avis": 21,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=12732545846530942969&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-22T12:37:12.348Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-22"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-22",
+    "publication": "2026-12-22",
+    "maj": "2026-12-22"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-22",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Bonjour, comment on fait pour les avoir au téléphone ?",
+        "langue": "fr",
+        "date": "2026-04-28",
+        "auteur": "Levy Flores",
+        "auteur_lien": "https://www.google.com/maps/contrib/105901428175595094682/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21ONVEwMUJRMHBIWkhWWk5WWmFXRFV4WTJST0xXYxAB!2m1!1s0x47fba6dbc15c23d7:0xb0b316fcccda27f9"
+      },
+      {
+        "note": 1,
+        "texte": "Très déçu\nJ’est recu une moquette qui netait pas la couleur dont j’ai choisi, et il me dise que c’est la bonne couleur, c’est juste question de luminosité de la pièce, alors qu’on vois bien sur les photos, que ce n’est pas du tout la même couleur, voyez la photo de la Moquette, que j’ai commandé VS la Moquette que j’ai recu,\nMalgré plusieurs demandes d’échange ou de renvoi, Ils ne répondent pas",
+        "langue": "fr",
+        "date": "2025-10-29",
+        "auteur": "Danna Renard",
+        "auteur_lien": "https://www.google.com/maps/contrib/111944801780121523094/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s1R1RHZ3RSVFZxTldvdGVrdFJhV1V3VlRsNGNIYxAB!2m1!1s0x47fba6dbc15c23d7:0xb0b316fcccda27f9"
+      },
+      {
+        "note": 5,
+        "texte": "A chaque fois que je viens je suis très très satisfaite. Je viens de Tours et à chaque fois je ne suis pas déçue. Grand merci à toi Chris\nD'ailleurs je vais venir début août 2025.",
+        "langue": "fr",
+        "date": "2025-07-17",
+        "auteur": "Karima Touati",
+        "auteur_lien": "https://www.google.com/maps/contrib/104895820814281217632/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT201c1dHRXRWa2ROUmxkSWMwSm5WbTlJTlhKZk5XYxAB!2m1!1s0x47fba6dbc15c23d7:0xb0b316fcccda27f9"
+      },
+      {
+        "note": 5,
+        "texte": "Excellente qualité, bon rapport qualité prix, personnel agréable.",
+        "langue": "fr",
+        "date": "2019-08-30",
+        "auteur": "magalie laforet",
+        "auteur_lien": "https://www.google.com/maps/contrib/101593509290334431700/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURVNWFYcE13EAE!2m1!1s0x47fba6dbc15c23d7:0xb0b316fcccda27f9"
+      },
+      {
+        "note": 5,
+        "texte": "Très bon service. entreprise à connaître\nJe suis ravie d'avoir trouvé cette entreprise de qualité. Je trouve, dans un premier temps, que les prix sont très très compétitifs. Nous sommes allés choisir notre moquette sur place, tout cela s'est fait très rapidement et nous avons été très bien conseillés sur la qualité, la couleur... Vraiment de très bons professionnels. Je recommande.\n- prix très compétitifs - beaucoup de choix - très bons conseils au téléphone - facile à trouver - facile de se garer (beaucoup de place pour les caravanes, camping car, ...)",
+        "langue": "fr",
+        "date": "2018-06-08",
+        "auteur": "Viviane Simon",
+        "auteur_lien": "https://www.google.com/maps/contrib/106948870475482981772/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURnaUx6YldnEAE!2m1!1s0x47fba6dbc15c23d7:0xb0b316fcccda27f9"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-22",
+    "options": {
+      "delivery": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Euro Centre — Mode et équipement de la maison à Le Poinçonnet",
+    "meta_titre": "Euro Centre à Le Poinçonnet : horaires, avis, téléphone",
+    "meta_description": "Euro Centre, mode et équipement de la maison à Le Poinçonnet : horaires d'ouverture, note Google 4,6/5 (21 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Euro Centre, mode et équipement de la maison au 111 Avenue de la Forêt, à Le Poinçonnet. Fermé le samedi et le dimanche au relevé du 22 décembre 2026. Téléphone : 02 54 35 46 15. Note Google : 4,6 sur 5 pour 21 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Euro Centre en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Magasin de materiaux de construction », dans notre rubrique Mode et équipement de la maison.",
+          "D'après le relevé du 22 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Euro Centre",
+        "paragraphes": [
+          "Proposé : livraison.",
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 22 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 111 Avenue de la Forêt, 36330 Le Poinçonnet.",
+          "Coordonnées GPS : 46.76800, 1.71472. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Euro Centre",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 54 35 46 15, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Euro Centre",
+        "paragraphes": [
+          "Note de 4,6 sur 5 pour 21 avis Google au relevé du 22 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Euro Centre ?",
+        "r": "Au relevé du 22 décembre 2026, Euro Centre était fermé le samedi et le dimanche. Dans le détail — lundi : de 9 h à 12 h et de 14 h à 18 h ; mardi : de 9 h à 12 h et de 14 h à 18 h ; mercredi : de 9 h à 12 h et de 14 h à 18 h ; jeudi : de 9 h à 12 h et de 14 h à 18 h ; vendredi : de 9 h à 12 h et de 14 h à 18 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Euro Centre est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 22 décembre 2026, Euro Centre est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Euro Centre ?",
+        "r": "Euro Centre se trouve 111 Av. de la Forêt, 36330 Le Poinçonnet. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Euro Centre ?",
+        "r": "Par téléphone au 02 54 35 46 15, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Euro Centre propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 22 décembre 2026) — livraison : oui."
+      },
+      {
+        "q": "Euro Centre est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-22"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-22"
+  }
+}

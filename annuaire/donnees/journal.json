@@ -1,5 +1,145 @@
 [
   {
+    "date": "2026-12-22T12:38:23.030Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJ3_sLHTgttBIReUkMpsHnjdA",
+    "nom": "Afg Nîmes",
+    "url": "/commerces-alimentation/nimes/afg-nimes/"
+  },
+  {
+    "date": "2026-12-22T12:38:22.974Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJ-yob7_6B5kcR4yMglpcZG_g",
+    "nom": "Technoservice RRG Garage du Personnel Renault",
+    "url": "/garages-automobile/guyancourt/technoservice-rrg-garage-du-personnel-renault/"
+  },
+  {
+    "date": "2026-12-22T12:38:22.905Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJo9LM3nL59UcRaS4_lF-iQhA",
+    "nom": "La Baraque a pain",
+    "url": "/boulangeries-patisseries/cussac-sur-loire/la-baraque-a-pain/"
+  },
+  {
+    "date": "2026-12-22T12:38:21.846Z",
+    "type": "retrait-410",
+    "id": "ChIJ7aaJqc2uthIRrfjWnUTCAC4",
+    "nom": "Auto Pièces Méditerranée",
+    "url": "/garages-automobile/montpellier/auto-pieces-mediterranee/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-22T12:38:21.858Z",
+    "type": "retrait-410",
+    "id": "ChIJ6VWs0ziLikcRsCkmGdAfNlk",
+    "nom": "Méca Pro",
+    "url": "/garages-automobile/echirolles/meca-pro/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-22T12:37:12.461Z",
+    "type": "backlink-absent",
+    "id": "ChIJufl1-79X9UcR6peIYHoCY-U",
+    "nom": "Centre Sportif Universitaire (CSU)",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-22T12:37:12.528Z",
+    "type": "backlink-absent",
+    "id": "ChIJ1yNcwdum-0cR-SfazPwWs7A",
+    "nom": "Euro Centre",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-22T12:37:12.602Z",
+    "type": "backlink-absent",
+    "id": "ChIJl6CFu8bXVA0R7gj1paf7RjA",
+    "nom": "La Caravelle Bar Tabac CBD Shop VapeShop Bordeaux Bruges Le Bouscat",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-22T12:37:12.674Z",
+    "type": "backlink-absent",
+    "id": "ChIJAQAwYK2O4kcR8q-5aZbz1a4",
+    "nom": "Renault Bener SAS",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-22T12:37:12.753Z",
+    "type": "backlink-absent",
+    "id": "ChIJC4-2l03e5UcRxyIkky0mW7Q",
+    "nom": "Sultan Pasta Ris-Orangis",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-22T12:37:13.207Z",
+    "type": "backlink-externe",
+    "id": "ChIJjyDrjQE9kkcRXq2bvqFZlr4",
+    "nom": "Destock'Land Belfort",
+    "url": "https://www.facebook.com/destocklandbelfort90",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-22T12:37:13.414Z",
+    "type": "backlink-externe",
+    "id": "ChIJW7CEGl0L4kcRt8B5Lx4BRYc",
+    "nom": "Le Do Ré Mi",
+    "url": "https://www.facebook.com/302041766897743",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-22T12:37:11.838Z",
+    "type": "publication",
+    "id": "ChIJufl1-79X9UcR6peIYHoCY-U",
+    "nom": "Centre Sportif Universitaire (CSU)",
+    "url": "/loisirs-sport-culture/valence/centre-sportif-universitaire-csu/",
+    "categorie": "loisirs-sport-culture",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-22T12:37:11.921Z",
+    "type": "publication",
+    "id": "ChIJ1yNcwdum-0cR-SfazPwWs7A",
+    "nom": "Euro Centre",
+    "url": "/mode-equipement-maison/le-poinconnet/euro-centre/",
+    "categorie": "mode-equipement-maison",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-22T12:37:12.022Z",
+    "type": "publication",
+    "id": "ChIJC4-2l03e5UcRxyIkky0mW7Q",
+    "nom": "Sultan Pasta Ris-Orangis",
+    "url": "/boulangeries-patisseries/ris-orangis/sultan-pasta-ris-orangis/",
+    "categorie": "boulangeries-patisseries",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-22T12:37:12.108Z",
+    "type": "publication",
+    "id": "ChIJl6CFu8bXVA0R7gj1paf7RjA",
+    "nom": "La Caravelle Bar Tabac CBD Shop VapeShop Bordeaux Bruges Le Bouscat",
+    "url": "/commerces-alimentation/bruges/la-caravelle-bar-tabac-cbd-shop-vapeshop-bordeaux-bruges-le-bouscat/",
+    "categorie": "commerces-alimentation",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-22T12:37:12.203Z",
+    "type": "publication",
+    "id": "ChIJAQAwYK2O4kcR8q-5aZbz1a4",
+    "nom": "Renault Bener SAS",
+    "url": "/garages-automobile/yvre-l-eveque/renault-bener-sas/",
+    "categorie": "garages-automobile",
+    "source": "google-places"
+  },
+  {
     "date": "2026-12-21T12:54:58.405Z",
     "type": "suggestion-soumise",
     "id": "ChIJde3JOnnRVQ0RonpJGLxCqIc",

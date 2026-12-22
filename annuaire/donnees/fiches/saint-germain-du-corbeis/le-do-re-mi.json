@@ -98,15 +98,15 @@
     "Toilettes accessibles en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=9747198197670461623&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://www.facebook.com/302041766897743",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
+    "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-12-02T07:56:21.048Z",
-    "echecs": 1,
-    "url_detectee": null
+    "derniere_verification": "2026-12-22T12:37:12.348Z",
+    "echecs": 2,
+    "url_detectee": "https://www.facebook.com/302041766897743"
   },
   "suggestion": {
     "etat": "soumise",
@@ -118,7 +118,7 @@
   "dates": {
     "collecte": "2026-12-02",
     "publication": "2026-12-02",
-    "maj": "2026-12-03"
+    "maj": "2026-12-22"
   },
   "source": "google-places",
   "avis_detail": {
@@ -293,6 +293,6 @@
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-21"
+    "date": "2026-12-22"
   }
 }

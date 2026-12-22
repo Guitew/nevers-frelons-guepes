@@ -1,0 +1,288 @@
+{
+  "id": "ChIJAQAwYK2O4kcR8q-5aZbz1a4",
+  "slug": "renault-bener-sas",
+  "nom": "Renault Bener SAS",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_repair",
+    "car_dealer",
+    "point_of_interest",
+    "store",
+    "service",
+    "establishment"
+  ],
+  "ville": "Yvré-l'Évêque",
+  "ville_slug": "yvre-l-eveque",
+  "adresse": {
+    "rue": "3 Route du Mans",
+    "code_postal": "72530",
+    "departement": "72",
+    "region": "Pays de la Loire",
+    "pays": "France",
+    "complete": "3 Route du Mans, 72530 Yvré-l'Évêque"
+  },
+  "telephone": "02 43 50 38 38",
+  "geo": {
+    "latitude": 47.999426,
+    "longitude": 0.238916
+  },
+  "note": 4.4,
+  "avis": 191,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=12598243359983251442&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-22T12:37:12.348Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-22"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-22",
+    "publication": "2026-12-22",
+    "maj": "2026-12-22"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-22",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Toujours efficace ! Très professionnel et au service du client avec beaucoup de courtoisie.",
+        "langue": "fr",
+        "date": "2026-11-28",
+        "auteur": "Jacques Dômont",
+        "auteur_lien": "https://www.google.com/maps/contrib/105696094629085588665/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GT1YyRnFiRVk0U0dwRFRsTjJaVkY1ZEZOQ1FYYxAB!2m1!1s0x47e28ead60300001:0xaed5f39669b9aff2"
+      },
+      {
+        "note": 5,
+        "texte": "Garage au top ! Le personnel est vraiment très sympathique et accueillant. Je recommande sans hésiter.",
+        "langue": "fr",
+        "date": "2026-07-18",
+        "auteur": "Céline Rosine",
+        "auteur_lien": "https://www.google.com/maps/contrib/116291407235297021482/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21OamVsSlhXRVJtVFVoV00zSjZjV0Z3U201eE5WRRAB!2m1!1s0x47e28ead60300001:0xaed5f39669b9aff2"
+      },
+      {
+        "note": 5,
+        "texte": "Garage très sympathique.\nJe suis venue pour remettre ma plaque d'immatriculation en place. Très réactif, compréhensif.",
+        "langue": "fr",
+        "date": "2026-06-01",
+        "auteur": "Bénédicte Couëtoux",
+        "auteur_lien": "https://www.google.com/maps/contrib/110705098743192648087/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25KVVZ6ZHhVVTVVVm5OU1kxQmFiMVpSU0d0RGFHYxAB!2m1!1s0x47e28ead60300001:0xaed5f39669b9aff2"
+      },
+      {
+        "note": 5,
+        "texte": "Concession particulièrement agréable où le personnel y est très accueillant et où le travail de carrosserie effectué sur mon véhicule a été remarquable. Rien à voir avec une autre enseigne Renault bien plus grande... Bravo à M. Jamin et son équipe.",
+        "langue": "fr",
+        "date": "2026-03-25",
+        "auteur": "pat d",
+        "auteur_lien": "https://www.google.com/maps/contrib/100647762279750893500/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25KbmRXWnJiR3BIVWxoS2IxZ3RTbGRrVWtOVWEyYxAB!2m1!1s0x47e28ead60300001:0xaed5f39669b9aff2"
+      },
+      {
+        "note": 5,
+        "texte": "Excellente expérience au garage Renault Béner !\nAccueil chaleureux, équipe aimable et bienveillante. Le délai de rendez-vous a été parfaitement respecté, ma voiture a même été prise en charge un peu avant l’heure prévue et l’entretien a été réalisé dans la matinée, alors qu’il était initialement prévu pour l’après-midi.\nOn sent une équipe soudée qui travaille collectivement et avec sérieux.\nUn garage à taille humaine, professionnel et fiable, que je recommande vivement !",
+        "langue": "fr",
+        "date": "2025-10-03",
+        "auteur": "Nathalie Lem",
+        "auteur_lien": "https://www.google.com/maps/contrib/106225070334000958605/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT201RGVsVXpla1JEYW5Nd2NrRXliMVpZWVhSV1ozYxAB!2m1!1s0x47e28ead60300001:0xaed5f39669b9aff2"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-22",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Renault Bener SAS — Garage et automobile à Yvré-l'Évêque",
+    "meta_titre": "Renault Bener SAS à Yvré-l'Évêque : horaires, avis",
+    "meta_description": "Renault Bener SAS, garage et automobile à Yvré-l'Évêque : horaires d'ouverture, note Google 4,4/5 (191 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Renault Bener SAS exerce l'activité de garage et automobile au 3 Route du Mans, à Yvré-l'Évêque. Fermé le samedi et le dimanche au relevé du 22 décembre 2026. Téléphone : 02 43 50 38 38. Note Google : 4,4 sur 5 pour 191 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Renault Bener SAS en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 22 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Renault Bener SAS",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 22 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 3 Route du Mans, 72530 Yvré-l'Évêque.",
+          "Coordonnées GPS : 47.99943, 0.23892. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Renault Bener SAS",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 43 50 38 38, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Renault Bener SAS",
+        "paragraphes": [
+          "Note de 4,4 sur 5 pour 191 avis Google au relevé du 22 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Renault Bener SAS ?",
+        "r": "Au relevé du 22 décembre 2026, Renault Bener SAS était fermé le samedi et le dimanche. Dans le détail — lundi : de 8 h à 12 h et de 13 h 30 à 18 h ; mardi : de 8 h à 12 h et de 13 h 30 à 18 h ; mercredi : de 8 h à 12 h et de 13 h 30 à 18 h ; jeudi : de 8 h à 12 h et de 13 h 30 à 18 h ; vendredi : de 8 h à 12 h et de 13 h 30 à 18 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Renault Bener SAS est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 22 décembre 2026, Renault Bener SAS est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Renault Bener SAS ?",
+        "r": "Renault Bener SAS se trouve 3 Route du Mans, 72530 Yvré-l'Évêque. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Renault Bener SAS ?",
+        "r": "Par téléphone au 02 43 50 38 38, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Renault Bener SAS est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-22"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-22"
+  }
+}
