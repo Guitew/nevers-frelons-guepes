@@ -120,9 +120,9 @@
     "url_detectee": null
   },
   "suggestion": {
-    "etat": "en-attente",
-    "date_soumission": null,
-    "tentatives": 0,
+    "etat": "soumise",
+    "date_soumission": "2026-12-23",
+    "tentatives": 1,
     "date_email": "2026-09-04"
   },
   "retrait": {
@@ -134,7 +134,7 @@
   "dates": {
     "collecte": "2026-09-04",
     "publication": "2026-09-04",
-    "maj": "2026-12-14"
+    "maj": "2026-12-23"
   },
   "source": "google-places",
   "redaction": {
@@ -212,7 +212,7 @@
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   "indexation": {
     "etat": "non-indexee",

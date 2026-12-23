@@ -36,15 +36,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=1567750679469009079&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/loisirs-sport-culture/limoges/gymnase-henri-normand/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-12-03T04:52:53.464Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-23T12:13:45.933Z",
+    "derniere_detection": "2026-12-23T12:13:45.933Z",
+    "derniere_verification": "2026-12-23T12:13:45.933Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/loisirs-sport-culture/limoges/gymnase-henri-normand/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -56,7 +56,7 @@
   "dates": {
     "collecte": "2026-12-03",
     "publication": "2026-12-03",
-    "maj": "2026-12-04"
+    "maj": "2026-12-23"
   },
   "source": "google-places",
   "avis_detail": {
@@ -164,13 +164,13 @@
   },
   "statut_google": "OPERATIONAL",
   "audience": {
-    "clics": 1,
-    "impressions": 272,
+    "clics": 2,
+    "impressions": 292,
     "position": 3,
     "fenetreJours": 90,
-    "clicsRecents": 1,
+    "clicsRecents": 2,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   }
 }

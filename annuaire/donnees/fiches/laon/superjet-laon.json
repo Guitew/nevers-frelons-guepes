@@ -1,0 +1,233 @@
+{
+  "id": "ChIJ4yU30xhN6EcRqxSvXWFz4do",
+  "slug": "superjet-laon",
+  "nom": "SUPERJET Laon",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Station de lavage automobile",
+  "type_principal": "car_wash",
+  "types": [
+    "car_wash",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Laon",
+  "ville_slug": "laon",
+  "adresse": {
+    "rue": "Rue Romanette",
+    "code_postal": "02000",
+    "departement": "02",
+    "region": "Hauts-de-France",
+    "pays": "France",
+    "complete": "Centre Commercial Carrefour, Rue Romanette, 02000 Laon"
+  },
+  "telephone": "",
+  "geo": {
+    "latitude": 49.547999,
+    "longitude": 3.6116829000000004
+  },
+  "note": 4,
+  "avis": 58,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 2,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 3,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 4,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "00:00",
+          "23:59"
+        ]
+      ]
+    }
+  ],
+  "attributs": [],
+  "lien_google": "https://maps.google.com/?cid=15772014232048964779&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-23T12:13:45.933Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-23"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-23",
+    "publication": "2026-12-23",
+    "maj": "2026-12-23"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-23",
+    "liste": [
+      {
+        "note": 4,
+        "texte": "Tarif abordable. En revanche, le passage aux rouleaux a endommagé mon essuie-glace arrière. Bon prix, mais dommage pour ce détail.",
+        "langue": "fr",
+        "date": "2026-10-14",
+        "auteur": "Catherine",
+        "auteur_lien": "https://www.google.com/maps/contrib/111870488450442735992/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pONE4ySnJXVVY2UlU5TmIzRXpiMnRpT1ROV1duYxAB!2m1!1s0x47e84d18d33725e3:0xdae173615daf14ab"
+      },
+      {
+        "note": 5,
+        "texte": "Super station de lavage le propriétaire au petit soin pour ses clients félicitations car j'ai eu un petit problème on l'appelle tout de suite réactifs Franchement toute mes félicitations avec mon mari allons tjs à cette station de lavage merci beaucoup encore au patron le patron nous l'avons vu pu échanger quelques mots franchement super sympa cette après midi d'une gentillesse si tout les patrons pouvez être comme lui ....a l'écoute par contre les gens qui critiquent cette station a revoir vraiment rien à redire au contraire je recommende vivement 👍👍👍👍👍😊😊",
+        "langue": "fr",
+        "date": "2026-08-30",
+        "auteur": "virginie et bruno Chabrillac",
+        "auteur_lien": "https://www.google.com/maps/contrib/105337382631829530316/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21wbFdYVmxTMmxKTlVRd1ZHNWpUVXMyUkdGeVgwRRAB!2m1!1s0x47e84d18d33725e3:0xdae173615daf14ab"
+      },
+      {
+        "note": 2,
+        "texte": "J'y allais tout le temps car je trouvais que c'était le top en terme de lavage automatique. Problème, plus ça va, moins c'est bien. Les jets au lavage automatique fonctionnent de moins en moins bien (Problème d'entretien...?) Tout ça pour un lavage a 20€!",
+        "langue": "fr",
+        "date": "2026-05-29",
+        "auteur": "Cyril",
+        "auteur_lien": "https://www.google.com/maps/contrib/111440215018821809211/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21WU1JWZFpZVEl4WmtWZmNGVlhkMlIyY0RKcE1XYxAB!2m1!1s0x47e84d18d33725e3:0xdae173615daf14ab"
+      },
+      {
+        "note": 1,
+        "texte": "Je suis allé à cette station de lavage, j’ai payé mais le lavage n’a jamais fonctionné. Quand j’ai signalé le problème au gérant, il m’a simplement répondu que c’était “normal” et que je serais remboursé à minuit. Au final, ça fait maintenant 1 semaine que j’essaie de le contacter pour obtenir mon remboursement. Je vois bien qu’il lit mes messages mais il ne répond jamais. Service très décevant et aucun sérieux envers les clients.",
+        "langue": "fr",
+        "date": "2026-05-27",
+        "auteur": "Evan Geffroy",
+        "auteur_lien": "https://www.google.com/maps/contrib/112645784944870343253/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21WTFNHRTNWSE4xTFVwUVdYSTRXalE0Ym1veGRtYxAB!2m1!1s0x47e84d18d33725e3:0xdae173615daf14ab"
+      },
+      {
+        "note": 5,
+        "texte": "Lavage auto impeccable bonne pression brosse très propre avec un vrais canon à mousse qui tiens bien avec un vrais produit jantes qui marche bien niveau tarif très raisonnable patron toujours à l'écoute de ces clients je recommande fortement ce lavage auto 😉",
+        "langue": "fr",
+        "date": "2025-02-01",
+        "auteur": "Thomas Laforest",
+        "auteur_lien": "https://www.google.com/maps/contrib/117914932674385588829/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnTUNBdnYzWWJ3EAE!2m1!1s0x47e84d18d33725e3:0xdae173615daf14ab"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-23",
+    "options": {
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "SUPERJET Laon — Garage et automobile à Laon",
+    "meta_titre": "SUPERJET Laon à Laon : horaires, avis",
+    "meta_description": "SUPERJET Laon, garage et automobile à Laon : horaires d'ouverture, note Google 4/5 (58 avis), adresse et itinéraire.",
+    "chapo": "Cette fiche présente SUPERJET Laon, un garage et automobile au Rue Romanette, à Laon. Ouvert le dimanche au relevé du 23 décembre 2026. Note Google : 4 sur 5 pour 58 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "SUPERJET Laon en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Station de lavage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 23 décembre 2026, l'établissement est ouvert le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de SUPERJET Laon",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 23 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au Rue Romanette, 02000 Laon.",
+          "Coordonnées GPS : 49.54800, 3.61168. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter SUPERJET Laon",
+        "paragraphes": [
+          "Aucun numéro de téléphone n'est déclaré sur la fiche Google de l'établissement : le contact se fait sur place, aux horaires indiqués."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de SUPERJET Laon",
+        "paragraphes": [
+          "Note de 4 sur 5 pour 58 avis Google au relevé du 23 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de SUPERJET Laon ?",
+        "r": "Au relevé du 23 décembre 2026, SUPERJET Laon était ouvert le dimanche. Dans le détail — lundi : fermé ; mardi : fermé ; mercredi : fermé ; jeudi : fermé ; vendredi : fermé ; samedi : fermé ; dimanche : de 0 h à 23 h 59. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "SUPERJET Laon est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, SUPERJET Laon est ouvert de 0 h à 23 h 59 (horaires relevés le 23 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve SUPERJET Laon ?",
+        "r": "SUPERJET Laon se trouve Centre Commercial Carrefour, Rue Romanette, 02000 Laon. Un lien d'itinéraire est disponible sur cette page."
+      }
+    ],
+    "genere_le": "2026-12-23"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-23"
+  }
+}
