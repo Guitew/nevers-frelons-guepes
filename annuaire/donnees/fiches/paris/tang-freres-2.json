@@ -31,7 +31,7 @@
     "longitude": 2.3079427999999997
   },
   "note": 4.2,
-  "avis": 2603,
+  "avis": 2609,
   "horaires": [
     {
       "jour": 0,
@@ -103,15 +103,15 @@
     "Entrée accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=10555721239839555478&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://www.tang-freres.fr/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
+    "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-12-04T05:52:41.491Z",
-    "echecs": 1,
-    "url_detectee": null
+    "derniere_verification": "2026-12-24T12:21:30.065Z",
+    "echecs": 2,
+    "url_detectee": "https://www.tang-freres.fr/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -123,7 +123,7 @@
   "dates": {
     "collecte": "2026-12-04",
     "publication": "2026-12-04",
-    "maj": "2026-12-05"
+    "maj": "2026-12-24"
   },
   "source": "google-places",
   "avis_detail": {
@@ -277,6 +277,6 @@
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   }
 }

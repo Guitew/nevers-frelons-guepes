@@ -1,0 +1,285 @@
+{
+  "id": "ChIJg9L-C7--_UcRJM3HifCAOX0",
+  "slug": "coop",
+  "nom": "Coop",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Supérette",
+  "type_principal": "convenience_store",
+  "types": [
+    "convenience_store",
+    "supermarket",
+    "grocery_store",
+    "food_store",
+    "food",
+    "point_of_interest",
+    "store",
+    "establishment"
+  ],
+  "ville": "Poitiers",
+  "ville_slug": "poitiers",
+  "adresse": {
+    "rue": "53 Place des Templiers",
+    "code_postal": "86000",
+    "departement": "86",
+    "region": "Nouvelle-Aquitaine",
+    "pays": "France",
+    "complete": "53 Pl. des Templiers, 86000 Poitiers"
+  },
+  "telephone": "05 49 61 15 62",
+  "geo": {
+    "latitude": 46.574960499999996,
+    "longitude": 0.3790052
+  },
+  "note": 4.8,
+  "avis": 146,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=9023385099005578532&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-24T12:21:30.065Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-24"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-24",
+    "publication": "2026-12-24",
+    "maj": "2026-12-24"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-24",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Très arrangeants ! Ouvert les jours fériés et les dimanches, toute la journée.",
+        "langue": "fr",
+        "date": "2026-11-22",
+        "auteur": "Söse G",
+        "auteur_lien": "https://www.google.com/maps/contrib/105359886298569812802/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pnMVJGcFFObU56Vm05R2NVdHhWblY0ZFVWQ05sRRAB!2m1!1s0x47fdbebf0bfed283:0x7d3980f089c7cd24"
+      },
+      {
+        "note": 5,
+        "texte": "Très bon acceuil et très sympas",
+        "langue": "fr",
+        "date": "2026-09-30",
+        "auteur": "Sylvain Lebreton",
+        "auteur_lien": "https://www.google.com/maps/contrib/110328045913942686757/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25JM1p6aEdiVGRHU25sbFZWWjZielphYzFJMlgyYxAB!2m1!1s0x47fdbebf0bfed283:0x7d3980f089c7cd24"
+      },
+      {
+        "note": 5,
+        "texte": "J'y retire régulièrement des colis  , l'accueil est toujours fort agréable  , je pense que maintenant je ferai aussi des achats dans le magasin, parce qu' ils sont super gentils  , merci à vous  , Denis FEREY",
+        "langue": "fr",
+        "date": "2026-09-15",
+        "auteur": "Denis FEREY",
+        "auteur_lien": "https://www.google.com/maps/contrib/107089219982651703393/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pOTVpVMVhhWE5yY1d4V1pTMTFNMjh4T0VSWmRsRRAB!2m1!1s0x47fdbebf0bfed283:0x7d3980f089c7cd24"
+      },
+      {
+        "note": 2,
+        "texte": "Le gars est sympa mais les prix sont beaucoup trop élevés !",
+        "langue": "fr",
+        "date": "2026-06-21",
+        "auteur": "Cédric Drouin",
+        "auteur_lien": "https://www.google.com/maps/contrib/117834037128653736869/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21NMU5VMUtZM05VVTJsdFowUldhVTVZUVZORFZrRRAB!2m1!1s0x47fdbebf0bfed283:0x7d3980f089c7cd24"
+      },
+      {
+        "note": 5,
+        "texte": "Commerce très sympa, ouvert 24/24 indiqué sur internet, le patron est super sympa, pour des courses de dernière minutes à la sortie du Futuroscope je recommande, à un peu moins de 20min en voiture.",
+        "langue": "fr",
+        "date": "2026-05-16",
+        "auteur": "David Cribz",
+        "auteur_lien": "https://www.google.com/maps/contrib/110570788386487004419/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2taR2FHaDVPV3N4YWtGcmJrSlhWVXg0YWtNMGVuYxAB!2m1!1s0x47fdbebf0bfed283:0x7d3980f089c7cd24"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-24",
+    "options": {
+      "delivery": true,
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Coop — Commerce d'alimentation à Poitiers",
+    "meta_titre": "Coop à Poitiers : horaires, avis, téléphone",
+    "meta_description": "Coop, commerce d'alimentation à Poitiers : horaires d'ouverture, note Google 4,8/5 (146 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Coop est un commerce d'alimentation au 53 Place des Templiers, à Poitiers. Ouvert sept jours sur sept au relevé du 24 décembre 2026. Téléphone : 05 49 61 15 62. Note Google : 4,8 sur 5 pour 146 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Coop en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Supérette », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 24 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Coop",
+        "paragraphes": [
+          "Proposé : livraison.",
+          "Non proposé selon la fiche Google : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 24 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 53 Place des Templiers, 86000 Poitiers.",
+          "Coordonnées GPS : 46.57496, 0.37901. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Coop",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 05 49 61 15 62, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Coop",
+        "paragraphes": [
+          "Note de 4,8 sur 5 pour 146 avis Google au relevé du 24 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Coop ?",
+        "r": "Au relevé du 24 décembre 2026, Coop était ouvert sept jours sur sept. Dans le détail — lundi : de 8 h à 21 h ; mardi : de 8 h à 21 h ; mercredi : de 8 h à 21 h ; jeudi : de 8 h à 21 h ; vendredi : de 8 h à 21 h ; samedi : de 8 h à 21 h ; dimanche : de 8 h à 20 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Coop est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Coop est ouvert de 8 h à 20 h (horaires relevés le 24 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Coop ?",
+        "r": "Coop se trouve 53 Pl. des Templiers, 86000 Poitiers. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Coop ?",
+        "r": "Par téléphone au 05 49 61 15 62, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Coop propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 24 décembre 2026) — livraison : oui."
+      },
+      {
+        "q": "Coop est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-24"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-24"
+  }
+}

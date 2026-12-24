@@ -1,5 +1,151 @@
 [
   {
+    "date": "2026-12-24T12:22:19.645Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJBxmnr4GMrBIR_-06vfIhWhk",
+    "nom": "Le Meilleur de nos Fermes",
+    "url": "/commerces-alimentation/lamagdelaine/le-meilleur-de-nos-fermes/"
+  },
+  {
+    "date": "2026-12-24T12:22:19.594Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJ6bsIufF560cRz_Z98MQ0iYk",
+    "nom": "La Terrasse du Barrois",
+    "url": "/restaurants/combles-en-barrois/la-terrasse-du-barrois/"
+  },
+  {
+    "date": "2026-12-24T12:22:19.542Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJ25F_GDmvthIR9UZcrIaShOc",
+    "nom": "Carrefour express Saint-Lazare",
+    "url": "/commerces-alimentation/montpellier/carrefour-express-saint-lazare/"
+  },
+  {
+    "date": "2026-12-24T12:22:19.491Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJZ4w_gVrAyRIR8-m66UPgGeA",
+    "nom": "Marché puces les Arnavaux",
+    "url": "/commerces-alimentation/marseille/marche-puces-les-arnavaux/"
+  },
+  {
+    "date": "2026-12-24T12:22:19.412Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJ4yU30xhN6EcRqxSvXWFz4do",
+    "nom": "SUPERJET Laon",
+    "url": "/garages-automobile/laon/superjet-laon/"
+  },
+  {
+    "date": "2026-12-24T12:22:18.332Z",
+    "type": "retrait-410",
+    "id": "ChIJLb4pOFV_CEgRE0KQC64IBMI",
+    "nom": "Garage Najasa - Abiss Automobiles",
+    "url": "/garages-automobile/angers/garage-najasa-abiss-automobiles/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-24T12:22:18.344Z",
+    "type": "retrait-410",
+    "id": "ChIJjxyVDi_drRIR3C986ud3SDs",
+    "nom": "LOW COST PNEU 81",
+    "url": "/garages-automobile/le-sequestre/low-cost-pneu-81/",
+    "motif": "backlink jamais posé après 90 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-24T12:21:30.178Z",
+    "type": "backlink-absent",
+    "id": "ChIJsUBn49BT80cRvRyaZUEqazE",
+    "nom": "7J/7J Tabac Jean Jaurès: CBD PUFF VAPE SHOP NICKEL PHOTOCOPIE FDJ PMU",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-24T12:21:30.211Z",
+    "type": "backlink-absent",
+    "id": "ChIJ0VGSQ_iQi0cRTSQBqZY_RuQ",
+    "nom": "Bowling",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-24T12:21:30.245Z",
+    "type": "backlink-absent",
+    "id": "ChIJg9L-C7--_UcRJM3HifCAOX0",
+    "nom": "Coop",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-24T12:21:30.276Z",
+    "type": "backlink-absent",
+    "id": "ChIJha4j3lgDyRIR5us6lTk-RdA",
+    "nom": "PHARMACIE ROURE",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-24T12:21:30.313Z",
+    "type": "backlink-absent",
+    "id": "ChIJV9TqMCFTAUgRxl5V4wrAKVM",
+    "nom": "U Loisirs & Jardin Nieul Sur Mer",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-24T12:21:31.219Z",
+    "type": "backlink-externe",
+    "id": "ChIJdb0SOUZw5kcRlr-ugIp0fZI",
+    "nom": "Tang Frères",
+    "url": "https://www.tang-freres.fr/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-24T12:21:29.668Z",
+    "type": "publication",
+    "id": "ChIJ0VGSQ_iQi0cRTSQBqZY_RuQ",
+    "nom": "Bowling",
+    "url": "/loisirs-sport-culture/sevrier/bowling/",
+    "categorie": "loisirs-sport-culture",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-24T12:21:29.738Z",
+    "type": "publication",
+    "id": "ChIJha4j3lgDyRIR5us6lTk-RdA",
+    "nom": "PHARMACIE ROURE",
+    "url": "/pharmacies-opticiens/la-seyne-sur-mer/pharmacie-roure/",
+    "categorie": "pharmacies-opticiens",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-24T12:21:29.814Z",
+    "type": "publication",
+    "id": "ChIJg9L-C7--_UcRJM3HifCAOX0",
+    "nom": "Coop",
+    "url": "/commerces-alimentation/poitiers/coop/",
+    "categorie": "commerces-alimentation",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-24T12:21:29.880Z",
+    "type": "publication",
+    "id": "ChIJsUBn49BT80cRvRyaZUEqazE",
+    "nom": "7J/7J Tabac Jean Jaurès: CBD PUFF VAPE SHOP NICKEL PHOTOCOPIE FDJ PMU",
+    "url": "/cafes-bars/bourg-en-bresse/7j-7j-tabac-jean-jaures-cbd-puff-vape-shop-nickel-photocopie-fdj-pmu/",
+    "categorie": "cafes-bars",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-24T12:21:29.932Z",
+    "type": "publication",
+    "id": "ChIJV9TqMCFTAUgRxl5V4wrAKVM",
+    "nom": "U Loisirs & Jardin Nieul Sur Mer",
+    "url": "/jardinage-paysage/nieul-sur-mer/u-loisirs-jardin-nieul-sur-mer/",
+    "categorie": "jardinage-paysage",
+    "source": "google-places"
+  },
+  {
     "date": "2026-12-23T12:14:45.191Z",
     "type": "suggestion-soumise",
     "id": "ChIJLT5LDJa6rhIRDVK7OrvCg_0",

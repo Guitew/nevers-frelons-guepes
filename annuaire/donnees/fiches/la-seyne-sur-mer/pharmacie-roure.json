@@ -1,0 +1,301 @@
+{
+  "id": "ChIJha4j3lgDyRIR5us6lTk-RdA",
+  "slug": "pharmacie-roure",
+  "nom": "PHARMACIE ROURE",
+  "categorie": "pharmacies-opticiens",
+  "categorie_gmb": "Pharmacie",
+  "type_principal": "pharmacy",
+  "types": [
+    "pharmacy",
+    "veterinary_care",
+    "cosmetics_store",
+    "drugstore",
+    "consultant",
+    "point_of_interest",
+    "service",
+    "store",
+    "health",
+    "establishment"
+  ],
+  "ville": "La Seyne-sur-Mer",
+  "ville_slug": "la-seyne-sur-mer",
+  "adresse": {
+    "rue": "4 Avenue Frédéric Mistral",
+    "code_postal": "83500",
+    "departement": "83",
+    "region": "Provence-Alpes-Côte d'Azur",
+    "pays": "France",
+    "complete": "4 Av. Frédéric Mistral, 83500 La Seyne-sur-Mer"
+  },
+  "telephone": "04 94 10 92 00",
+  "geo": {
+    "latitude": 43.098686199999996,
+    "longitude": 5.884107900000001
+  },
+  "note": 4.4,
+  "avis": 83,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:30"
+        ],
+        [
+          "14:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:30"
+        ],
+        [
+          "14:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:30"
+        ],
+        [
+          "14:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:30"
+        ],
+        [
+          "14:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:30"
+        ],
+        [
+          "14:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Places assises accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=15007469750319770598&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-24T12:21:30.065Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-24"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-24",
+    "publication": "2026-12-24",
+    "maj": "2026-12-24"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-24",
+    "liste": [
+      {
+        "note": 1,
+        "texte": "A refusé de me délivrer un traitement que j’ai déjà pris plusieurs fois chez eux sous prétexte que l’ordonnance n’avait plus de trois mois.\nChose très courante dans mon cas puisqu’il s’agit d’une ordonnance réutilisable plusieurs fois.",
+        "langue": "fr",
+        "date": "2026-11-09",
+        "auteur": "Guillaume Villa",
+        "auteur_lien": "https://www.google.com/maps/contrib/105617598531398157329/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xWWVQyaEVOVjlYVHprNFUyaFFXbkp4WkhvMk5rRRAB!2m1!1s0x12c90358de23ae85:0xd0453e39953aebe6"
+      },
+      {
+        "note": 1,
+        "texte": "J'ai toujours bien aimé cette pharmacie. Cependant, il y me deux jours, une jeune pharmacienne a refusé de me vendre de l'ibuprofène pour une rage de dents, prétendant que cela ne me convenait pas, bien que j'aie insisté sur le fait que c'était le seul médicament qui me soulageait. Je trouve ce comportement inacceptable face à une personne qui souffre. C'est bien dommage, mais je ne reviendrai plus.",
+        "langue": "fr",
+        "date": "2026-10-12",
+        "auteur": "Viktoriia.",
+        "auteur_lien": "https://www.google.com/maps/contrib/106851278829716538102/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2kxSmNFZ3dhMHRuZFhKWVNscEVhM2hqYW1GNU0wRRAB!2m1!1s0x12c90358de23ae85:0xd0453e39953aebe6"
+      },
+      {
+        "note": 4,
+        "texte": "Accueil empreint d'empathie, Service très professionnel.\nPeu de personnel donc il faut attendre.\nLa.pharmacie est propre mais légèrement datée.",
+        "langue": "fr",
+        "date": "2026-10-05",
+        "auteur": "Nour Dupuis",
+        "auteur_lien": "https://www.google.com/maps/contrib/108074501784073474489/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2twc1ltZFdkVWRCTjBsVGIyaENjV2cyZUdOR2RXYxAB!2m1!1s0x12c90358de23ae85:0xd0453e39953aebe6"
+      },
+      {
+        "note": 5,
+        "texte": "Un pharmacien exceptionnel et une équipe formidable ! ⭐⭐⭐⭐⭐\n\nUne pharmacie de quartier comme on aimerait en trouver partout ! M. Roure est d’une gentillesse incroyable, tout comme l’ensemble de son équipe. Ils sont toujours accueillants, disponibles et surtout de très bons conseils.\n\nCe soir encore, j’ai eu besoin d’aide et le pharmacien a pris le temps de m’accompagner pour une téléconsultation, avec énormément de patience et de bienveillance. Il aurait très bien pu simplement me laisser me débrouiller, mais il a pris le temps nécessaire pour m’aider réellement.\n\nC’est exactement ce que j’attends d’un pharmacien : de l’écoute, de l’humain, de la compétence et le sentiment de ne pas être juste un client de passage.\n\nMerci à toute l’équipe pour votre gentillesse et votre disponibilité.\n\nUne vraie pharmacie de quartier, avec une vraie âme. Je recommande les yeux fermés !",
+        "langue": "fr",
+        "date": "2026-08-20",
+        "auteur": "Anaïs et Vladimir Poirier",
+        "auteur_lien": "https://www.google.com/maps/contrib/108769355375041558067/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xkVFNFOW1TMko1Y1d0cllqRlJjMWx6V0hwRllsRRAB!2m1!1s0x12c90358de23ae85:0xd0453e39953aebe6"
+      },
+      {
+        "note": 5,
+        "texte": "Très bonne expérience dans cette pharmacie. Le monsieur au comptoir est vraiment très agréable, souriant et très conciliant. Un service client de qualité qui fait plaisir, je recommande cette pharmacie sans hésiter !",
+        "langue": "fr",
+        "date": "2026-08-09",
+        "auteur": "antoine zietek",
+        "auteur_lien": "https://www.google.com/maps/contrib/116785221433765443983/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205c1dGVldNVUo1TFd4M1JIQnhYMmxXYkZsMmNYYxAB!2m1!1s0x12c90358de23ae85:0xd0453e39953aebe6"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-24",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "garage gratuit"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "PHARMACIE ROURE — Pharmacie ou opticien à La Seyne-sur-Mer",
+    "meta_titre": "PHARMACIE ROURE à La Seyne-sur-Mer : horaires, avis",
+    "meta_description": "PHARMACIE ROURE, pharmacie ou opticien à La Seyne-sur-Mer : horaires d'ouverture, note Google 4,4/5 (83 avis), téléphone, adresse et itinéraire.",
+    "chapo": "PHARMACIE ROURE exerce l'activité de pharmacie ou opticien au 4 Avenue Frédéric Mistral, à La Seyne-sur-Mer. Ouvert tous les jours sauf le dimanche au relevé du 24 décembre 2026. Téléphone : 04 94 10 92 00. Note Google : 4,4 sur 5 pour 83 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "PHARMACIE ROURE en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Pharmacie », dans notre rubrique Pharmacie ou opticien.",
+          "D'après le relevé du 24 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de PHARMACIE ROURE",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : garage gratuit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 24 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 4 Avenue Frédéric Mistral, 83500 La Seyne-sur-Mer.",
+          "Coordonnées GPS : 43.09869, 5.88411. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter PHARMACIE ROURE",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 04 94 10 92 00, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de PHARMACIE ROURE",
+        "paragraphes": [
+          "Note de 4,4 sur 5 pour 83 avis Google au relevé du 24 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de PHARMACIE ROURE ?",
+        "r": "Au relevé du 24 décembre 2026, PHARMACIE ROURE était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 8 h 30 à 12 h 30 et de 14 h 30 à 19 h 30 ; mardi : de 8 h 30 à 12 h 30 et de 14 h 30 à 19 h 30 ; mercredi : de 8 h 30 à 12 h 30 et de 14 h 30 à 19 h 30 ; jeudi : de 8 h 30 à 12 h 30 et de 14 h 30 à 19 h 30 ; vendredi : de 8 h 30 à 12 h 30 et de 14 h 30 à 19 h 30 ; samedi : de 8 h 30 à 12 h 30 et de 14 h à 19 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "PHARMACIE ROURE est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 24 décembre 2026, PHARMACIE ROURE est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve PHARMACIE ROURE ?",
+        "r": "PHARMACIE ROURE se trouve 4 Av. Frédéric Mistral, 83500 La Seyne-sur-Mer. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter PHARMACIE ROURE ?",
+        "r": "Par téléphone au 04 94 10 92 00, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "PHARMACIE ROURE est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-24"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-24"
+  }
+}
