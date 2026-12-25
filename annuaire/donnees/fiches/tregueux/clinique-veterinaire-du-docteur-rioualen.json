@@ -1,0 +1,290 @@
+{
+  "id": "ChIJO47TEXIdDkgR6LgzuN167bo",
+  "slug": "clinique-veterinaire-du-docteur-rioualen",
+  "nom": "Clinique Vétérinaire du Docteur Rioualen",
+  "categorie": "veterinaires-animaux",
+  "categorie_gmb": "Soins vétérinaires",
+  "type_principal": "veterinary_care",
+  "types": [
+    "veterinary_care",
+    "pet_care",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Trégueux",
+  "ville_slug": "tregueux",
+  "adresse": {
+    "rue": "54 Rue du Gué Lambert",
+    "code_postal": "22950",
+    "departement": "22",
+    "region": "Bretagne",
+    "pays": "France",
+    "complete": "54 Rue du Gué Lambert, 22950 Trégueux"
+  },
+  "telephone": "02 96 78 03 30",
+  "geo": {
+    "latitude": 48.4945071,
+    "longitude": -2.7649546999999997
+  },
+  "note": 4.6,
+  "avis": 514,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=13469557153231780072&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-25T12:07:32.175Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-25"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-25",
+    "publication": "2026-12-25",
+    "maj": "2026-12-25"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-25",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Un immense merci à toute l’équipe vétérinaire ainsi qu’à Dr Rossillon, pour avoir pris soin de notre Pango jusqu’à son dernier souffle.\nMerci pour votre dévouement, votre douceur, votre bienveillance et votre accompagnement dans ces moments si douloureux.\nNous n’oublierons jamais ce que vous avez fait pour lui.",
+        "langue": "fr",
+        "date": "2026-12-04",
+        "auteur": "Nanane",
+        "auteur_lien": "https://www.google.com/maps/contrib/101691561190869279403/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pkWGFGbzBiMmN3Tm5wYWFrdFVTRUpJYjNrNE4zYxAB!2m1!1s0x480e1d7211d38e3b:0xbaed7addb833b8e8"
+      },
+      {
+        "note": 5,
+        "texte": "Je tiens à remercier toute votre équipe, depuis 14 et demie, d'avoir pris soin de mon petit kobe, je n'aurais pas espéré mieux pour lui. Je n'oublierai pas docteur le Nanck,docteur Roussillon, et docteur ferry qui à accompagné mon petit trésor à s'en aller avec une bienveillance, une humanité que j'oublierai jamais. Merci docteur. Mille fois merci. Je n'oublie pas tout le personnel, vous êtes tous très humain et surtout d'une gentillesse. Mille fois merci. Cordialement madame Bertrand",
+        "langue": "fr",
+        "date": "2026-10-31",
+        "auteur": "Catherine Bertrand",
+        "auteur_lien": "https://www.google.com/maps/contrib/101743435385753565957/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOS1dFNWFUM0pNUzNoU2JWUlFjelZZTUhaWloxRRAB!2m1!1s0x480e1d7211d38e3b:0xbaed7addb833b8e8"
+      },
+      {
+        "note": 5,
+        "texte": "Merci d'avoir pris note de notre tortue perdue - Guito le randonneur - et d'avoir dirigé ses bienfaiteurs vers nous. Notre singulière famille est au complet à nouveau.",
+        "langue": "fr",
+        "date": "2026-08-25",
+        "auteur": "G. G. (Q1 Workshops)",
+        "auteur_lien": "https://www.google.com/maps/contrib/102609468725238597644/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25KeUxWVnJYMlphUzA1TU5UQlpYMXA2ZEVzM1VXYxAB!2m1!1s0x480e1d7211d38e3b:0xbaed7addb833b8e8"
+      },
+      {
+        "note": 5,
+        "texte": "Je tiens à exprimer toute ma gratitude à l’équipe de la clinique vétérinaire de Tregeux pour l’accueil, la bienveillance et le grand professionnalisme dont ils ont fait preuve envers ma chienne patchouli . Leur écoute attentive et leurs soins attentionnés ont fait toute la différence. Merci pour votre dévouement et votre gentillesse, je recommande chaleureusement vos services ! Merci pour tous ❤️",
+        "langue": "fr",
+        "date": "2025-08-21",
+        "auteur": "Chloé Arya",
+        "auteur_lien": "https://www.google.com/maps/contrib/110893161959783042391/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tvM2RrRkVXbEI2UzNWcU9XNVJXbEZxTlhkWVUxRRAB!2m1!1s0x480e1d7211d38e3b:0xbaed7addb833b8e8"
+      },
+      {
+        "note": 5,
+        "texte": "Notre chat Mirage, a rencontré des soucis de santé, il a donc été hospitalisé durant 4jours.\nMr Rioualen en charge de lui est un Monsieur très gentil et à l’écoute.\n\nNous appelions tous les jours pour prendre des nouvelles, nous passions voir notre chat le soir avant la fermeture. Les assistantes ce sont super bien occupé de lui.\n\nUne jeune dame en particulier au cheveux brun nous a gentiment demander si nous voulons nous mettre dans une pièce à part et de rester un peu plus longtemps pour qu’on puisse profiter de votre notre matou.\n\nJe suis très contente de la prise en charge de nos animaux dans cette clinique vétérinaire.",
+        "langue": "fr",
+        "date": "2025-03-29",
+        "auteur": "Rose Ferchal",
+        "auteur_lien": "https://www.google.com/maps/contrib/115919854714814987812/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTUNJcVBXR2pnRRAB!2m1!1s0x480e1d7211d38e3b:0xbaed7addb833b8e8"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-25",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Clinique Vétérinaire du Docteur Rioualen — Vétérinaire et animaux à Trégueux",
+    "meta_titre": "Clinique Vétérinaire du Docteur Rioualen à Trégueux",
+    "meta_description": "Clinique Vétérinaire du Docteur Rioualen, vétérinaire et animaux à Trégueux : horaires d'ouverture, téléphone, adresse et itinéraire.",
+    "chapo": "Clinique Vétérinaire du Docteur Rioualen exerce l'activité de vétérinaire et animaux au 54 Rue du Gué Lambert, à Trégueux. Ouvert tous les jours sauf le dimanche au relevé du 25 décembre 2026. Téléphone : 02 96 78 03 30. Note Google : 4,6 sur 5 pour 514 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Clinique Vétérinaire du Docteur Rioualen en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Soins vétérinaires », dans notre rubrique Vétérinaire et animaux.",
+          "D'après le relevé du 25 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Clinique Vétérinaire du Docteur Rioualen",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 25 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 54 Rue du Gué Lambert, 22950 Trégueux.",
+          "Coordonnées GPS : 48.49451, -2.76495. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Clinique Vétérinaire du Docteur Rioualen",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 96 78 03 30, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Clinique Vétérinaire du Docteur Rioualen",
+        "paragraphes": [
+          "Note de 4,6 sur 5 pour 514 avis Google au relevé du 25 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Clinique Vétérinaire du Docteur Rioualen ?",
+        "r": "Au relevé du 25 décembre 2026, Clinique Vétérinaire du Docteur Rioualen était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 9 h à 12 h et de 14 h à 19 h ; mardi : de 9 h à 12 h et de 14 h à 19 h ; mercredi : de 9 h à 12 h et de 14 h à 19 h ; jeudi : de 9 h à 12 h et de 14 h à 19 h ; vendredi : de 9 h à 12 h et de 14 h à 19 h ; samedi : de 8 h 30 à 12 h et de 14 h à 17 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Clinique Vétérinaire du Docteur Rioualen est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 25 décembre 2026, Clinique Vétérinaire du Docteur Rioualen est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Clinique Vétérinaire du Docteur Rioualen ?",
+        "r": "Clinique Vétérinaire du Docteur Rioualen se trouve 54 Rue du Gué Lambert, 22950 Trégueux. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Clinique Vétérinaire du Docteur Rioualen ?",
+        "r": "Par téléphone au 02 96 78 03 30, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Clinique Vétérinaire du Docteur Rioualen est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-25"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-25"
+  }
+}

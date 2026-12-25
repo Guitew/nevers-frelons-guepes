@@ -1,0 +1,282 @@
+{
+  "id": "ChIJS8RfHpdlkUcR5__5_86dPn8",
+  "slug": "garage-claus",
+  "nom": "Garage Claus",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_repair",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Colmar",
+  "ville_slug": "colmar",
+  "adresse": {
+    "rue": "23 Chemin Scherersbrunnweg",
+    "code_postal": "68000",
+    "departement": "68",
+    "region": "Grand Est",
+    "pays": "France",
+    "complete": "23 Chem. Scherersbrunnweg, 68000 Colmar"
+  },
+  "telephone": "03 89 41 60 80",
+  "geo": {
+    "latitude": 48.0604047,
+    "longitude": 7.3536579
+  },
+  "note": 4.9,
+  "avis": 112,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:30",
+          "12:00"
+        ],
+        [
+          "13:30",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=9168939403756306407&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-25T12:07:32.175Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-25"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-25",
+    "publication": "2026-12-25",
+    "maj": "2026-12-25"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-25",
+    "liste": [
+      {
+        "note": 3,
+        "texte": "Je tiens à remercier chaleureusement le garage ANJ MOTORS pour la qualité de son travail et son professionnalisme. C’est un garage sérieux, fiable et digne de confiance. J’ai particulièrement apprécié leur accueil, leur disponibilité et surtout la qualité des prestations réalisées.",
+        "langue": "fr",
+        "date": "2026-12-12",
+        "auteur": "Oswald Aremon",
+        "auteur_lien": "https://www.google.com/maps/contrib/102759487309060424884/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kTWRqSlNZa3B3TlVsaWQxVnRlSGxqZGtaNllWRRAB!2m1!1s0x479165971e5fc44b:0x7f3e9dcefff9ffe7"
+      },
+      {
+        "note": 5,
+        "texte": "Merci beaucoup !\nMa voiture avait un problème de puissance vers 18h. N'étant pas cliente habituelle, ils m'ont tout de même dépannée. Un grand merci à vous, j'ai pu rentrer en sécurité jusqu'à Mulhouse !",
+        "langue": "fr",
+        "date": "2025-12-16",
+        "auteur": "Sabrina",
+        "auteur_lien": "https://www.google.com/maps/contrib/114121973803829597302/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xsbGVqRlBiRTlXVmxWTFJHdEhURzVGWWtGSGFrRRAB!2m1!1s0x479165971e5fc44b:0x7f3e9dcefff9ffe7"
+      },
+      {
+        "note": 5,
+        "texte": "Une expérience client absolument parfaite ! Dès l'arrivée, on sent le sérieux et le professionnalisme. L'accueil est très agréable et l'endroit est d'une propreté impeccable. J'ai été particulièrement impressionné par le garagiste : il a un sens de l'observation incroyable et c'est un expert qui connaît son métier sur le bout des doigts. Les réparations sont de grande qualité, le travail est soigné et efficace. Je suis plus que satisfait et je sais désormais à qui confier ma voiture. Un grand merci !",
+        "langue": "fr",
+        "date": "2025-09-30",
+        "auteur": "Jérémy Future (JFuture)",
+        "auteur_lien": "https://www.google.com/maps/contrib/107179850891551299869/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25KRFZrNXlaMlJ4Wkdkc2QxOTNXblpzYUVkWU1FRRAB!2m1!1s0x479165971e5fc44b:0x7f3e9dcefff9ffe7"
+      },
+      {
+        "note": 5,
+        "texte": "Voiture prise en urgence avant son départ en vacances, merci mille fois pour votre gentillesse !! Démarreur, biellette et autres pour un tarif tout à fait raisonnable et un travail rapide et de qualité. Si vous êtes d'accord, nous restons clients chez vous, à Colmar :) !!",
+        "langue": "fr",
+        "date": "2024-08-30",
+        "auteur": "Myla Myla",
+        "auteur_lien": "https://www.google.com/maps/contrib/102990257311180154837/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUQ3djZPbzhnRRAB!2m1!1s0x479165971e5fc44b:0x7f3e9dcefff9ffe7"
+      },
+      {
+        "note": 5,
+        "texte": "Toujours de très bons conseils lorsque j'amène mon ancienne,  une 4 chevaux de 1957. Ils s'occupent de l'entretien et des réparations ponctuelles. Ils ne poussent pas à la consommation et donnent volontiers des trucs pour des réparations simples.",
+        "langue": "fr",
+        "date": "2024-05-22",
+        "auteur": "Thomas B",
+        "auteur_lien": "https://www.google.com/maps/contrib/115796876919931963573/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURUcExfa0VBEAE!2m1!1s0x479165971e5fc44b:0x7f3e9dcefff9ffe7"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-25",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Garage Claus — Garage et automobile à Colmar",
+    "meta_titre": "Garage Claus à Colmar : horaires, avis, téléphone",
+    "meta_description": "Garage Claus, garage et automobile à Colmar : horaires d'ouverture, note Google 4,9/5 (112 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Garage Claus exerce l'activité de garage et automobile au 23 Chemin Scherersbrunnweg, à Colmar. Fermé le samedi et le dimanche au relevé du 25 décembre 2026. Téléphone : 03 89 41 60 80. Note Google : 4,9 sur 5 pour 112 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Garage Claus en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 25 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Garage Claus",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 25 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 23 Chemin Scherersbrunnweg, 68000 Colmar.",
+          "Coordonnées GPS : 48.06040, 7.35366. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Garage Claus",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 89 41 60 80, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Garage Claus",
+        "paragraphes": [
+          "Note de 4,9 sur 5 pour 112 avis Google au relevé du 25 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Garage Claus ?",
+        "r": "Au relevé du 25 décembre 2026, Garage Claus était fermé le samedi et le dimanche. Dans le détail — lundi : de 7 h 30 à 12 h et de 13 h 30 à 19 h ; mardi : de 7 h 30 à 12 h et de 13 h 30 à 19 h ; mercredi : de 7 h 30 à 12 h et de 13 h 30 à 19 h ; jeudi : de 7 h 30 à 12 h et de 13 h 30 à 19 h ; vendredi : de 7 h 30 à 12 h et de 13 h 30 à 19 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Garage Claus est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 25 décembre 2026, Garage Claus est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Garage Claus ?",
+        "r": "Garage Claus se trouve 23 Chem. Scherersbrunnweg, 68000 Colmar. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Garage Claus ?",
+        "r": "Par téléphone au 03 89 41 60 80, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Garage Claus est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-25"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-25"
+  }
+}

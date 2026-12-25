@@ -1,0 +1,299 @@
+{
+  "id": "ChIJVZcMsqAO5EcRKx45UZ2kM7I",
+  "slug": "la-pierrotine",
+  "nom": "La Pierrotine",
+  "categorie": "boulangeries-patisseries",
+  "categorie_gmb": "Boulangerie",
+  "type_principal": "bakery",
+  "types": [
+    "bakery",
+    "food_store",
+    "food",
+    "point_of_interest",
+    "store",
+    "establishment"
+  ],
+  "ville": "Lèves",
+  "ville_slug": "leves",
+  "adresse": {
+    "rue": "2 Rue Antoine de Saint-Exupéry",
+    "code_postal": "28300",
+    "departement": "28",
+    "region": "Centre-Val de Loire",
+    "pays": "France",
+    "complete": "2 Rue Antoine de Saint-Exupéry, 28300 Lèves"
+  },
+  "telephone": "02 37 36 66 42",
+  "geo": {
+    "latitude": 48.4696597,
+    "longitude": 1.4729432999999998
+  },
+  "note": 4.4,
+  "avis": 199,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "13:30"
+        ],
+        [
+          "15:30",
+          "19:15"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "13:00"
+        ],
+        [
+          "15:30",
+          "19:15"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "13:00"
+        ],
+        [
+          "15:30",
+          "19:15"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "13:00"
+        ],
+        [
+          "15:30",
+          "19:15"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "13:00"
+        ],
+        [
+          "15:30",
+          "19:15"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "12:45"
+        ]
+      ]
+    }
+  ],
+  "attributs": [],
+  "lien_google": "https://maps.google.com/?cid=12840787958142934571&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-25T12:07:32.175Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-25"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-25",
+    "publication": "2026-12-25",
+    "maj": "2026-12-25"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-25",
+    "liste": [
+      {
+        "note": 3,
+        "texte": "Boulangerie décevante : accueil froid avec parfois l’impression de déranger, viennoiseries et pâtisseries très traditionnelles et peu gourmandes. Le lavage du sol les dimanches matins alors que la boulangerie est encore ouverte rajoute à l’impression de déranger les employés … Seul point positif, le pain y est bon.",
+        "langue": "fr",
+        "date": "2026-11-29",
+        "auteur": "Laura Malandain",
+        "auteur_lien": "https://www.google.com/maps/contrib/107620410360908966711/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25GcVdVSkdSR0Z4T1RkM05YcFhRVmxtTUVJMGRGRRAB!2m1!1s0x47e40ea0b20c9755:0xb233a49d51391e2b"
+      },
+      {
+        "note": 1,
+        "texte": "Bonsoir.\n\nJe suis déçue de constater que ma boule de pain n'est pas cuite à cœur. La mie est encore crue, ce qui la rend difficile à manger. C'est dommage, car on attend d'avoir du pain bien cuit lorsqu'on en achète. J'espère que cela sera pris en compte pour les prochaines fois. La qualité se dégrade de plus en plus.",
+        "langue": "fr",
+        "date": "2026-11-09",
+        "auteur": "Camille Pouteau",
+        "auteur_lien": "https://www.google.com/maps/contrib/114363304032984188306/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tSMFMxWlVlWEZUWVZrdFJqbDNRM2x5TlRKSU5XYxAB!2m1!1s0x47e40ea0b20c9755:0xb233a49d51391e2b"
+      },
+      {
+        "note": 5,
+        "texte": "C'est toujours un plaisir de commander de si bons gâteaux dans cette boutique. Merci aux pâtissiers qui font un excellent travail. Mme Sadilleck",
+        "langue": "fr",
+        "date": "2026-09-08",
+        "auteur": "karine sadilleck",
+        "auteur_lien": "https://www.google.com/maps/contrib/106486326630555596326/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2sxNldFaEhkR1l0T0RkelRFNTNibmhOTURadFNHYxAB!2m1!1s0x47e40ea0b20c9755:0xb233a49d51391e2b"
+      },
+      {
+        "note": 5,
+        "texte": "Les baguettes sont délicieuses et je pourrais en manger tous les jours sans me lasser. Le gâteau d'anniversaire décoré pour mon fils était également très artistique et magnifique. J'avais peur d'aller au magasin, me demandant si le regard noir de la vendeuse était dû à ma nationalité japonaise et à mes traits asiatiques. Mais maintenant, j'ai remarqué que plusieurs personnes ont commenté l'attitude de la vendeuse, alors je me suis dit que c'était peut-être juste son style. C'est délicieux, alors j'aimerais y retourner.",
+        "langue": "fr",
+        "date": "2025-09-23",
+        "auteur": "Aya FOZ",
+        "auteur_lien": "https://www.google.com/maps/contrib/101666950505722259558/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pVeWMwcG9ORkJRTmxrNWJuUlhjVWhvVlRSV2VHYxAB!2m1!1s0x47e40ea0b20c9755:0xb233a49d51391e2b"
+      },
+      {
+        "note": 5,
+        "texte": "Entièrement satisfait de La Pierrotine comme à chaque fois que nous commandons chez eux. Encore une bonne et belle réalisation qui a régalé nos papilles. Nous recommandons vivement La Pierrotine. Au plaisir pour d'autres commandes.",
+        "langue": "fr",
+        "date": "2023-06-14",
+        "auteur": "Julie Chauveau",
+        "auteur_lien": "https://www.google.com/maps/contrib/107267920535456173265/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUR4X2ZuU21BRRAB!2m1!1s0x47e40ea0b20c9755:0xb233a49d51391e2b"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-25",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "takeout": true,
+      "delivery": false
+    },
+    "paiement": [
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "La Pierrotine — Boulangerie-pâtisserie à Lèves",
+    "meta_titre": "La Pierrotine à Lèves : horaires, avis, téléphone",
+    "meta_description": "La Pierrotine, boulangerie-pâtisserie à Lèves : horaires d'ouverture, note Google 4,4/5 (199 avis), téléphone, adresse et itinéraire.",
+    "chapo": "La Pierrotine, boulangerie-pâtisserie au 2 Rue Antoine de Saint-Exupéry, à Lèves. Ouvert tous les jours sauf le mercredi au relevé du 25 décembre 2026. Téléphone : 02 37 36 66 42. Note Google : 4,4 sur 5 pour 199 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "La Pierrotine en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Boulangerie », dans notre rubrique Boulangerie-pâtisserie.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 25 décembre 2026, l'établissement est ouvert tous les jours sauf le mercredi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de La Pierrotine",
+        "paragraphes": [
+          "Proposé : à emporter.",
+          "Non proposé selon la fiche Google : livraison.",
+          "Moyens de paiement déclarés : carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 25 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 2 Rue Antoine de Saint-Exupéry, 28300 Lèves.",
+          "Coordonnées GPS : 48.46966, 1.47294. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter La Pierrotine",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 37 36 66 42, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de La Pierrotine",
+        "paragraphes": [
+          "Note de 4,4 sur 5 pour 199 avis Google au relevé du 25 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de La Pierrotine ?",
+        "r": "Au relevé du 25 décembre 2026, La Pierrotine était ouvert tous les jours sauf le mercredi. Dans le détail — lundi : de 7 h à 13 h 30 et de 15 h 30 à 19 h 15 ; mardi : de 7 h à 13 h et de 15 h 30 à 19 h 15 ; mercredi : fermé ; jeudi : de 7 h à 13 h et de 15 h 30 à 19 h 15 ; vendredi : de 7 h à 13 h et de 15 h 30 à 19 h 15 ; samedi : de 7 h à 13 h et de 15 h 30 à 19 h 15 ; dimanche : de 7 h à 12 h 45. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "La Pierrotine est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, La Pierrotine est ouvert de 7 h à 12 h 45 (horaires relevés le 25 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve La Pierrotine ?",
+        "r": "La Pierrotine se trouve 2 Rue Antoine de Saint-Exupéry, 28300 Lèves. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter La Pierrotine ?",
+        "r": "Par téléphone au 02 37 36 66 42, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "La Pierrotine propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 25 décembre 2026) — vente à emporter : oui ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de La Pierrotine ?",
+        "r": "Google classe La Pierrotine au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      }
+    ],
+    "genere_le": "2026-12-25"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-25"
+  }
+}

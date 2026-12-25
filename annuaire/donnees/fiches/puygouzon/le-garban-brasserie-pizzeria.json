@@ -1,0 +1,329 @@
+{
+  "id": "ChIJVRjod6LnrRIRpWTF-siJw4A",
+  "slug": "le-garban-brasserie-pizzeria",
+  "nom": "Le Garban Brasserie Pizzeria",
+  "categorie": "restaurants",
+  "categorie_gmb": "Restaurant",
+  "type_principal": "restaurant",
+  "types": [
+    "restaurant",
+    "brewery",
+    "bar",
+    "manufacturer",
+    "food",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Puygouzon",
+  "ville_slug": "puygouzon",
+  "adresse": {
+    "rue": "8 Avenue de Garban",
+    "code_postal": "81990",
+    "departement": "81",
+    "region": "Occitanie",
+    "pays": "France",
+    "complete": "8 Av. de Garban, 81990 Puygouzon"
+  },
+  "telephone": "05 63 60 01 88",
+  "geo": {
+    "latitude": 43.891838,
+    "longitude": 2.1647391
+  },
+  "note": 4.3,
+  "avis": 153,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "15:00"
+        ],
+        [
+          "18:00",
+          "23:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "15:00"
+        ],
+        [
+          "18:00",
+          "23:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "15:00"
+        ],
+        [
+          "18:00",
+          "23:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "15:00"
+        ],
+        [
+          "18:00",
+          "23:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "15:00"
+        ],
+        [
+          "18:00",
+          "23:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant",
+    "Places assises accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=9278411153607058597&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-25T12:07:32.175Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-25"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-25",
+    "publication": "2026-12-25",
+    "maj": "2026-12-25"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-25",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Nous avons mangé dans cette pizzeria et avons passé un bon moment avec les propriétaires très sympathiques. Les pizzas sont très bonnes, faites totalement maison avec des produits de qualité. On s'est régalé pour un prix très raisonnable. Petite cerise sur legatea6, le patron nous a offert un petit digestif après l'addition, bien sympa. N'hésitez pas, c'est une bonne adresse !",
+        "langue": "fr",
+        "date": "2026-11-03",
+        "auteur": "Philippe Belzunces",
+        "auteur_lien": "https://www.google.com/maps/contrib/114200628062664097942/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25Kc2JGa3hiWGR3VWxKSlpGOHdVakJUTFhCV2JIYxAB!2m1!1s0x12ade7a277e81855:0x80c389c8fac564a5"
+      },
+      {
+        "note": 5,
+        "texte": "Je recommande! A chaque fois c’est un délice. La cuisine autant que le service son impeccable ☺️",
+        "langue": "fr",
+        "date": "2026-10-13",
+        "auteur": "Maeva Manileve",
+        "auteur_lien": "https://www.google.com/maps/contrib/107621044002235796238/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tGbFEzTlpVMFF3V0ZSeGIzTnlaV1F3UjNKeU4yYxAB!2m1!1s0x12ade7a277e81855:0x80c389c8fac564a5"
+      },
+      {
+        "note": 4,
+        "texte": "Nous avons mangé aujourd'hui au garban, les pizzas sont excellentes, pour moi une des meilleures pizzeria des environs d'Albi, la formule Demi pizza salade au choix sur la carte a 16 euros et top, les cafés gourmands sont super, nous reviendrons c'est sur..",
+        "langue": "fr",
+        "date": "2026-09-12",
+        "auteur": "Christophe Maraguat",
+        "auteur_lien": "https://www.google.com/maps/contrib/110449205104499582308/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT210aFZERnVXWFoyYVVWb1gybDJUemRvTm5SbWQyYxAB!2m1!1s0x12ade7a277e81855:0x80c389c8fac564a5"
+      },
+      {
+        "note": 4,
+        "texte": "Petit restaurant traditionnel. Excellente cuisine, assiettes bien garnies, cuissons parfaites.",
+        "langue": "fr",
+        "date": "2026-02-23",
+        "auteur": "Nicolas Rudeau",
+        "auteur_lien": "https://www.google.com/maps/contrib/118396094845873396346/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s1c2JqbGFORzlYZG1KSk5uaDRkV1ppY3pKRFJXYxAB!2m1!1s0x12ade7a277e81855:0x80c389c8fac564a5"
+      },
+      {
+        "note": 4,
+        "texte": "J'ai testé récemment ce restaurant.\nDes produits frais, du terroir et cuisine fait maison !\nJ'ai beaucoup aimé le burger tarnais excellent !\nLe magret de canard était aussi très bon !\nPar contre petit bémol pour le service un peu long à mon goût et je n'ai pas aimé les desserts.\nSinon dans l'ensemble je recommande et je pense revenir ou tester à emporter",
+        "langue": "fr",
+        "date": "2023-09-01",
+        "auteur": "Marie CHABBERT",
+        "auteur_lien": "https://www.google.com/maps/contrib/108542911893693596964/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURwXzQya1V3EAE!2m1!1s0x12ade7a277e81855:0x80c389c8fac564a5"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-25",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "curbsidePickup": true,
+      "reservable": true,
+      "outdoorSeating": true,
+      "servesBrunch": false,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesVegetarianFood": true,
+      "servesCoffee": true,
+      "servesBeer": true,
+      "servesWine": true,
+      "servesCocktails": true,
+      "menuForChildren": true,
+      "goodForChildren": true,
+      "goodForGroups": true,
+      "goodForWatchingSports": true,
+      "liveMusic": true,
+      "allowsDogs": true,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Le Garban Brasserie Pizzeria — Restaurant à Puygouzon",
+    "meta_titre": "Le Garban Brasserie Pizzeria à Puygouzon : horaires, avis",
+    "meta_description": "Le Garban Brasserie Pizzeria, restaurant à Puygouzon : horaires d'ouverture, note Google 4,3/5 (153 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Le Garban Brasserie Pizzeria, restaurant au 8 Avenue de Garban, à Puygouzon. Fermé le lundi et le dimanche au relevé du 25 décembre 2026. Téléphone : 05 63 60 01 88. Note Google : 4,3 sur 5 pour 153 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Le Garban Brasserie Pizzeria en quelques mots",
+        "paragraphes": [
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 25 décembre 2026, l'établissement est fermé le lundi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Le Garban Brasserie Pizzeria",
+        "paragraphes": [
+          "Proposé : sur place, à emporter, retrait en voiture, réservation possible, terrasse, déjeuner, dîner, plats végétariens, café, bière, vin, cocktails, menu enfant, adapté aux enfants, adapté aux groupes, retransmissions sportives, musique live, chiens acceptés et toilettes.",
+          "Non proposé selon la fiche Google : livraison et brunch.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 25 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 8 Avenue de Garban, 81990 Puygouzon.",
+          "Coordonnées GPS : 43.89184, 2.16474. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Le Garban Brasserie Pizzeria",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 05 63 60 01 88, ou directement sur place aux horaires d'ouverture.",
+          "La fiche Google indique que la réservation est possible."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Le Garban Brasserie Pizzeria",
+        "paragraphes": [
+          "Note de 4,3 sur 5 pour 153 avis Google au relevé du 25 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Le Garban Brasserie Pizzeria ?",
+        "r": "Au relevé du 25 décembre 2026, Le Garban Brasserie Pizzeria était fermé le lundi et le dimanche. Dans le détail — lundi : fermé ; mardi : de 10 h à 15 h et de 18 h à 23 h 30 ; mercredi : de 10 h à 15 h et de 18 h à 23 h 30 ; jeudi : de 10 h à 15 h et de 18 h à 23 h 30 ; vendredi : de 10 h à 15 h et de 18 h à 23 h 30 ; samedi : de 10 h à 15 h et de 18 h à 23 h 30 ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Le Garban Brasserie Pizzeria est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 25 décembre 2026, Le Garban Brasserie Pizzeria est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Le Garban Brasserie Pizzeria ?",
+        "r": "Le Garban Brasserie Pizzeria se trouve 8 Av. de Garban, 81990 Puygouzon. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Le Garban Brasserie Pizzeria ?",
+        "r": "Par téléphone au 05 63 60 01 88, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez Le Garban Brasserie Pizzeria ?",
+        "r": "Oui, la fiche Google de Le Garban Brasserie Pizzeria indique que la réservation est possible, par téléphone au 05 63 60 01 88."
+      },
+      {
+        "q": "Le Garban Brasserie Pizzeria propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 25 décembre 2026) — vente à emporter : oui ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de Le Garban Brasserie Pizzeria ?",
+        "r": "Google classe Le Garban Brasserie Pizzeria au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "Le Garban Brasserie Pizzeria est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-25"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-25"
+  }
+}

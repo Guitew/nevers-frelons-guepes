@@ -1,0 +1,311 @@
+{
+  "id": "ChIJETTU5H93_0cRx7LST3q47ks",
+  "slug": "la-fanole",
+  "nom": "La Fanole",
+  "categorie": "restaurants",
+  "categorie_gmb": "Restaurant",
+  "type_principal": "restaurant",
+  "types": [
+    "restaurant",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Coulounieix-Chamiers",
+  "ville_slug": "coulounieix-chamiers",
+  "adresse": {
+    "rue": "",
+    "code_postal": "24660",
+    "departement": "24",
+    "region": "Nouvelle-Aquitaine",
+    "pays": "France",
+    "complete": "plancheix, 24660 Coulounieix-Chamiers"
+  },
+  "telephone": "06 71 18 86 06",
+  "geo": {
+    "latitude": 45.1608527,
+    "longitude": 0.6798965
+  },
+  "note": 4.8,
+  "avis": 194,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "14:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "14:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "14:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "14:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "22:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "14:30"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant",
+    "Places assises accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=5471513432766460615&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-25T12:07:32.175Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-25"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-25",
+    "publication": "2026-12-25",
+    "maj": "2026-12-25"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-25",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Un très bon accueil. Nous avons bien mangé. Le service fut impeccable.\nPeut-être que la salle aurait pu être plus chaude.",
+        "langue": "fr",
+        "date": "2026-11-22",
+        "auteur": "Shimoda",
+        "auteur_lien": "https://www.google.com/maps/contrib/106276545850236748583/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21VM2FrTjRjbEJMY0hwSk0yNXpNRzFUVDI5TU1sRRAB!2m1!1s0x47ff777fe4d43411:0x4beeb87a4fd2b2c7"
+      },
+      {
+        "note": 5,
+        "texte": "Un bel endroit comme on les aime dans le Périgord, des plats simples et savoureux, pas de chichis dans l'assiette, que du bon, du goût, et des ingrédients mystères parfois... !\nOn recommande chaudement 😉",
+        "langue": "fr",
+        "date": "2026-11-13",
+        "auteur": "Jean-christophe CHARLES",
+        "auteur_lien": "https://www.google.com/maps/contrib/115507245113101580475/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xWQmIwUkdXVkpYTlcxWlNFNU5SSGhuUlRWdldGRRAB!2m1!1s0x47ff777fe4d43411:0x4beeb87a4fd2b2c7"
+      },
+      {
+        "note": 5,
+        "texte": "Lieu typiquement périgourdin ! Le cadre est super ! Il mériterait d'être un peu plus connu pour que la salle se remplisse ! L'accueil y est fort sympathique, la cuisine simple et familiale mais excellente ! Promis je reviendrai et j'ai déjà commencer à en parler autour de moi ! A tout bientôt !",
+        "langue": "fr",
+        "date": "2026-05-13",
+        "auteur": "Pierre Lacombe",
+        "auteur_lien": "https://www.google.com/maps/contrib/100011757305735707972/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21SMmRteHNPSEZzTlRCNmRGZEJTRmhvZGpoMGFYYxAB!2m1!1s0x47ff777fe4d43411:0x4beeb87a4fd2b2c7"
+      },
+      {
+        "note": 5,
+        "texte": "Excellent accueil. Lieu convivial et familial. Cuisine traditionnelle périgourdine. Très bon foie gras. Je recommande.",
+        "langue": "fr",
+        "date": "2025-08-04",
+        "auteur": "v Chambo",
+        "auteur_lien": "https://www.google.com/maps/contrib/118375341917859417624/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VOdUEwYmZFNHFTZzZRRRAB!2m1!1s0x47ff777fe4d43411:0x4beeb87a4fd2b2c7"
+      },
+      {
+        "note": 5,
+        "texte": "J'ai organisé mes 30 ans dans ce très joli domaine !\nUn accueil très chaleureux et conviviale, avec une cuisine locale fait maison.\nTous les invités et moi-même ont adorés et sont repartis ravis !\nEncore merci au propriétaire pour leur professionnalisme et gentillesse.\nJe recommande sans modération cette adresse (surtout leur fraisier) !",
+        "langue": "fr",
+        "date": "2025-05-12",
+        "auteur": "Lucas Lasserre",
+        "auteur_lien": "https://www.google.com/maps/contrib/117604534550144035348/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VMcUVuNHUwME8tWVF3EAE!2m1!1s0x47ff777fe4d43411:0x4beeb87a4fd2b2c7"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-25",
+    "prix": "PRICE_LEVEL_MODERATE",
+    "options": {
+      "dineIn": true,
+      "delivery": false,
+      "reservable": true,
+      "outdoorSeating": true,
+      "servesBreakfast": true,
+      "servesBrunch": false,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesCoffee": true,
+      "servesBeer": true,
+      "servesWine": true,
+      "servesCocktails": true,
+      "menuForChildren": true,
+      "goodForChildren": true,
+      "goodForGroups": true,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "La Fanole — Restaurant à Coulounieix-Chamiers",
+    "meta_titre": "La Fanole à Coulounieix-Chamiers : horaires, avis, téléphone",
+    "meta_description": "La Fanole, restaurant à Coulounieix-Chamiers : horaires d'ouverture, note Google 4,8/5 (194 avis), téléphone, adresse et itinéraire.",
+    "chapo": "La Fanole est un restaurant à Coulounieix-Chamiers. Ouvert sept jours sur sept au relevé du 25 décembre 2026. Téléphone : 06 71 18 86 06. Note Google : 4,8 sur 5 pour 194 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "La Fanole en quelques mots",
+        "paragraphes": [
+          "Niveau de prix indiqué sur la fiche Google : €€ (modéré).",
+          "D'après le relevé du 25 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de La Fanole",
+        "paragraphes": [
+          "Proposé : sur place, réservation possible, terrasse, petit-déjeuner, déjeuner, dîner, café, bière, vin, cocktails, menu enfant, adapté aux enfants, adapté aux groupes et toilettes.",
+          "Non proposé selon la fiche Google : livraison et brunch.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 25 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé, 24660 Coulounieix-Chamiers.",
+          "Coordonnées GPS : 45.16085, 0.67990. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter La Fanole",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 06 71 18 86 06, ou directement sur place aux horaires d'ouverture.",
+          "La fiche Google indique que la réservation est possible."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de La Fanole",
+        "paragraphes": [
+          "Note de 4,8 sur 5 pour 194 avis Google au relevé du 25 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de La Fanole ?",
+        "r": "Au relevé du 25 décembre 2026, La Fanole était ouvert sept jours sur sept. Dans le détail — lundi : de 12 h à 14 h 30 ; mardi : de 12 h à 14 h 30 ; mercredi : de 12 h à 14 h 30 ; jeudi : de 12 h à 14 h 30 ; vendredi : de 12 h à 22 h ; samedi : de 12 h à 22 h ; dimanche : de 12 h à 14 h 30. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "La Fanole est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, La Fanole est ouvert de 12 h à 14 h 30 (horaires relevés le 25 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve La Fanole ?",
+        "r": "La Fanole se trouve plancheix, 24660 Coulounieix-Chamiers. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter La Fanole ?",
+        "r": "Par téléphone au 06 71 18 86 06, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez La Fanole ?",
+        "r": "Oui, la fiche Google de La Fanole indique que la réservation est possible, par téléphone au 06 71 18 86 06."
+      },
+      {
+        "q": "La Fanole propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 25 décembre 2026) — livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de La Fanole ?",
+        "r": "Google classe La Fanole au niveau de prix €€ (modéré), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "La Fanole est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-25"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-25"
+  }
+}
