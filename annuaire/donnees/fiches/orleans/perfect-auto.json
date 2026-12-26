@@ -1,0 +1,270 @@
+{
+  "id": "ChIJHTInnyLl5EcRmZTjm48PQ4E",
+  "slug": "perfect-auto",
+  "nom": "Perfect'Auto",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_repair",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Orléans",
+  "ville_slug": "orleans",
+  "adresse": {
+    "rue": "61 Avenue de Saint-Mesmin",
+    "code_postal": "45000",
+    "departement": "45",
+    "region": "Centre-Val de Loire",
+    "pays": "France",
+    "complete": "61 Av. de Saint-Mesmin, 45000 Orléans"
+  },
+  "telephone": "09 53 74 46 50",
+  "geo": {
+    "latitude": 47.8869653,
+    "longitude": 1.8901710999999999
+  },
+  "note": 4.3,
+  "avis": 110,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "13:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=9314305563802440857&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-26T11:37:52.187Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-26"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-26",
+    "publication": "2026-12-26",
+    "maj": "2026-12-26"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-26",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "C'est quelqu'un de très bien et très ponctuel. Tout s'est passé exactement comme il l'avait décrit ; c'est une personne très sérieuse. La voiture est en très bon état ; j'ai fait le trajet de Madrid à Paris sans aucun problème, tout est en règle. Je le recommande vivement ! 👌 👍 Tout a été parfait. 👌 Veuillez m'excuser, je ne parle qu'espagnol ; pour le français, j'utilise un traducteur.",
+        "langue": "fr",
+        "date": "2026-11-30",
+        "auteur": "Abdelkader Bouhou",
+        "auteur_lien": "https://www.google.com/maps/contrib/117594938846678049367/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pRM1Z6UldhVXgzVVVrMlFtRmFaMDE1ZG01c2EzYxAB!2m1!1s0x47e4e5229f27321d:0x81430f8f9be39499"
+      },
+      {
+        "note": 1,
+        "texte": "UN GARAGE À FUIR !!!\n\n7 mois que ma voiture est chez eux et toujours rien ! Le pire dans tout ça, c'est qu'on me promet chaque semaine que « la semaine prochaine, ce sera bon ». Et cela dure depuis 7 mois !\n\nUn manque total de sérieux, de professionnalisme et de respect envers le client. Toujours les mêmes promesses, jamais de résultat ! Il faut constamment relancer et, au final, on se retrouve à attendre indéfiniment.\n\n7 mois pour réparer une voiture, c'est tout simplement inadmissible ! Si vous cherchez un garage fiable, honnête et capable de respecter ses engagements, passez votre chemin !\n\nUne véritable catastrophe, garage à fuir !",
+        "langue": "fr",
+        "date": "2026-11-27",
+        "auteur": "HULYA KOYUNCU",
+        "auteur_lien": "https://www.google.com/maps/contrib/104895205343556700808/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25rNGFVeFBZVmh6Vm5kaldGSnRPQzFMT1RaU1pIYxAB!2m1!1s0x47e4e5229f27321d:0x81430f8f9be39499"
+      },
+      {
+        "note": 5,
+        "texte": "Très bonne expérience dans ce garage, le personnel a été sérieux, la voiture conforme à l’annonce, tout s’est passé simplement et je suis satisfait.",
+        "langue": "fr",
+        "date": "2026-10-21",
+        "auteur": "Nabil Alioui",
+        "auteur_lien": "https://www.google.com/maps/contrib/107268088793608595306/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GdFJVY3hjVWR6UW13eGFIQXliR05oY0RCaU0yYxAB!2m1!1s0x47e4e5229f27321d:0x81430f8f9be39499"
+      },
+      {
+        "note": 5,
+        "texte": "Excellente transaction avec Perfect'Auto.\nNochan est professionnel et de confiance. Je recommande.",
+        "langue": "fr",
+        "date": "2026-09-04",
+        "auteur": "Bapt ROUSSEL",
+        "auteur_lien": "https://www.google.com/maps/contrib/116116234245824440611/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KT2RqbHVkMDVEU1UxVk9XWjZNMUEwTTI5U05YYxAB!2m1!1s0x47e4e5229f27321d:0x81430f8f9be39499"
+      },
+      {
+        "note": 1,
+        "texte": "J’ai envoyer un message y’a deux semaine sur le bon coin pour une voiture que j’avais vue mais il m’a répondu à mes premier message et par la suite j’ai jamais eu de retour et j’ai essayer de le contacter par téléphone mais il m’a jamais donner suite pour la voiture au lieu de me dire qu’il y avais déjà quelqu’un sur la voiture non il m’a laisser sans réponse je me suis acharner pour avoir une réponse bah écouter je suis dessus car c’est une voiture que je voulais absolument ! bah je recommande vraiment pas du tout",
+        "langue": "fr",
+        "date": "2025-09-20",
+        "auteur": "Clémence Provaux",
+        "auteur_lien": "https://www.google.com/maps/contrib/109196105757943432974/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xWQk0xOXNYM0JvUmpWblJUWm5WVlJFVjI5WE9YYxAB!2m1!1s0x47e4e5229f27321d:0x81430f8f9be39499"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-26",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Perfect'Auto — Garage et automobile à Orléans",
+    "meta_titre": "Perfect'Auto à Orléans : horaires, avis, téléphone",
+    "meta_description": "Perfect'Auto, garage et automobile à Orléans : horaires d'ouverture, note Google 4,3/5 (110 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Perfect'Auto exerce l'activité de garage et automobile au 61 Avenue de Saint-Mesmin, à Orléans. Ouvert tous les jours sauf le dimanche au relevé du 26 décembre 2026. Téléphone : 09 53 74 46 50. Note Google : 4,3 sur 5 pour 110 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Perfect'Auto en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 26 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Perfect'Auto",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 26 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 61 Avenue de Saint-Mesmin, 45000 Orléans.",
+          "Coordonnées GPS : 47.88697, 1.89017. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Perfect'Auto",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 09 53 74 46 50, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Perfect'Auto",
+        "paragraphes": [
+          "Note de 4,3 sur 5 pour 110 avis Google au relevé du 26 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Perfect'Auto ?",
+        "r": "Au relevé du 26 décembre 2026, Perfect'Auto était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 8 h 30 à 19 h 30 ; mardi : de 8 h 30 à 19 h 30 ; mercredi : de 8 h 30 à 19 h 30 ; jeudi : de 8 h 30 à 19 h 30 ; vendredi : de 8 h 30 à 18 h ; samedi : de 8 h 30 à 13 h 30 ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Perfect'Auto est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 26 décembre 2026, Perfect'Auto est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Perfect'Auto ?",
+        "r": "Perfect'Auto se trouve 61 Av. de Saint-Mesmin, 45000 Orléans. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Perfect'Auto ?",
+        "r": "Par téléphone au 09 53 74 46 50, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Perfect'Auto est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-26"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-26"
+  }
+}

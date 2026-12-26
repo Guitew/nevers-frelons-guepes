@@ -1,5 +1,142 @@
 [
   {
+    "date": "2026-12-26T11:38:34.860Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJVRjod6LnrRIRpWTF-siJw4A",
+    "nom": "Le Garban Brasserie Pizzeria",
+    "url": "/restaurants/puygouzon/le-garban-brasserie-pizzeria/"
+  },
+  {
+    "date": "2026-12-26T11:38:34.794Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJVZcMsqAO5EcRKx45UZ2kM7I",
+    "nom": "La Pierrotine",
+    "url": "/boulangeries-patisseries/leves/la-pierrotine/"
+  },
+  {
+    "date": "2026-12-26T11:38:34.726Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJETTU5H93_0cRx7LST3q47ks",
+    "nom": "La Fanole",
+    "url": "/restaurants/coulounieix-chamiers/la-fanole/"
+  },
+  {
+    "date": "2026-12-26T11:38:34.661Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJS8RfHpdlkUcR5__5_86dPn8",
+    "nom": "Garage Claus",
+    "url": "/garages-automobile/colmar/garage-claus/"
+  },
+  {
+    "date": "2026-12-26T11:38:34.575Z",
+    "type": "suggestion-soumise",
+    "id": "ChIJO47TEXIdDkgR6LgzuN167bo",
+    "nom": "Clinique Vétérinaire du Docteur Rioualen",
+    "url": "/veterinaires-animaux/tregueux/clinique-veterinaire-du-docteur-rioualen/"
+  },
+  {
+    "date": "2026-12-26T11:38:33.813Z",
+    "type": "retrait-410",
+    "id": "ChIJea_xr0TzikcRqGOlJEoHwUo",
+    "nom": "THE SMOKER'S SHOP",
+    "url": "/mode-equipement-maison/grenoble/the-smoker-s-shop/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-26T11:37:52.300Z",
+    "type": "backlink-absent",
+    "id": "ChIJYy1VktPXB0gRXrO_-GDMLTg",
+    "nom": "Centre Athletis",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-26T11:37:52.344Z",
+    "type": "backlink-absent",
+    "id": "ChIJwxz_0B7r9EcRoJLVeGY1btg",
+    "nom": "Complexe de la Ficelle",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-26T11:37:52.396Z",
+    "type": "backlink-absent",
+    "id": "ChIJhwspI78A50cR8v0ZUp_KZn8",
+    "nom": "Dafy Moto Beauvais / Evolving Concept",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-26T11:37:52.470Z",
+    "type": "backlink-absent",
+    "id": "ChIJzdq4hZPd4EcRZ5v9SH15cCE",
+    "nom": "Gymnase Tony Parker",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-26T11:37:52.547Z",
+    "type": "backlink-absent",
+    "id": "ChIJHTInnyLl5EcRmZTjm48PQ4E",
+    "nom": "Perfect'Auto",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-26T11:37:52.917Z",
+    "type": "backlink-present",
+    "id": "ChIJ607rbeFh7UcRN8b6htDNbq0",
+    "nom": "Garage ALIS AUTO",
+    "url": "https://andpro.fr/vitrine-locale/garages-automobile/saint-apollinaire/garage-alis-auto/",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-26T11:37:51.580Z",
+    "type": "publication",
+    "id": "ChIJHTInnyLl5EcRmZTjm48PQ4E",
+    "nom": "Perfect'Auto",
+    "url": "/garages-automobile/orleans/perfect-auto/",
+    "categorie": "garages-automobile",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-26T11:37:51.695Z",
+    "type": "publication",
+    "id": "ChIJhwspI78A50cR8v0ZUp_KZn8",
+    "nom": "Dafy Moto Beauvais / Evolving Concept",
+    "url": "/garages-automobile/beauvais/dafy-moto-beauvais-evolving-concept/",
+    "categorie": "garages-automobile",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-26T11:37:51.800Z",
+    "type": "publication",
+    "id": "ChIJYy1VktPXB0gRXrO_-GDMLTg",
+    "nom": "Centre Athletis",
+    "url": "/loisirs-sport-culture/les-ponts-de-ce/centre-athletis/",
+    "categorie": "loisirs-sport-culture",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-26T11:37:51.913Z",
+    "type": "publication",
+    "id": "ChIJwxz_0B7r9EcRoJLVeGY1btg",
+    "nom": "Complexe de la Ficelle",
+    "url": "/loisirs-sport-culture/lyon/complexe-de-la-ficelle/",
+    "categorie": "loisirs-sport-culture",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-26T11:37:52.014Z",
+    "type": "publication",
+    "id": "ChIJzdq4hZPd4EcRZ5v9SH15cCE",
+    "nom": "Gymnase Tony Parker",
+    "url": "/loisirs-sport-culture/mont-saint-aignan/gymnase-tony-parker/",
+    "categorie": "loisirs-sport-culture",
+    "source": "google-places"
+  },
+  {
     "date": "2026-12-25T12:08:29.762Z",
     "type": "suggestion-soumise",
     "id": "ChIJsUBn49BT80cRvRyaZUEqazE",

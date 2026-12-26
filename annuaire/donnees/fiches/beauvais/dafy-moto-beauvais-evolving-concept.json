@@ -1,0 +1,281 @@
+{
+  "id": "ChIJhwspI78A50cR8v0ZUp_KZn8",
+  "slug": "dafy-moto-beauvais-evolving-concept",
+  "nom": "Dafy Moto Beauvais / Evolving Concept",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Magasin",
+  "type_principal": "store",
+  "types": [
+    "tire_shop",
+    "auto_parts_store",
+    "car_repair",
+    "car_dealer",
+    "store",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Beauvais",
+  "ville_slug": "beauvais",
+  "adresse": {
+    "rue": "18 Avenue Blaise Pascal",
+    "code_postal": "60000",
+    "departement": "60",
+    "region": "Hauts-de-France",
+    "pays": "France",
+    "complete": "18 Av. Blaise Pascal, 60000 Beauvais"
+  },
+  "telephone": "03 44 12 46 46",
+  "geo": {
+    "latitude": 49.417513199999995,
+    "longitude": 2.1135774
+  },
+  "note": 4.4,
+  "avis": 369,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=9180247676067380722&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-26T11:37:52.187Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-26"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-26",
+    "publication": "2026-12-26",
+    "maj": "2026-12-26"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-26",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Très agréable autant par téléphone qu au magasin\nA le coûte prix correct et hyper réactif\nMerci de la part du relou en street",
+        "langue": "fr",
+        "date": "2026-08-07",
+        "auteur": "Arnaud Froment",
+        "auteur_lien": "https://www.google.com/maps/contrib/108753321474782476285/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xOVFdWRjBjbWxLUjBOeVdVaG1jQzA0UkdwYVYzYxAB!2m1!1s0x47e700bf23290b87:0x7f66ca9f5219fdf2"
+      },
+      {
+        "note": 1,
+        "texte": "Ont les appels au téléphone et personne ne décroche ! Peut être surbooké ?",
+        "langue": "fr",
+        "date": "2026-07-30",
+        "auteur": "Francis Papimoto",
+        "auteur_lien": "https://www.google.com/maps/contrib/112620176608916656000/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tkeFluTmpielo0YzJSd2VWTlliVU5tYVhOU2NFRRAB!2m1!1s0x47e700bf23290b87:0x7f66ca9f5219fdf2"
+      },
+      {
+        "note": 5,
+        "texte": "Une équipe au top, aussi bien en boutique avec une vendeuse adorable, à l’écoute et solaire, qu’à l’atelier où les mécanos sont géniaux, patients et professionnels. Ça fait plaisir de voir une équipe comme ça ! À bientôt ^^",
+        "langue": "fr",
+        "date": "2025-10-11",
+        "auteur": "Thomas",
+        "auteur_lien": "https://www.google.com/maps/contrib/106490534235359808842/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xSbGJVVTFTREZMZUc0dFdGRTFjM0pPZW05SE5IYxAB!2m1!1s0x47e700bf23290b87:0x7f66ca9f5219fdf2"
+      },
+      {
+        "note": 5,
+        "texte": "Je recommande vivement vendredi 01/07/25 j’étais passé avec mon scooter TGB c’est pas leurs marques mais ils ont pris le temps de m’écouter et de changer la plaque d’immatriculation le même jour sans rendez-vous le même jour. La dame à l’accueil super sympa et son collègue qui avait regardé les éclairages. C’est des professionnels même s’ils ont pas des pièces mais ils s’occupe de vous ils disent jamais qu’ils ont pas le temps comme disent les autres.",
+        "langue": "fr",
+        "date": "2025-07-02",
+        "auteur": "Gabrielle Bisambu",
+        "auteur_lien": "https://www.google.com/maps/contrib/106058530095938511152/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xGRE5tbHFTVnBHYm1nd09FWkhZVlptU2toV2NHYxAB!2m1!1s0x47e700bf23290b87:0x7f66ca9f5219fdf2"
+      },
+      {
+        "note": 5,
+        "texte": "Je recommande vivement ce magasin de moto ! Mon expérience a été absolument parfaite, notamment grâce à l'accueil chaleureux et professionnel de Cédric. Il a pris le temps de bien comprendre mes besoins et m'a conseillé avec une expertise remarquable. L'ambiance du magasin est conviviale et on sent une véritable passion pour la moto. Un grand merci à Cédric et à toute l'équipe pour cette excellente expérience !\nA bientôt.",
+        "langue": "fr",
+        "date": "2025-05-11",
+        "auteur": "Safwaan SALAMA",
+        "auteur_lien": "https://www.google.com/maps/contrib/113378617682704234103/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VMU1p5LXlNNGFEVFp3EAE!2m1!1s0x47e700bf23290b87:0x7f66ca9f5219fdf2"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-26",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Dafy Moto Beauvais / Evolving Concept — Garage et automobile à Beauvais",
+    "meta_titre": "Dafy Moto Beauvais / Evolving Concept à Beauvais",
+    "meta_description": "Dafy Moto Beauvais / Evolving Concept, garage et automobile à Beauvais : horaires d'ouverture, téléphone, adresse et itinéraire.",
+    "chapo": "Dafy Moto Beauvais / Evolving Concept, garage et automobile au 18 Avenue Blaise Pascal, à Beauvais. Fermé le lundi et le dimanche au relevé du 26 décembre 2026. Téléphone : 03 44 12 46 46. Note Google : 4,4 sur 5 pour 369 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Dafy Moto Beauvais / Evolving Concept en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Magasin », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 26 décembre 2026, l'établissement est fermé le lundi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Dafy Moto Beauvais / Evolving Concept",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 26 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 18 Avenue Blaise Pascal, 60000 Beauvais.",
+          "Coordonnées GPS : 49.41751, 2.11358. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Dafy Moto Beauvais / Evolving Concept",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 44 12 46 46, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Dafy Moto Beauvais / Evolving Concept",
+        "paragraphes": [
+          "Note de 4,4 sur 5 pour 369 avis Google au relevé du 26 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Dafy Moto Beauvais / Evolving Concept ?",
+        "r": "Au relevé du 26 décembre 2026, Dafy Moto Beauvais / Evolving Concept était fermé le lundi et le dimanche. Dans le détail — lundi : fermé ; mardi : de 9 h à 12 h 30 et de 14 h à 18 h 30 ; mercredi : de 9 h à 12 h 30 et de 14 h à 18 h 30 ; jeudi : de 9 h à 12 h 30 et de 14 h à 18 h 30 ; vendredi : de 9 h à 12 h 30 et de 14 h à 18 h 30 ; samedi : de 9 h à 18 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Dafy Moto Beauvais / Evolving Concept est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 26 décembre 2026, Dafy Moto Beauvais / Evolving Concept est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Dafy Moto Beauvais / Evolving Concept ?",
+        "r": "Dafy Moto Beauvais / Evolving Concept se trouve 18 Av. Blaise Pascal, 60000 Beauvais. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Dafy Moto Beauvais / Evolving Concept ?",
+        "r": "Par téléphone au 03 44 12 46 46, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Dafy Moto Beauvais / Evolving Concept est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-26"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-26"
+  }
+}

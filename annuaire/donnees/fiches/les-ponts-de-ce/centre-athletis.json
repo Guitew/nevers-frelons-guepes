@@ -1,0 +1,284 @@
+{
+  "id": "ChIJYy1VktPXB0gRXrO_-GDMLTg",
+  "slug": "centre-athletis",
+  "nom": "Centre Athletis",
+  "categorie": "loisirs-sport-culture",
+  "categorie_gmb": "Complexe sportif",
+  "type_principal": "sports_complex",
+  "types": [
+    "sports_complex",
+    "gym",
+    "health",
+    "sports_activity_location",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Les Ponts-de-Cé",
+  "ville_slug": "les-ponts-de-ce",
+  "adresse": {
+    "rue": "50 Avenue de l'Europe",
+    "code_postal": "49130",
+    "departement": "49",
+    "region": "Pays de la Loire",
+    "pays": "France",
+    "complete": "50 Av. de l'Europe, 49130 Les Ponts-de-Cé"
+  },
+  "telephone": "02 41 79 22 90",
+  "geo": {
+    "latitude": 47.4415015,
+    "longitude": -0.5271397999999999
+  },
+  "note": 4.2,
+  "avis": 440,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "13:30",
+          "17:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "13:30",
+          "17:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "13:30",
+          "17:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "13:30",
+          "17:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:30"
+        ],
+        [
+          "13:30",
+          "17:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=4048116356938183518&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-26T11:37:52.187Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-26"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-26",
+    "publication": "2026-12-26",
+    "maj": "2026-12-26"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-26",
+    "liste": [
+      {
+        "note": 2,
+        "texte": "Problème de stationnement car parking fermé.\nExposition vente de second main :  trop de Bazar, des prix élevés pour de la seconde main. Franchement beaucoup moins bien que les années précédentes. Entrée 2 euros franchement ne le mérite pas",
+        "langue": "fr",
+        "date": "2026-11-29",
+        "auteur": "Nathalie Hommeau",
+        "auteur_lien": "https://www.google.com/maps/contrib/112719187822843518693/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4Nlp5MXljbmhSYW5CeGNrNUVSbFJUVm5GR1ZrRRAB!2m1!1s0x4807d7d392552d63:0x382dcc60f8bfb35e"
+      },
+      {
+        "note": 5,
+        "texte": "Salle idéale pour les expositions",
+        "langue": "fr",
+        "date": "2026-11-29",
+        "auteur": "Eva",
+        "auteur_lien": "https://www.google.com/maps/contrib/117160534981374880065/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwT1duaHZZaTFhUzNacU1IUnNNMjlvVlZaTk5FRRAB!2m1!1s0x4807d7d392552d63:0x382dcc60f8bfb35e"
+      },
+      {
+        "note": 5,
+        "texte": "Très beau complexe",
+        "langue": "fr",
+        "date": "2026-06-13",
+        "auteur": "Kéké",
+        "auteur_lien": "https://www.google.com/maps/contrib/113545152183249040670/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xWRlMyMWlaekpIV2sxR00wMWZWbkUxWTFoellrRRAB!2m1!1s0x4807d7d392552d63:0x382dcc60f8bfb35e"
+      },
+      {
+        "note": 3,
+        "texte": "Jolie infrastructure, mais la salle manque selon moi de capacité, de confort et d'un certain standing pour accueillir des finales de France. L'absence de climatisation est particulièrement pénalisante pour les sportifs comme pour le public.",
+        "langue": "fr",
+        "date": "2026-06-10",
+        "auteur": "Patou",
+        "auteur_lien": "https://www.google.com/maps/contrib/107932453326579290024/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4WmJWOWFjRkEzVGpNMldFRkRaV2N6WjAxbGQxRRAB!2m1!1s0x4807d7d392552d63:0x382dcc60f8bfb35e"
+      },
+      {
+        "note": 4,
+        "texte": "Lieux très accueillant et possède tout les équipements nécessaires. Présente sur le site lors des championnats de France gymnastique GAM et GAC fédéraux. Cependant les sièges ne sont pas du tout confortables. Je recommande quand même 😉",
+        "langue": "fr",
+        "date": "2019-06-16",
+        "auteur": "Iris Lilas",
+        "auteur_lien": "https://www.google.com/maps/contrib/110220037950654998800/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChRDSUhNMG9nS0VJQ0FnSUNFN3M4OBAB!2m1!1s0x4807d7d392552d63:0x382dcc60f8bfb35e"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-26",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Centre Athletis — Loisirs, sport et culture à Les Ponts-de-Cé",
+    "meta_titre": "Centre Athletis à Les Ponts-de-Cé : horaires, avis",
+    "meta_description": "Centre Athletis, loisirs, sport et culture à Les Ponts-de-Cé : horaires d'ouverture, note Google 4,2/5 (440 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Centre Athletis exerce l'activité de loisirs, sport et culture au 50 Avenue de l'Europe, à Les Ponts-de-Cé. Fermé le samedi et le dimanche au relevé du 26 décembre 2026. Téléphone : 02 41 79 22 90. Note Google : 4,2 sur 5 pour 440 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Centre Athletis en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Complexe sportif », dans notre rubrique Loisirs, sport et culture.",
+          "D'après le relevé du 26 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Centre Athletis",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 26 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 50 Avenue de l'Europe, 49130 Les Ponts-de-Cé.",
+          "Coordonnées GPS : 47.44150, -0.52714. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Centre Athletis",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 41 79 22 90, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Centre Athletis",
+        "paragraphes": [
+          "Note de 4,2 sur 5 pour 440 avis Google au relevé du 26 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Centre Athletis ?",
+        "r": "Au relevé du 26 décembre 2026, Centre Athletis était fermé le samedi et le dimanche. Dans le détail — lundi : de 9 h à 12 h 30 et de 13 h 30 à 17 h 30 ; mardi : de 9 h à 12 h 30 et de 13 h 30 à 17 h 30 ; mercredi : de 9 h à 12 h 30 et de 13 h 30 à 17 h 30 ; jeudi : de 9 h à 12 h 30 et de 13 h 30 à 17 h 30 ; vendredi : de 9 h à 12 h 30 et de 13 h 30 à 17 h 30 ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Centre Athletis est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 26 décembre 2026, Centre Athletis est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Centre Athletis ?",
+        "r": "Centre Athletis se trouve 50 Av. de l'Europe, 49130 Les Ponts-de-Cé. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Centre Athletis ?",
+        "r": "Par téléphone au 02 41 79 22 90, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Centre Athletis est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-26"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-26"
+  }
+}

@@ -29,7 +29,7 @@
     "longitude": 5.0768969
   },
   "note": 4.8,
-  "avis": 407,
+  "avis": 410,
   "horaires": [
     {
       "jour": 0,
@@ -123,15 +123,15 @@
     "Toilettes accessibles en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=12497152311501178423&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/garages-automobile/saint-apollinaire/garage-alis-auto/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-12-06T14:20:18.463Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-26T11:37:52.187Z",
+    "derniere_detection": "2026-12-26T11:37:52.187Z",
+    "derniere_verification": "2026-12-26T11:37:52.187Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/garages-automobile/saint-apollinaire/garage-alis-auto/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -143,7 +143,7 @@
   "dates": {
     "collecte": "2026-12-06",
     "publication": "2026-12-06",
-    "maj": "2026-12-07"
+    "maj": "2026-12-26"
   },
   "source": "google-places",
   "avis_detail": {
@@ -280,13 +280,13 @@
   },
   "statut_google": "OPERATIONAL",
   "audience": {
-    "clics": 7,
-    "impressions": 414,
+    "clics": 8,
+    "impressions": 441,
     "position": 2.3,
     "fenetreJours": 90,
-    "clicsRecents": 7,
+    "clicsRecents": 8,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   }
 }
