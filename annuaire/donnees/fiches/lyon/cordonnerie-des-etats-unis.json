@@ -270,15 +270,15 @@
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-26"
+    "date": "2026-12-27"
   },
   "indexation": {
-    "etat": "non-indexee",
-    "verdict": "NEUTRAL",
-    "couverture": "Détectée, actuellement non indexée",
-    "derniere_exploration": null,
-    "canonique_google": null,
+    "etat": "indexee",
+    "verdict": "PASS",
+    "couverture": "Envoyée et indexée",
+    "derniere_exploration": "2026-12-27T03:55:41Z",
+    "canonique_google": "https://andpro.fr/vitrine-locale/menuiserie-serrurerie/lyon/cordonnerie-des-etats-unis/",
     "source": "inspection",
-    "date": "2026-12-26"
+    "date": "2026-12-27"
   }
 }

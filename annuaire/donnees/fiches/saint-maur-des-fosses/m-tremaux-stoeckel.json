@@ -1,0 +1,278 @@
+{
+  "id": "ChIJeyvIQWcM5kcRI5-Hx5dhtwg",
+  "slug": "m-tremaux-stoeckel",
+  "nom": "M. TREMAUX STOECKEL",
+  "categorie": "mode-equipement-maison",
+  "categorie_gmb": "Fleuriste",
+  "type_principal": "florist",
+  "types": [
+    "florist",
+    "garden_center",
+    "store",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Saint-Maur-des-Fossés",
+  "ville_slug": "saint-maur-des-fosses",
+  "adresse": {
+    "rue": "46 Avenue de Bonneuil",
+    "code_postal": "94210",
+    "departement": "94",
+    "region": "Île-de-France",
+    "pays": "France",
+    "complete": "46 Av. de Bonneuil, 94210 Saint-Maur-des-Fossés"
+  },
+  "telephone": "01 48 83 35 11",
+  "geo": {
+    "latitude": 48.7914975,
+    "longitude": 2.50331
+  },
+  "note": 4.8,
+  "avis": 410,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "19:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "17:30"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=628077977556983587&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-27T11:44:19.918Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-27"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-27",
+    "publication": "2026-12-27",
+    "maj": "2026-12-27"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-27",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Super expérience ! J'ai acheté mon sapin de Noël ici ce week-end. Un beau choix de sapins de qualité, et surtout de vrais conseils pour trouver celui qui correspondait à mes besoins. L'équipe est hyper accueillante et à l'écoute, on se sent vraiment bien accueilli. Je reviendrai avec plaisir. Je recommande vivement !",
+        "langue": "fr",
+        "date": "2026-11-30",
+        "auteur": "Sophie Douyere",
+        "auteur_lien": "https://www.google.com/maps/contrib/105179337195566243752/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25SaFQwOTJhVEJTWjNsa1EwVlVhR1ZzZVRaMFUxRRAB!2m1!1s0x47e60c6741c82b7b:0x8b76197c7879f23"
+      },
+      {
+        "note": 5,
+        "texte": "Étant à plusieurs kilomètres de là j'ai appelé pour savoir si ils avaient les plantes d'extérieur que je voulais. La personne qui m'a répondu s'est déplacée directement pour demander à des collègues du côté pépinière, puis m'a donné mon renseignement, et même plus en me précisant tout ce que je pourrais trouver comme plantes qui fleurissent au printemps.\nGentillesse, accueil, volonté de renseigner avec précision, disponibilité... C'est devenu assez remarquable pour mettre 5 étoiles avant même d'avoir acheté une plante.",
+        "langue": "fr",
+        "date": "2026-10-21",
+        "auteur": "Catherine Leroy",
+        "auteur_lien": "https://www.google.com/maps/contrib/102370297425885372087/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21OQ1lVUlBjakF3YnpObFMzSXlOWFpSVVZCMVNWRRAB!2m1!1s0x47e60c6741c82b7b:0x8b76197c7879f23"
+      },
+      {
+        "note": 5,
+        "texte": "Mon mari a acheté un bouquet de fleurs pour notre première année de mariage chez un fleuriste incroyable, d’une gentillesse rare. Et je le crois volontiers, car mon bouquet est absolument sublime 😍",
+        "langue": "fr",
+        "date": "2026-05-24",
+        "auteur": "Miroja Kanagarajah",
+        "auteur_lien": "https://www.google.com/maps/contrib/107246092344427703084/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pGNGNWVldXRjh4T1V0c1dsTm5abXBxZDFkWVpsRRAB!2m1!1s0x47e60c6741c82b7b:0x8b76197c7879f23"
+      },
+      {
+        "note": 5,
+        "texte": "En accord avec les avis précédents, de la rue on ne se rend pas compte de l'offre proposé, mais derrière se cache un espace et des serres permettant de proposer une large offre de végétaux, il y a tout ce qu'il faut. En plein coeur de ville c'est rare. Les prix sont accessibles, equivalents voire moins cher que certaines chaînes par exemple sur les plants de tomates. Le personnel est avenant. Franchement une belle jardinerie.",
+        "langue": "fr",
+        "date": "2026-05-10",
+        "auteur": "Fred Pons",
+        "auteur_lien": "https://www.google.com/maps/contrib/114422851895833965095/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tGTFRFZG5lWEJhYWtKU2EyMTZVVkoyYUhwblFVRRAB!2m1!1s0x47e60c6741c82b7b:0x8b76197c7879f23"
+      },
+      {
+        "note": 5,
+        "texte": "Très bonne jardinerie, ainsi que le magasin qui est magnifique entre les plantes vertes et les fleurs coupés. Je recommande!!\nLa pépinière propose un choix très variés de plantes ainsi que de pot et de déco.\nLe personnel est aimable, on m’a très bien conseiller, je reviendrais sans hésitation.",
+        "langue": "fr",
+        "date": "2025-07-05",
+        "auteur": "Maelle Cureau",
+        "auteur_lien": "https://www.google.com/maps/contrib/115894981092946315723/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25ONVkxRm5VMVU1YnpoMlN6ZzVWMVpZTFRsMmRGRRAB!2m1!1s0x47e60c6741c82b7b:0x8b76197c7879f23"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-27",
+    "options": {
+      "delivery": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "stationnement payant dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "M. TREMAUX STOECKEL — Mode et équipement de la maison à Saint-Maur-des-Fossés",
+    "meta_titre": "M. TREMAUX STOECKEL à Saint-Maur-des-Fossés : horaires, avis",
+    "meta_description": "M. TREMAUX STOECKEL, mode et équipement de la maison à Saint-Maur-des-Fossés : horaires d'ouverture, téléphone, adresse et itinéraire.",
+    "chapo": "M. TREMAUX STOECKEL est une mode et équipement de la maison au 46 Avenue de Bonneuil, à Saint-Maur-des-Fossés. Ouvert tous les jours sauf le lundi au relevé du 27 décembre 2026. Téléphone : 01 48 83 35 11. Note Google : 4,8 sur 5 pour 410 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "M. TREMAUX STOECKEL en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Fleuriste », dans notre rubrique Mode et équipement de la maison.",
+          "D'après le relevé du 27 décembre 2026, l'établissement est ouvert tous les jours sauf le lundi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de M. TREMAUX STOECKEL",
+        "paragraphes": [
+          "Proposé : livraison.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : stationnement payant dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 27 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 46 Avenue de Bonneuil, 94210 Saint-Maur-des-Fossés.",
+          "Coordonnées GPS : 48.79150, 2.50331. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter M. TREMAUX STOECKEL",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 01 48 83 35 11, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de M. TREMAUX STOECKEL",
+        "paragraphes": [
+          "Note de 4,8 sur 5 pour 410 avis Google au relevé du 27 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de M. TREMAUX STOECKEL ?",
+        "r": "Au relevé du 27 décembre 2026, M. TREMAUX STOECKEL était ouvert tous les jours sauf le lundi. Dans le détail — lundi : fermé ; mardi : de 9 h à 19 h ; mercredi : de 9 h à 19 h ; jeudi : de 9 h à 19 h ; vendredi : de 9 h à 19 h 30 ; samedi : de 9 h à 20 h ; dimanche : de 9 h à 17 h 30. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "M. TREMAUX STOECKEL est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, M. TREMAUX STOECKEL est ouvert de 9 h à 17 h 30 (horaires relevés le 27 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve M. TREMAUX STOECKEL ?",
+        "r": "M. TREMAUX STOECKEL se trouve 46 Av. de Bonneuil, 94210 Saint-Maur-des-Fossés. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter M. TREMAUX STOECKEL ?",
+        "r": "Par téléphone au 01 48 83 35 11, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "M. TREMAUX STOECKEL propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 27 décembre 2026) — livraison : oui."
+      },
+      {
+        "q": "M. TREMAUX STOECKEL est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-27"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-27"
+  }
+}

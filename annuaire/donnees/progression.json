@@ -36,15 +36,15 @@
   },
   "departement-2A": {
     "cellule": 42,
-    "lot": 0,
+    "lot": 1,
     "tour": 0,
-    "date": "2026-12-26"
+    "date": "2026-12-27"
   },
   "departement-2B": {
     "cellule": 42,
-    "lot": 0,
+    "lot": 1,
     "tour": 0,
-    "date": "2026-12-26"
+    "date": "2026-12-27"
   },
   "departement-34": {
     "cellule": 7,
@@ -59,16 +59,16 @@
     "date": "2026-12-17"
   },
   "departement-37": {
-    "cellule": 5,
-    "lot": 2,
+    "cellule": 6,
+    "lot": 0,
     "tour": 0,
-    "date": "2026-12-15"
+    "date": "2026-12-27"
   },
   "departement-38": {
     "cellule": 7,
-    "lot": 0,
+    "lot": 1,
     "tour": 0,
-    "date": "2026-12-17"
+    "date": "2026-12-27"
   },
   "departement-44": {
     "cellule": 6,
@@ -216,9 +216,9 @@
   },
   "departement-47": {
     "cellule": 4,
-    "lot": 0,
+    "lot": 1,
     "tour": 0,
-    "date": "2026-12-15"
+    "date": "2026-12-27"
   },
   "departement-49": {
     "cellule": 5,
@@ -378,9 +378,9 @@
   },
   "departement-51": {
     "cellule": 2,
-    "lot": 0,
+    "lot": 1,
     "tour": 0,
-    "date": "2026-12-15"
+    "date": "2026-12-27"
   },
   "departement-52": {
     "cellule": 3,
@@ -444,15 +444,15 @@
   },
   "departement-79": {
     "cellule": 3,
-    "lot": 0,
+    "lot": 1,
     "tour": 0,
-    "date": "2026-12-14"
+    "date": "2026-12-27"
   },
   "departement-82": {
     "cellule": 4,
-    "lot": 0,
+    "lot": 1,
     "tour": 0,
-    "date": "2026-12-15"
+    "date": "2026-12-27"
   },
   "departement-85": {
     "cellule": 3,
@@ -492,15 +492,15 @@
   },
   "departement-94": {
     "cellule": 2,
-    "lot": 1,
-    "tour": 0,
-    "date": "2026-12-15"
-  },
-  "departement-95": {
-    "cellule": 3,
     "lot": 2,
     "tour": 0,
-    "date": "2026-12-14"
+    "date": "2026-12-27"
+  },
+  "departement-95": {
+    "cellule": 4,
+    "lot": 0,
+    "tour": 0,
+    "date": "2026-12-27"
   },
   "departement-01": {
     "cellule": 3,
@@ -552,9 +552,9 @@
   },
   "departement-19": {
     "cellule": 9,
-    "lot": 1,
+    "lot": 2,
     "tour": 0,
-    "date": "2026-12-26"
+    "date": "2026-12-27"
   },
   "departement-30": {
     "cellule": 3,
