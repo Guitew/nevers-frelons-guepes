@@ -1,0 +1,262 @@
+{
+  "id": "ChIJ__82mdE6tRIRmrhCtfkAhrA",
+  "slug": "la-cagette",
+  "nom": "La Cagette",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Épicerie",
+  "type_principal": "grocery_store",
+  "types": [
+    "grocery_store",
+    "food_store",
+    "store",
+    "point_of_interest",
+    "food",
+    "establishment"
+  ],
+  "ville": "Veyras",
+  "ville_slug": "veyras",
+  "adresse": {
+    "rue": "635 Avenue du Ruissol",
+    "code_postal": "07000",
+    "departement": "07",
+    "region": "Auvergne-Rhône-Alpes",
+    "pays": "France",
+    "complete": "635 Av. du Ruissol, 07000 Veyras"
+  },
+  "telephone": "04 75 64 67 20",
+  "geo": {
+    "latitude": 44.7292851,
+    "longitude": 4.5686589
+  },
+  "note": 4.5,
+  "avis": 51,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=12719855270042450074&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-28T14:07:59.781Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-28"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-28",
+    "publication": "2026-12-28",
+    "maj": "2026-12-28"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-28",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Produits direct producteur très bon",
+        "langue": "fr",
+        "date": "2026-08-19",
+        "auteur": "JEAN MARC DIONNET",
+        "auteur_lien": "https://www.google.com/maps/contrib/101365291709389190700/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s5ck1sY3pZVTE1YkZCcVpqVjVSSEJCTkU4d2VXYxAB!2m1!1s0x12b53ad19936ffff:0xb08600f9b542b89a"
+      },
+      {
+        "note": 5,
+        "texte": "Voilà des lieux comme on les aime. Achat de conserves de châtaignes, pain, tartinades, et Miel d'Alba-la-romaine. Mais pour ceux qui habitent sur place les produits frais doivent être appréciés. Encourageons partout ces initiatives alternatives !",
+        "langue": "fr",
+        "date": "2023-11-28",
+        "auteur": "Richard Delage",
+        "auteur_lien": "https://www.google.com/maps/contrib/117332641790434109097/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNseDdyVjVnRRAB!2m1!1s0x12b53ad19936ffff:0xb08600f9b542b89a"
+      },
+      {
+        "note": 5,
+        "texte": "Produit locaux diversifié. Très bon fromage. Paquet cadeau pour vos proches. Belle acceuil. Pour le temps des fête, il y a un tirage cadeau par jours avec achat. Après votre achat, vous devez piger le numéro de la journée ex: 21 pour 21 décembre.",
+        "langue": "fr",
+        "date": "2022-12-21",
+        "auteur": "brina jolin",
+        "auteur_lien": "https://www.google.com/maps/contrib/109091369385071425168/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNCOHUzTjFRRRAB!2m1!1s0x12b53ad19936ffff:0xb08600f9b542b89a"
+      },
+      {
+        "note": 1,
+        "texte": "Fraichement arrivés pour nos vacances nous allons vers ce magasin qui propose des produits locaux. Quelle déception !!!\nLe vin cylinss est carrément imbuvable, les conserves sont beaucoup trop salés ou trop grasses...à éviter.",
+        "langue": "fr",
+        "date": "2022-05-07",
+        "auteur": "N O",
+        "auteur_lien": "https://www.google.com/maps/contrib/110637337048718067400/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUQyOU83dzBnRRAB!2m1!1s0x12b53ad19936ffff:0xb08600f9b542b89a"
+      },
+      {
+        "note": 5,
+        "texte": "Belle boutique avec un choix 2 produits intéressants mention particulière pour leur jus de\nPomme kiwi raisin non vraiment de bons produits continuez comme ça",
+        "langue": "fr",
+        "date": "2020-07-11",
+        "auteur": "Yves Roffino",
+        "auteur_lien": "https://www.google.com/maps/contrib/107801016694411718425/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUM4N2M2cFpREAE!2m1!1s0x12b53ad19936ffff:0xb08600f9b542b89a"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-28",
+    "options": {
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "La Cagette — Commerce d'alimentation à Veyras",
+    "meta_titre": "La Cagette à Veyras : horaires, avis, téléphone",
+    "meta_description": "La Cagette, commerce d'alimentation à Veyras : horaires d'ouverture, note Google 4,5/5 (51 avis), téléphone, adresse et itinéraire.",
+    "chapo": "La Cagette est un commerce d'alimentation au 635 Avenue du Ruissol, à Veyras. Fermé le lundi, le mercredi et le dimanche au relevé du 28 décembre 2026. Téléphone : 04 75 64 67 20. Note Google : 4,5 sur 5 pour 51 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "La Cagette en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Épicerie », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 28 décembre 2026, l'établissement est fermé le lundi, le mercredi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de La Cagette",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 28 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 635 Avenue du Ruissol, 07000 Veyras.",
+          "Coordonnées GPS : 44.72929, 4.56866. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter La Cagette",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 04 75 64 67 20, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de La Cagette",
+        "paragraphes": [
+          "Note de 4,5 sur 5 pour 51 avis Google au relevé du 28 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de La Cagette ?",
+        "r": "Au relevé du 28 décembre 2026, La Cagette était fermé le lundi, le mercredi et le dimanche. Dans le détail — lundi : fermé ; mardi : de 9 h à 18 h 30 ; mercredi : fermé ; jeudi : de 9 h à 18 h 30 ; vendredi : de 9 h à 18 h 30 ; samedi : de 9 h à 18 h 30 ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "La Cagette est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 28 décembre 2026, La Cagette est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve La Cagette ?",
+        "r": "La Cagette se trouve 635 Av. du Ruissol, 07000 Veyras. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter La Cagette ?",
+        "r": "Par téléphone au 04 75 64 67 20, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "La Cagette est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-28"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-28"
+  }
+}

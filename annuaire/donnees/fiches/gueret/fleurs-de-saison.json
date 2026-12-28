@@ -127,15 +127,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=13036577841707066340&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "http://jardinerie-glomot.fr/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
+    "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-12-08T16:35:53.340Z",
-    "echecs": 1,
-    "url_detectee": null
+    "derniere_verification": "2026-12-28T14:07:59.781Z",
+    "echecs": 2,
+    "url_detectee": "http://jardinerie-glomot.fr/"
   },
   "suggestion": {
     "etat": "en-attente",
@@ -147,7 +147,7 @@
   "dates": {
     "collecte": "2026-12-08",
     "publication": "2026-12-08",
-    "maj": "2026-12-08"
+    "maj": "2026-12-28"
   },
   "source": "google-places",
   "avis_detail": {
@@ -296,6 +296,6 @@
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   }
 }

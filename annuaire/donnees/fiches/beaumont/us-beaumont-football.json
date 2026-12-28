@@ -101,15 +101,15 @@
     "Toilettes accessibles en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=18358276487793797262&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/loisirs-sport-culture/beaumont/us-beaumont-football/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-12-07T16:53:56.940Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-28T14:07:59.781Z",
+    "derniere_detection": "2026-12-28T14:07:59.781Z",
+    "derniere_verification": "2026-12-28T14:07:59.781Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/loisirs-sport-culture/beaumont/us-beaumont-football/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -121,7 +121,7 @@
   "dates": {
     "collecte": "2026-12-07",
     "publication": "2026-12-07",
-    "maj": "2026-12-08"
+    "maj": "2026-12-28"
   },
   "source": "google-places",
   "avis_detail": {
@@ -254,13 +254,13 @@
   },
   "statut_google": "OPERATIONAL",
   "audience": {
-    "clics": 2,
-    "impressions": 178,
+    "clics": 3,
+    "impressions": 191,
     "position": 3.6,
     "fenetreJours": 90,
-    "clicsRecents": 2,
+    "clicsRecents": 3,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   }
 }

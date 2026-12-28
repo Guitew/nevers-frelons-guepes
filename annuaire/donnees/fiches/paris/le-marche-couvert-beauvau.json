@@ -120,15 +120,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=8624913594124141542&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://www.paris.fr/lieux/marche-couvert-beauvau-5480",
   "statut": "retiree",
   "backlink": {
-    "etat": "absent",
+    "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-12-07T16:53:56.940Z",
-    "echecs": 4,
-    "url_detectee": null
+    "derniere_verification": "2026-12-28T14:07:59.781Z",
+    "echecs": 5,
+    "url_detectee": "https://www.paris.fr/lieux/marche-couvert-beauvau-5480"
   },
   "suggestion": {
     "etat": "soumise",
@@ -145,7 +145,7 @@
   "dates": {
     "collecte": "2026-10-12",
     "publication": "2026-10-12",
-    "maj": "2026-12-07"
+    "maj": "2026-12-28"
   },
   "source": "google-places",
   "redaction": {
@@ -229,7 +229,7 @@
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   },
   "avis_detail": {
     "releve": "2026-10-28",

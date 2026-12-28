@@ -1,0 +1,280 @@
+{
+  "id": "ChIJizAHGhGZ7kcRbrqljOk7qWA",
+  "slug": "marques-tabac",
+  "nom": "Marques Tabac",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Magasin",
+  "type_principal": "store",
+  "types": [
+    "liquor_store",
+    "book_store",
+    "point_of_interest",
+    "store",
+    "establishment"
+  ],
+  "ville": "Saint-Julien-les-Villas",
+  "ville_slug": "saint-julien-les-villas",
+  "adresse": {
+    "rue": "108 Boulevard de Dijon",
+    "code_postal": "10800",
+    "departement": "10",
+    "region": "Grand Est",
+    "pays": "France",
+    "complete": "108 Bd de Dijon, 10800 Saint-Julien-les-Villas"
+  },
+  "telephone": "03 25 49 03 06",
+  "geo": {
+    "latitude": 48.27329220000001,
+    "longitude": 4.0854867
+  },
+  "note": 4.7,
+  "avis": 202,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "19:15"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "19:15"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "19:15"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "19:15"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "19:15"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "19:15"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:30"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=6965164172978272878&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-28T14:07:59.781Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-28"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-28",
+    "publication": "2026-12-28",
+    "maj": "2026-12-28"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-28",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Mon interlocutrice,  une personne accueillante, patiente et qualifié, un relais colis, un buraliste au top avec des places de stationnement juste devant.",
+        "langue": "fr",
+        "date": "2026-12-12",
+        "auteur": "Séverine Derozière",
+        "auteur_lien": "https://www.google.com/maps/contrib/105120094316703792600/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21NNE5qRkViemN5YTBWTExTMU5ORjg1VTFOcWRHYxAB!2m1!1s0x47ee99111a07308b:0x60a93be98ca5ba6e"
+      },
+      {
+        "note": 5,
+        "texte": "Personnelles trop sympa accueil chaleureux et toujours la joie et de la bonne humeur",
+        "langue": "fr",
+        "date": "2026-10-09",
+        "auteur": "SEMPRE MILAN",
+        "auteur_lien": "https://www.google.com/maps/contrib/102912420585206443987/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xkV01UTnNjbEpUUTFkQ09YQk1Xa05aT0VoeldIYxAB!2m1!1s0x47ee99111a07308b:0x60a93be98ca5ba6e"
+      },
+      {
+        "note": 5,
+        "texte": "J’ai été acheter des cigares dans ce tabac. Merci au monsieur qui a été de très bons conseils. Je recommande vivement et reviendrai avec plaisir !",
+        "langue": "fr",
+        "date": "2026-09-23",
+        "auteur": "hugo bousrez",
+        "auteur_lien": "https://www.google.com/maps/contrib/101182230118125321401/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21sMExWRlJNMmRETlhVNGFsRnNPRmx6WTBrMk5rRRAB!2m1!1s0x47ee99111a07308b:0x60a93be98ca5ba6e"
+      },
+      {
+        "note": 5,
+        "texte": "Accueil toujours aussi sympathique , rapidité, un agencement pratique et une multitude de produits!",
+        "langue": "fr",
+        "date": "2026-09-17",
+        "auteur": "Maria CHEVALLIER",
+        "auteur_lien": "https://www.google.com/maps/contrib/107190586151027901544/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xSMGNVbHJhMGhsUzNsd2MwbERTRFpsYlc5a09GRRAB!2m1!1s0x47ee99111a07308b:0x60a93be98ca5ba6e"
+      },
+      {
+        "note": 5,
+        "texte": "Marques Tabac est une très bonne cave à Cigares expérimenté. Je vous conseil fortement pour les cigares, pour le reste je ne sais pas.",
+        "langue": "fr",
+        "date": "2025-12-27",
+        "auteur": "Leonce Boisseau",
+        "auteur_lien": "https://www.google.com/maps/contrib/100925687528873081281/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21sWlVXY3dSQzF6YUhsQk0yaEtUR0V6Y0MxR2JHYxAB!2m1!1s0x47ee99111a07308b:0x60a93be98ca5ba6e"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-28",
+    "options": {
+      "delivery": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Marques Tabac — Commerce d'alimentation à Saint-Julien-les-Villas",
+    "meta_titre": "Marques Tabac à Saint-Julien-les-Villas : horaires, avis",
+    "meta_description": "Marques Tabac, commerce d'alimentation à Saint-Julien-les-Villas : horaires d'ouverture, note Google 4,7/5 (202 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Marques Tabac, commerce d'alimentation au 108 Boulevard de Dijon, à Saint-Julien-les-Villas. Ouvert sept jours sur sept au relevé du 28 décembre 2026. Téléphone : 03 25 49 03 06. Note Google : 4,7 sur 5 pour 202 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Marques Tabac en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Magasin », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 28 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Marques Tabac",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : livraison.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 28 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 108 Boulevard de Dijon, 10800 Saint-Julien-les-Villas.",
+          "Coordonnées GPS : 48.27329, 4.08549. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Marques Tabac",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 25 49 03 06, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Marques Tabac",
+        "paragraphes": [
+          "Note de 4,7 sur 5 pour 202 avis Google au relevé du 28 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Marques Tabac ?",
+        "r": "Au relevé du 28 décembre 2026, Marques Tabac était ouvert sept jours sur sept. Dans le détail — lundi : de 7 h à 19 h 15 ; mardi : de 7 h à 19 h 15 ; mercredi : de 7 h à 19 h 15 ; jeudi : de 7 h à 19 h 15 ; vendredi : de 7 h à 19 h 15 ; samedi : de 7 h à 19 h 15 ; dimanche : de 8 h 30 à 12 h 30. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Marques Tabac est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Marques Tabac est ouvert de 8 h 30 à 12 h 30 (horaires relevés le 28 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Marques Tabac ?",
+        "r": "Marques Tabac se trouve 108 Bd de Dijon, 10800 Saint-Julien-les-Villas. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Marques Tabac ?",
+        "r": "Par téléphone au 03 25 49 03 06, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Marques Tabac propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 28 décembre 2026) — livraison : non."
+      },
+      {
+        "q": "Marques Tabac est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-28"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-28"
+  }
+}

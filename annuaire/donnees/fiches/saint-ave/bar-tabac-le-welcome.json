@@ -1,0 +1,306 @@
+{
+  "id": "ChIJVePEP00eEEgRPI6eB45YgnY",
+  "slug": "bar-tabac-le-welcome",
+  "nom": "Bar / Tabac Le Welcome",
+  "categorie": "cafes-bars",
+  "categorie_gmb": "Bar",
+  "type_principal": "bar",
+  "types": [
+    "bar",
+    "point_of_interest",
+    "store",
+    "establishment"
+  ],
+  "ville": "Saint-Avé",
+  "ville_slug": "saint-ave",
+  "adresse": {
+    "rue": "6 Place de l'Église",
+    "code_postal": "56890",
+    "departement": "56",
+    "region": "Bretagne",
+    "pays": "France",
+    "complete": "6 Pl. de l'Église, 56890 Saint-Avé"
+  },
+  "telephone": "02 97 60 60 54",
+  "geo": {
+    "latitude": 47.6905417,
+    "longitude": -2.7371722
+  },
+  "note": 4.3,
+  "avis": 525,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "06:30",
+          "21:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=8539485210484313660&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-28T14:07:59.781Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-28"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-28",
+    "publication": "2026-12-28",
+    "maj": "2026-12-28"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-28",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Personnel très sympa 👍",
+        "langue": "fr",
+        "date": "2026-08-04",
+        "auteur": "sandra moreau",
+        "auteur_lien": "https://www.google.com/maps/contrib/116036566233618201730/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xCTGFrcG5WV04yYzFsTE1XWlhlbUV0WDBaMmFuYxAB!2m1!1s0x48101e4d3fc4e355:0x7682588e079e8e3c"
+      },
+      {
+        "note": 2,
+        "texte": "Dimanche 29 mars 19h08, j’ai assisté à une demande particulière ou une maman a acheté une Puff pour sa Petite fille, elle a bien précisé que c’était pour la petite et la vendeuse a bien effectué la vente. Toutefois, il est interdit de vendre des cigarettes, cigarettes électroniques, Puff, au moins de 18 ans",
+        "langue": "fr",
+        "date": "2026-03-29",
+        "auteur": "Just Mick",
+        "auteur_lien": "https://www.google.com/maps/contrib/106628322299651758814/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKcU0wRnNia0pvU0dFeFVuaFFVMmxxVVUxellWRRAB!2m1!1s0x48101e4d3fc4e355:0x7682588e079e8e3c"
+      },
+      {
+        "note": 5,
+        "texte": "Bel accueil. Très propre, grande capacité. Service à table ou au bar . Proche du Dome , la salle culturelle . Nous avons appréciés de s'y poser pour un verre après le spectacle.",
+        "langue": "fr",
+        "date": "2026-03-14",
+        "auteur": "Marie-christine Le Jallé",
+        "auteur_lien": "https://www.google.com/maps/contrib/105338080675109877945/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tOWmJrVmFVRnBPVW1rM1QxSTVhM1pGYW1oMFlsRRAB!2m1!1s0x48101e4d3fc4e355:0x7682588e079e8e3c"
+      },
+      {
+        "note": 1,
+        "texte": "Les serveurs très méchant envers les clients renvoient les clients dehors je déconseille fortement se tabac",
+        "langue": "fr",
+        "date": "2025-08-15",
+        "auteur": "Shaiwen Brun",
+        "auteur_lien": "https://www.google.com/maps/contrib/109474237978235055363/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2toc2VXd3hSbWhpYzJ4ak1VUlBaMVk1UlROelFuYxAB!2m1!1s0x48101e4d3fc4e355:0x7682588e079e8e3c"
+      },
+      {
+        "note": 5,
+        "texte": "Endroit sympathique de bon commerçant\nMême si vous ne consomme pas il vous laisse profité des toilettes\nBon le sourire et la bonne humeur sont de mise je recommande vivement l endroit y a de très belle chose à voir à St avé",
+        "langue": "fr",
+        "date": "2017-08-07",
+        "auteur": "Alexandre Faudel",
+        "auteur_lien": "https://www.google.com/maps/contrib/113295059003146375164/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURBbFliRTBBRRAB!2m1!1s0x48101e4d3fc4e355:0x7682588e079e8e3c"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-28",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "takeout": false,
+      "delivery": false,
+      "reservable": false,
+      "outdoorSeating": true,
+      "servesBeer": true,
+      "servesWine": true,
+      "servesCocktails": true,
+      "goodForChildren": false,
+      "goodForGroups": true,
+      "goodForWatchingSports": true,
+      "allowsDogs": true,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Bar / Tabac Le Welcome — Café ou bar à Saint-Avé",
+    "meta_titre": "Bar / Tabac Le Welcome à Saint-Avé : horaires, avis",
+    "meta_description": "Bar / Tabac Le Welcome, café ou bar à Saint-Avé : horaires d'ouverture, note Google 4,3/5 (525 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Bar / Tabac Le Welcome est un café ou bar au 6 Place de l'Église, à Saint-Avé. Ouvert sept jours sur sept au relevé du 28 décembre 2026. Téléphone : 02 97 60 60 54. Note Google : 4,3 sur 5 pour 525 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Bar / Tabac Le Welcome en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Bar », dans notre rubrique Café ou bar.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 28 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Bar / Tabac Le Welcome",
+        "paragraphes": [
+          "Proposé : terrasse, bière, vin, cocktails, adapté aux groupes, retransmissions sportives, chiens acceptés et toilettes.",
+          "Non proposé selon la fiche Google : à emporter, livraison, réservation possible et adapté aux enfants.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 28 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 6 Place de l'Église, 56890 Saint-Avé.",
+          "Coordonnées GPS : 47.69054, -2.73717. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Bar / Tabac Le Welcome",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 97 60 60 54, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Bar / Tabac Le Welcome",
+        "paragraphes": [
+          "Note de 4,3 sur 5 pour 525 avis Google au relevé du 28 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Bar / Tabac Le Welcome ?",
+        "r": "Au relevé du 28 décembre 2026, Bar / Tabac Le Welcome était ouvert sept jours sur sept. Dans le détail — lundi : de 6 h 30 à 21 h ; mardi : de 6 h 30 à 21 h ; mercredi : de 6 h 30 à 21 h ; jeudi : de 6 h 30 à 21 h ; vendredi : de 6 h 30 à 21 h 30 ; samedi : de 7 h à 21 h ; dimanche : de 8 h à 20 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Bar / Tabac Le Welcome est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Bar / Tabac Le Welcome est ouvert de 8 h à 20 h (horaires relevés le 28 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Bar / Tabac Le Welcome ?",
+        "r": "Bar / Tabac Le Welcome se trouve 6 Pl. de l'Église, 56890 Saint-Avé. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Bar / Tabac Le Welcome ?",
+        "r": "Par téléphone au 02 97 60 60 54, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez Bar / Tabac Le Welcome ?",
+        "r": "La fiche Google de Bar / Tabac Le Welcome indique que la réservation n'est pas proposée."
+      },
+      {
+        "q": "Bar / Tabac Le Welcome propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 28 décembre 2026) — vente à emporter : non ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de Bar / Tabac Le Welcome ?",
+        "r": "Google classe Bar / Tabac Le Welcome au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "Bar / Tabac Le Welcome est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-28"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-28"
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "id": "ChIJZdw3qcdH4UcRcJBvRkfsvl0",
+  "slug": "o-taksim-restaurant-evreux",
+  "nom": "O'TAKSİM RESTAURANT ÉVREUX",
+  "categorie": "restaurants",
+  "categorie_gmb": "Restaurant",
+  "type_principal": "restaurant",
+  "types": [
+    "restaurant",
+    "point_of_interest",
+    "food",
+    "establishment"
+  ],
+  "ville": "Évreux",
+  "ville_slug": "evreux",
+  "adresse": {
+    "rue": "2 Rue de Russelsheim",
+    "code_postal": "27000",
+    "departement": "27",
+    "region": "Normandie",
+    "pays": "France",
+    "complete": "2 Rue de Russelsheim, 27000 Évreux"
+  },
+  "telephone": "02 76 55 20 06",
+  "geo": {
+    "latitude": 49.0088972,
+    "longitude": 1.1612084
+  },
+  "note": 4.6,
+  "avis": 154,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "23:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant",
+    "Places assises accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=6755096281970872432&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-28T14:07:59.781Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-28"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-28",
+    "publication": "2026-12-28",
+    "maj": "2026-12-28"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-28",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "très bonne qualité de kebab au viande\nje vous conseille",
+        "langue": "fr",
+        "date": "2026-11-11",
+        "auteur": "Ramazan Kus",
+        "auteur_lien": "https://www.google.com/maps/contrib/117870920919078076924/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT210bVduWnpaWEJ4U0ZKVlZ6WkVlRlpSWVZGUFlVRRAB!2m1!1s0x47e147c7a937dc65:0x5dbeec47466f9070"
+      },
+      {
+        "note": 5,
+        "texte": "Il y a eu changement de Propriétaire pour ce restaurant kebab, fait maison, contrairement à avant le personnel très accueillant, qualité de la bouffe. Excellente allez-y, les yeux fermés 💪🏼",
+        "langue": "fr",
+        "date": "2026-11-05",
+        "auteur": "Mahir GUZELCICEK",
+        "auteur_lien": "https://www.google.com/maps/contrib/114910208367255240144/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xRdE1EZHhSVU4xVjFkeVZqVjZUMWxtVTA0d1JWRRAB!2m1!1s0x47e147c7a937dc65:0x5dbeec47466f9070"
+      },
+      {
+        "note": 5,
+        "texte": "Délicieux je vous conseille d'y venir le personnel a l'écoute tout est parfait",
+        "langue": "fr",
+        "date": "2026-08-21",
+        "auteur": "Ouadhah saidoun",
+        "auteur_lien": "https://www.google.com/maps/contrib/107017887848943578122/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2kwdGN6RnZTRWxuWTJGSFpGZFVWVFo0VUVkcFRsRRAB!2m1!1s0x47e147c7a937dc65:0x5dbeec47466f9070"
+      },
+      {
+        "note": 4,
+        "texte": "On était pas loin du sans faute. L’assaisonnement des viandes était parfait. Le goût du kebab, du poulet, la merguez, la côtelette d’agneau, la kefta… Rien à redire. Mais, pour 19€ l’assiette mixte via Uber, je trouve qu’ils sont un peu radin sur la quantité de viande de kebab, 3 coups de fourchette et c’était plié. Pour les frites, c’est pas trop ça.",
+        "langue": "fr",
+        "date": "2026-06-08",
+        "auteur": "Éric Baudet",
+        "auteur_lien": "https://www.google.com/maps/contrib/113833269454227233268/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25KZloyWllSVGRIYVVGTU1FZ3daVkIwVDI0eGJFRRAB!2m1!1s0x47e147c7a937dc65:0x5dbeec47466f9070"
+      },
+      {
+        "note": 5,
+        "texte": "De passage, Très bon Accueil\nTrès bien situé\nKebab  8,50 € complet de qualité\nclarté des lieux\nParking et en bord de rue situé sous les arcades\naccès handicapé j'ai demandé pour voir la finale grande télé mais \"oui c'est possible\"!!!  JJ 🤗 Alors qu'est-ce que vous attendez !!!  De passage à nouveau en décembre j'ai été servi à  15 h 30 pour mon déjeuner tardif et grosse circulation Toujours agréablement surpris !!!!!! Passé de nouveau spécialité de poissons !!! Aussi !!!  J'ai été servi à table pour moins d'attente Merci pour le geste !!!",
+        "langue": "fr",
+        "date": "2025-09-12",
+        "auteur": "Jean-Jacques",
+        "auteur_lien": "https://www.google.com/maps/contrib/108755666157959380812/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNCMk51dklREAE!2m1!1s0x47e147c7a937dc65:0x5dbeec47466f9070"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-28",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "curbsidePickup": true,
+      "reservable": true,
+      "outdoorSeating": true,
+      "servesBreakfast": true,
+      "servesLunch": true,
+      "servesDinner": true,
+      "servesCoffee": true,
+      "servesBeer": false,
+      "servesWine": false,
+      "servesCocktails": false,
+      "goodForChildren": true,
+      "goodForGroups": true,
+      "liveMusic": false,
+      "allowsDogs": false,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "O'TAKSİM RESTAURANT ÉVREUX — Restaurant à Évreux",
+    "meta_titre": "O'TAKSİM RESTAURANT ÉVREUX à Évreux : horaires, avis",
+    "meta_description": "O'TAKSİM RESTAURANT ÉVREUX, restaurant à Évreux : horaires d'ouverture, note Google 4,6/5 (154 avis), téléphone, adresse et itinéraire.",
+    "chapo": "O'TAKSİM RESTAURANT ÉVREUX exerce l'activité de restaurant au 2 Rue de Russelsheim, à Évreux. Ouvert sept jours sur sept au relevé du 28 décembre 2026. Téléphone : 02 76 55 20 06. Note Google : 4,6 sur 5 pour 154 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "O'TAKSİM RESTAURANT ÉVREUX en quelques mots",
+        "paragraphes": [
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 28 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de O'TAKSİM RESTAURANT ÉVREUX",
+        "paragraphes": [
+          "Proposé : sur place, à emporter, livraison, retrait en voiture, réservation possible, terrasse, petit-déjeuner, déjeuner, dîner, café, adapté aux enfants, adapté aux groupes et toilettes.",
+          "Non proposé selon la fiche Google : bière, vin, cocktails, musique live et chiens acceptés.",
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 28 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 2 Rue de Russelsheim, 27000 Évreux.",
+          "Coordonnées GPS : 49.00890, 1.16121. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter O'TAKSİM RESTAURANT ÉVREUX",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 76 55 20 06, ou directement sur place aux horaires d'ouverture.",
+          "La fiche Google indique que la réservation est possible."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de O'TAKSİM RESTAURANT ÉVREUX",
+        "paragraphes": [
+          "Note de 4,6 sur 5 pour 154 avis Google au relevé du 28 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de O'TAKSİM RESTAURANT ÉVREUX ?",
+        "r": "Au relevé du 28 décembre 2026, O'TAKSİM RESTAURANT ÉVREUX était ouvert sept jours sur sept. Dans le détail — lundi : de 8 h à 23 h ; mardi : de 8 h à 23 h ; mercredi : de 8 h à 23 h ; jeudi : de 8 h à 23 h ; vendredi : de 8 h à 23 h ; samedi : de 8 h à 23 h ; dimanche : de 8 h à 23 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "O'TAKSİM RESTAURANT ÉVREUX est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, O'TAKSİM RESTAURANT ÉVREUX est ouvert de 8 h à 23 h (horaires relevés le 28 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve O'TAKSİM RESTAURANT ÉVREUX ?",
+        "r": "O'TAKSİM RESTAURANT ÉVREUX se trouve 2 Rue de Russelsheim, 27000 Évreux. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter O'TAKSİM RESTAURANT ÉVREUX ?",
+        "r": "Par téléphone au 02 76 55 20 06, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez O'TAKSİM RESTAURANT ÉVREUX ?",
+        "r": "Oui, la fiche Google de O'TAKSİM RESTAURANT ÉVREUX indique que la réservation est possible, par téléphone au 02 76 55 20 06."
+      },
+      {
+        "q": "O'TAKSİM RESTAURANT ÉVREUX propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 28 décembre 2026) — vente à emporter : oui ; livraison : oui."
+      },
+      {
+        "q": "Quel est le niveau de prix de O'TAKSİM RESTAURANT ÉVREUX ?",
+        "r": "Google classe O'TAKSİM RESTAURANT ÉVREUX au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "O'TAKSİM RESTAURANT ÉVREUX est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-28"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-28"
+  }
+}
