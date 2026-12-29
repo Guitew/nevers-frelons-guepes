@@ -28,7 +28,7 @@
     "longitude": 1.1714289
   },
   "note": 4.1,
-  "avis": 1195,
+  "avis": 1219,
   "horaires": [
     {
       "jour": 0,
@@ -133,8 +133,8 @@
     "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-12-09T18:52:34.777Z",
-    "echecs": 3,
+    "derniere_verification": "2026-12-29T13:27:52.592Z",
+    "echecs": 4,
     "url_detectee": "http://asiakingevreux.fr/"
   },
   "suggestion": {
@@ -152,7 +152,7 @@
   "dates": {
     "collecte": "2026-10-31",
     "publication": "2026-10-31",
-    "maj": "2026-12-15"
+    "maj": "2026-12-29"
   },
   "source": "google-places",
   "avis_detail": {
@@ -336,7 +336,7 @@
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   "indexation": {
     "etat": "non-indexee",

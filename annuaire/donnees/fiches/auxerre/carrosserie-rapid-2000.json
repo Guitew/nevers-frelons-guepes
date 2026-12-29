@@ -1,0 +1,277 @@
+{
+  "id": "ChIJjyn1P9JI7kcR4YCd9aXarak",
+  "slug": "carrosserie-rapid-2000",
+  "nom": "Carrosserie Rapid'2000",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_repair",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Auxerre",
+  "ville_slug": "auxerre",
+  "adresse": {
+    "rue": "2 Avenue de Grattery",
+    "code_postal": "89000",
+    "departement": "89",
+    "region": "Bourgogne-Franche-Comté",
+    "pays": "France",
+    "complete": "2 Av. de Grattery, 89000 Auxerre"
+  },
+  "telephone": "03 86 51 75 38",
+  "geo": {
+    "latitude": 47.7838698,
+    "longitude": 3.5625194999999996
+  },
+  "note": 4.5,
+  "avis": 35,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=12226668969705963745&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-29T13:27:52.592Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-29"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-29",
+    "publication": "2026-12-29",
+    "maj": "2026-12-29"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-29",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Une portière changée ...\nTravail impeccable...\nLa voiture est comme neuve.\nJe recommande bien évidemment...",
+        "langue": "fr",
+        "date": "2025-11-10",
+        "auteur": "Gérard Dujardin",
+        "auteur_lien": "https://www.google.com/maps/contrib/104802598126521091222/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2preWFVMVJiVE42TlMxcVZYRTNNMUJEZVY4NVYxRRAB!2m1!1s0x47ee48d23ff5298f:0xa9addaa5f59d80e1"
+      },
+      {
+        "note": 5,
+        "texte": "Très bon service chez RAPID’2000 ! Travail soigné, rapide et de qualité. Équipe professionnelle et accueillante, je recommande sans hésiter !",
+        "langue": "fr",
+        "date": "2025-11-06",
+        "auteur": "Capan AKAY",
+        "auteur_lien": "https://www.google.com/maps/contrib/112170130245097244738/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21oYWJrZE5NVVE1YlRrNFp6VlZaMHhaWjNwMk9FRRAB!2m1!1s0x47ee48d23ff5298f:0xa9addaa5f59d80e1"
+      },
+      {
+        "note": 5,
+        "texte": "RAPID’2000 a fait un excellent travail sur ma voiture. Service rapide, équipe professionnelle et accueil chaleureux. Je recommande !",
+        "langue": "fr",
+        "date": "2025-11-06",
+        "auteur": "SARL AKAY",
+        "auteur_lien": "https://www.google.com/maps/contrib/113058256495241097829/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21aUVVFZG5SR2hHZDBOcGJuSkpNV3BHVjJwTlQyYxAB!2m1!1s0x47ee48d23ff5298f:0xa9addaa5f59d80e1"
+      },
+      {
+        "note": 5,
+        "texte": "Passage dans cette établissement suite a un accident en janvier 2022, la prestation en carrosserie et peinture est impeccable. Je recommande grandement!",
+        "langue": "fr",
+        "date": "2023-02-25",
+        "auteur": "Kevin Febvre",
+        "auteur_lien": "https://www.google.com/maps/contrib/116845949379430235202/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNocjdpdFBREAE!2m1!1s0x47ee48d23ff5298f:0xa9addaa5f59d80e1"
+      },
+      {
+        "note": 5,
+        "texte": "Des gens sympas et compétents !\nDe gros problèmes de livraison de pièces dont cette entreprise n'était pas responsable, ils ont fait le maximum pour réduire les délais !\nJe recommande.",
+        "langue": "fr",
+        "date": "2023-02-03",
+        "auteur": "Paul Téqui",
+        "auteur_lien": "https://www.google.com/maps/contrib/112947184112400252161/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNoc09pMGJnEAE!2m1!1s0x47ee48d23ff5298f:0xa9addaa5f59d80e1"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-29",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Carrosserie Rapid'2000 — Garage et automobile à Auxerre",
+    "meta_titre": "Carrosserie Rapid'2000 à Auxerre : horaires, avis, téléphone",
+    "meta_description": "Carrosserie Rapid'2000, garage et automobile à Auxerre : horaires d'ouverture, note Google 4,5/5 (35 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Carrosserie Rapid'2000, garage et automobile au 2 Avenue de Grattery, à Auxerre. Fermé le samedi et le dimanche au relevé du 29 décembre 2026. Téléphone : 03 86 51 75 38. Note Google : 4,5 sur 5 pour 35 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Carrosserie Rapid'2000 en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 29 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Carrosserie Rapid'2000",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 29 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 2 Avenue de Grattery, 89000 Auxerre.",
+          "Coordonnées GPS : 47.78387, 3.56252. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Carrosserie Rapid'2000",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 86 51 75 38, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Carrosserie Rapid'2000",
+        "paragraphes": [
+          "Note de 4,5 sur 5 pour 35 avis Google au relevé du 29 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Carrosserie Rapid'2000 ?",
+        "r": "Au relevé du 29 décembre 2026, Carrosserie Rapid'2000 était fermé le samedi et le dimanche. Dans le détail — lundi : de 9 h à 12 h et de 14 h à 18 h ; mardi : de 9 h à 12 h et de 14 h à 18 h ; mercredi : de 9 h à 12 h et de 14 h à 18 h ; jeudi : de 9 h à 12 h et de 14 h à 18 h ; vendredi : de 9 h à 12 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Carrosserie Rapid'2000 est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 29 décembre 2026, Carrosserie Rapid'2000 est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Carrosserie Rapid'2000 ?",
+        "r": "Carrosserie Rapid'2000 se trouve 2 Av. de Grattery, 89000 Auxerre. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Carrosserie Rapid'2000 ?",
+        "r": "Par téléphone au 03 86 51 75 38, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Carrosserie Rapid'2000 est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-29"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-29"
+  }
+}

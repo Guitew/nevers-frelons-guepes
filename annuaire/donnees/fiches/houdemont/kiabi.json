@@ -31,7 +31,7 @@
     "longitude": 6.1833378
   },
   "note": 4.4,
-  "avis": 3086,
+  "avis": 3095,
   "horaires": [
     {
       "jour": 0,
@@ -104,15 +104,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=648481155724617341&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://www.kiabi.com/magasin/kiabi-HOUDEMONT_FMHOUDE",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
+    "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-12-09T18:52:34.777Z",
-    "echecs": 1,
-    "url_detectee": null
+    "derniere_verification": "2026-12-29T13:27:52.592Z",
+    "echecs": 2,
+    "url_detectee": "https://www.kiabi.com/magasin/kiabi-HOUDEMONT_FMHOUDE"
   },
   "suggestion": {
     "etat": "en-attente",
@@ -124,7 +124,7 @@
   "dates": {
     "collecte": "2026-12-09",
     "publication": "2026-12-09",
-    "maj": "2026-12-09"
+    "maj": "2026-12-29"
   },
   "source": "google-places",
   "avis_detail": {
@@ -273,12 +273,12 @@
   "statut_google": "OPERATIONAL",
   "audience": {
     "clics": 0,
-    "impressions": 318,
+    "impressions": 320,
     "position": 8.3,
     "fenetreJours": 90,
     "clicsRecents": 0,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   }
 }

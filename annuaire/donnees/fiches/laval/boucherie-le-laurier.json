@@ -1,0 +1,284 @@
+{
+  "id": "ChIJVdZDrRb_CEgRyD9f7fUceE0",
+  "slug": "boucherie-le-laurier",
+  "nom": "Boucherie Le Laurier",
+  "categorie": "commerces-alimentation",
+  "categorie_gmb": "Boucherie",
+  "type_principal": "butcher_shop",
+  "types": [
+    "butcher_shop",
+    "manufacturer",
+    "food_store",
+    "store",
+    "food",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Laval",
+  "ville_slug": "laval",
+  "adresse": {
+    "rue": "1 Rue Masséna",
+    "code_postal": "53000",
+    "departement": "53",
+    "region": "Pays de la Loire",
+    "pays": "France",
+    "complete": "1 Rue Masséna, 53000 Laval"
+  },
+  "telephone": "09 87 33 68 73",
+  "geo": {
+    "latitude": 48.057386799999996,
+    "longitude": -0.7456096
+  },
+  "note": 4.3,
+  "avis": 67,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "20:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=5582243580700737480&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-29T13:27:52.592Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-29"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-29",
+    "publication": "2026-12-29",
+    "maj": "2026-12-29"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-29",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Très bonne charcuterie et petit coin traiteur très pratique",
+        "langue": "fr",
+        "date": "2026-11-27",
+        "auteur": "CHRISTOPHE BEAUDEQUIN",
+        "auteur_lien": "https://www.google.com/maps/contrib/117791812572412627757/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GcGRrTXhXazF5WW1sR1ZVUnFabHBVUkZsbk9WRRAB!2m1!1s0x4808ff16ad43d655:0x4d781cf5ed5f3fc8"
+      },
+      {
+        "note": 5,
+        "texte": "Très bon accueil,  souriant,  disponible et produits de qualité. J'y vais depuis de nombreuses années.",
+        "langue": "fr",
+        "date": "2026-11-19",
+        "auteur": "Vally53",
+        "auteur_lien": "https://www.google.com/maps/contrib/100353912814494483850/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21KR1pHbEhXRUpETkhGSlVXZzJXVFpLUVVONWNuYxAB!2m1!1s0x4808ff16ad43d655:0x4d781cf5ed5f3fc8"
+      },
+      {
+        "note": 1,
+        "texte": "Super cher, pour 5 canettes et une bouteille d’un litre de coca… 9 euro\nJe reviendrais plus",
+        "langue": "fr",
+        "date": "2026-07-12",
+        "auteur": "Manon Saras",
+        "auteur_lien": "https://www.google.com/maps/contrib/117000787441750434775/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2sxUFFVUk1hMk5rUkhSalZEaEhUbkZoY1docWVXYxAB!2m1!1s0x4808ff16ad43d655:0x4d781cf5ed5f3fc8"
+      },
+      {
+        "note": 1,
+        "texte": "Pas accueillant ( pas de réponse au salam ) un regard méprisant,je regarde la viande qui ne donne pas envie donc je me rabats sur les poulets rôtis et là on me dit qu’ils sont pas prêt ( on est dimanche et il est 11h50) je demande quand ils seront cuits , et il me dit dans 1h, genre si t’es pas content va voir ailleurs. Jamais ils ne me reverront (ils ne sont pas commerçants du tout ) sinon pour avoir un accueil chaleureux et poli je vous conseille amana market ou la boucherie des pommerais qui sont de très bonne qualité et très gentils ! Celui de saint Nicolas ne mérite pas notre argent",
+        "langue": "fr",
+        "date": "2025-08-13",
+        "auteur": "Fastoch",
+        "auteur_lien": "https://www.google.com/maps/contrib/115778606407440108589/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT201dExXaHpWR1ozWlV0U2RHeGxXRUZFU2poRlpXYxAB!2m1!1s0x4808ff16ad43d655:0x4d781cf5ed5f3fc8"
+      },
+      {
+        "note": 5,
+        "texte": "C’est une boucherie qui est ouverte de huit heures à 20h. La viande est de bonne qualité le personnel à l’écoute, des personnes de confiance, je croyais avoir perdu ma carte bleue j’ai appelé et ils l’ont laissé de côté ,",
+        "langue": "fr",
+        "date": "2024-12-13",
+        "auteur": "Hanoï Youakim",
+        "auteur_lien": "https://www.google.com/maps/contrib/110359425291223572600/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUN2amJyNmpRRRAB!2m1!1s0x4808ff16ad43d655:0x4d781cf5ed5f3fc8"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-29",
+    "options": {
+      "delivery": false,
+      "curbsidePickup": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Boucherie Le Laurier — Commerce d'alimentation à Laval",
+    "meta_titre": "Boucherie Le Laurier à Laval : horaires, avis, téléphone",
+    "meta_description": "Boucherie Le Laurier, commerce d'alimentation à Laval : horaires d'ouverture, note Google 4,3/5 (67 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Boucherie Le Laurier, un commerce d'alimentation au 1 Rue Masséna, à Laval. Ouvert sept jours sur sept au relevé du 29 décembre 2026. Téléphone : 09 87 33 68 73. Note Google : 4,3 sur 5 pour 67 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Boucherie Le Laurier en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Boucherie », dans notre rubrique Commerce d'alimentation.",
+          "D'après le relevé du 29 décembre 2026, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Boucherie Le Laurier",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : livraison et retrait en voiture.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 29 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 1 Rue Masséna, 53000 Laval.",
+          "Coordonnées GPS : 48.05739, -0.74561. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Boucherie Le Laurier",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 09 87 33 68 73, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Boucherie Le Laurier",
+        "paragraphes": [
+          "Note de 4,3 sur 5 pour 67 avis Google au relevé du 29 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Boucherie Le Laurier ?",
+        "r": "Au relevé du 29 décembre 2026, Boucherie Le Laurier était ouvert sept jours sur sept. Dans le détail — lundi : de 8 h 30 à 20 h ; mardi : de 8 h 30 à 20 h ; mercredi : de 8 h 30 à 20 h ; jeudi : de 8 h 30 à 20 h ; vendredi : de 8 h 30 à 20 h ; samedi : de 8 h 30 à 20 h ; dimanche : de 8 h 30 à 20 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Boucherie Le Laurier est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Boucherie Le Laurier est ouvert de 8 h 30 à 20 h (horaires relevés le 29 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Boucherie Le Laurier ?",
+        "r": "Boucherie Le Laurier se trouve 1 Rue Masséna, 53000 Laval. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Boucherie Le Laurier ?",
+        "r": "Par téléphone au 09 87 33 68 73, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Boucherie Le Laurier propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 29 décembre 2026) — livraison : non."
+      },
+      {
+        "q": "Boucherie Le Laurier est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-29"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-29"
+  }
+}

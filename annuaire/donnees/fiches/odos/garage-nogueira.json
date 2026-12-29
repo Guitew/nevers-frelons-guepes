@@ -1,0 +1,281 @@
+{
+  "id": "ChIJ38BEEl_UqRIR8ysRTbdkUls",
+  "slug": "garage-nogueira",
+  "nom": "Garage NOGUEIRA",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_repair",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Odos",
+  "ville_slug": "odos",
+  "adresse": {
+    "rue": "34 Avenue de Lourdes",
+    "code_postal": "65310",
+    "departement": "65",
+    "region": "Occitanie",
+    "pays": "France",
+    "complete": "34 Av. de Lourdes, 65310 Odos"
+  },
+  "telephone": "05 62 51 99 39",
+  "geo": {
+    "latitude": 43.213681799999996,
+    "longitude": 0.0488826
+  },
+  "note": 4.8,
+  "avis": 115,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=6580432743976479731&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-29T13:27:52.592Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-29"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-29",
+    "publication": "2026-12-29",
+    "maj": "2026-12-29"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-29",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Propriétaire de véhicules haut de gamme, j’ai une confiance aveugle en cette entreprise de par son professionnalisme, son exigence et son savoir-faire.\nJe recommande vivement",
+        "langue": "fr",
+        "date": "2026-12-04",
+        "auteur": "Olivier Dutter",
+        "auteur_lien": "https://www.google.com/maps/contrib/100904327941688814457/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21relltVk9ielZSVkRVeU5UQkJRVGMwVEV0SlQzYxAB!2m1!1s0x12a9d45f1244c0df:0x5b5264b74d112bf3"
+      },
+      {
+        "note": 5,
+        "texte": "Aujourd'hui je récupère ma voiture 🚗 qui était en réparation, une secrétaire très sympa, un chef d'atelier très très sympathique et surtout compréhensif. Oui bravo à votre équipe. Merci beaucoup a tous M PRESANI",
+        "langue": "fr",
+        "date": "2026-10-26",
+        "auteur": "Joel Presani",
+        "auteur_lien": "https://www.google.com/maps/contrib/105518429115386605489/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwQ1p6UlpVMVJwTVZKd05XZFJOR0pGY0d4MlJtYxAB!2m1!1s0x12a9d45f1244c0df:0x5b5264b74d112bf3"
+      },
+      {
+        "note": 5,
+        "texte": "Acceuil physique et téléphonique tres agréable et service d'expertise rapide,pas encore testé la réparation mais je ne suis pas inquiet.",
+        "langue": "fr",
+        "date": "2026-09-04",
+        "auteur": "Foodie",
+        "auteur_lien": "https://www.google.com/maps/contrib/101090004036248547593/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tGcGFqTmlYM05yVGtrelJrUkNkMkkyVHpoME1uYxAB!2m1!1s0x12a9d45f1244c0df:0x5b5264b74d112bf3"
+      },
+      {
+        "note": 5,
+        "texte": "Carrosserie de grande qualité avec un personnel professionnel et efficace.\nIls sont de très bon conseil et trouvent toujours une solution pour vous aider au mieux dans le suivi de votre sinistre.\nUn grand merci à vous.",
+        "langue": "fr",
+        "date": "2026-08-23",
+        "auteur": "Fatima zohra elkouach",
+        "auteur_lien": "https://www.google.com/maps/contrib/106538244038818147959/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2toNE5WbE9TMk13YXpWc1JIVkhVRVF6YzBNNExYYxAB!2m1!1s0x12a9d45f1244c0df:0x5b5264b74d112bf3"
+      },
+      {
+        "note": 5,
+        "texte": "Mardi 2 juin je recupere ma voiture .Une équipe extraordinaire et accueillante...  une secrétaire à l écoute ,adorable . La personne qui ma remis ma voiture super professionnel et adorable également. Un travail remarquable je tenais à vous dire un grand  Merci a tous pour tout.madame fernandez (Renault capture) respect en plus j ai récupérer ma voiture !!! Toute propre MERCI a tous🥰",
+        "langue": "fr",
+        "date": "2026-06-02",
+        "auteur": "Maria Fernandez",
+        "auteur_lien": "https://www.google.com/maps/contrib/108263434059171187276/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25kTWFERkpUMVpCWHpWdGVqQm5ObEk0Y0RVeFdrRRAB!2m1!1s0x12a9d45f1244c0df:0x5b5264b74d112bf3"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-29",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Garage NOGUEIRA — Garage et automobile à Odos",
+    "meta_titre": "Garage NOGUEIRA à Odos : horaires, avis, téléphone",
+    "meta_description": "Garage NOGUEIRA, garage et automobile à Odos : horaires d'ouverture, note Google 4,8/5 (115 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Garage NOGUEIRA est un garage et automobile au 34 Avenue de Lourdes, à Odos. Fermé le samedi et le dimanche au relevé du 29 décembre 2026. Téléphone : 05 62 51 99 39. Note Google : 4,8 sur 5 pour 115 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Garage NOGUEIRA en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 29 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Garage NOGUEIRA",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 29 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 34 Avenue de Lourdes, 65310 Odos.",
+          "Coordonnées GPS : 43.21368, 0.04888. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Garage NOGUEIRA",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 05 62 51 99 39, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Garage NOGUEIRA",
+        "paragraphes": [
+          "Note de 4,8 sur 5 pour 115 avis Google au relevé du 29 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Garage NOGUEIRA ?",
+        "r": "Au relevé du 29 décembre 2026, Garage NOGUEIRA était fermé le samedi et le dimanche. Dans le détail — lundi : de 14 h à 18 h ; mardi : de 8 h 30 à 12 h et de 14 h à 18 h ; mercredi : de 8 h 30 à 12 h et de 14 h à 18 h ; jeudi : de 8 h 30 à 12 h et de 14 h à 18 h ; vendredi : de 8 h 30 à 12 h et de 14 h à 18 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Garage NOGUEIRA est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 29 décembre 2026, Garage NOGUEIRA est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Garage NOGUEIRA ?",
+        "r": "Garage NOGUEIRA se trouve 34 Av. de Lourdes, 65310 Odos. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Garage NOGUEIRA ?",
+        "r": "Par téléphone au 05 62 51 99 39, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Garage NOGUEIRA est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-29"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-29"
+  }
+}

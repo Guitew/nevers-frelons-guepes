@@ -1,5 +1,133 @@
 [
   {
+    "date": "2026-12-29T13:28:09.193Z",
+    "type": "retrait-410",
+    "id": "ChIJne1KRLgnVQ0RVN2GfDWC6A0",
+    "nom": "Babylone",
+    "url": "/mode-equipement-maison/bordeaux/babylone/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-29T13:28:09.211Z",
+    "type": "retrait-410",
+    "id": "ChIJ9QDUmAfq9EcRVVsNQON36pc",
+    "nom": "Cordonnerie des États-Unis",
+    "url": "/menuiserie-serrurerie/lyon/cordonnerie-des-etats-unis/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-29T13:28:09.215Z",
+    "type": "retrait-410",
+    "id": "ChIJO10K5N8T5kcRIMltiIvr3EM",
+    "nom": "Marché Suzanne Buisson - Bondy Nord",
+    "url": "/commerces-alimentation/bondy/marche-suzanne-buisson-bondy-nord/",
+    "motif": "backlink jamais posé après 45 jours de délai de grâce",
+    "cible": null
+  },
+  {
+    "date": "2026-12-29T13:27:52.704Z",
+    "type": "backlink-absent",
+    "id": "ChIJVdZDrRb_CEgRyD9f7fUceE0",
+    "nom": "Boucherie Le Laurier",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-29T13:27:52.757Z",
+    "type": "backlink-absent",
+    "id": "ChIJjyn1P9JI7kcR4YCd9aXarak",
+    "nom": "Carrosserie Rapid'2000",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-29T13:27:52.802Z",
+    "type": "backlink-absent",
+    "id": "ChIJ38BEEl_UqRIR8ysRTbdkUls",
+    "nom": "Garage NOGUEIRA",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-29T13:27:52.852Z",
+    "type": "backlink-absent",
+    "id": "ChIJiUjuFcAQrxIRRJhJxaG8IY8",
+    "nom": "Le Fournil des Pyrénées",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-29T13:27:52.897Z",
+    "type": "backlink-absent",
+    "id": "ChIJz6rZK3P1-EcR54HuaItdSWM",
+    "nom": "Relais Saint Jacques",
+    "url": null,
+    "precedent": "en-attente"
+  },
+  {
+    "date": "2026-12-29T13:27:52.996Z",
+    "type": "backlink-introuvable",
+    "id": "ChIJc4cTn-7ttRIRumGhmYm8p0E",
+    "nom": "Le pontet",
+    "url": null,
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-29T13:27:54.173Z",
+    "type": "backlink-externe",
+    "id": "ChIJf_WszbuYlEcRfSaA4ize_wg",
+    "nom": "Kiabi",
+    "url": "https://www.kiabi.com/magasin/kiabi-HOUDEMONT_FMHOUDE",
+    "precedent": "absent"
+  },
+  {
+    "date": "2026-12-29T13:27:52.061Z",
+    "type": "publication",
+    "id": "ChIJz6rZK3P1-EcR54HuaItdSWM",
+    "nom": "Relais Saint Jacques",
+    "url": "/restaurants/gimel-les-cascades/relais-saint-jacques/",
+    "categorie": "restaurants",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-29T13:27:52.142Z",
+    "type": "publication",
+    "id": "ChIJiUjuFcAQrxIRRJhJxaG8IY8",
+    "nom": "Le Fournil des Pyrénées",
+    "url": "/boulangeries-patisseries/foix/le-fournil-des-pyrenees/",
+    "categorie": "boulangeries-patisseries",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-29T13:27:52.237Z",
+    "type": "publication",
+    "id": "ChIJVdZDrRb_CEgRyD9f7fUceE0",
+    "nom": "Boucherie Le Laurier",
+    "url": "/commerces-alimentation/laval/boucherie-le-laurier/",
+    "categorie": "commerces-alimentation",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-29T13:27:52.329Z",
+    "type": "publication",
+    "id": "ChIJ38BEEl_UqRIR8ysRTbdkUls",
+    "nom": "Garage NOGUEIRA",
+    "url": "/garages-automobile/odos/garage-nogueira/",
+    "categorie": "garages-automobile",
+    "source": "google-places"
+  },
+  {
+    "date": "2026-12-29T13:27:52.402Z",
+    "type": "publication",
+    "id": "ChIJjyn1P9JI7kcR4YCd9aXarak",
+    "nom": "Carrosserie Rapid'2000",
+    "url": "/garages-automobile/auxerre/carrosserie-rapid-2000/",
+    "categorie": "garages-automobile",
+    "source": "google-places"
+  },
+  {
     "date": "2026-12-28T14:08:25.696Z",
     "type": "suggestion-soumise",
     "id": "ChIJg3-BAL3yikcR4Mpn8dDMYMU",

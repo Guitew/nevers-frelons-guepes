@@ -1,0 +1,291 @@
+{
+  "id": "ChIJiUjuFcAQrxIRRJhJxaG8IY8",
+  "slug": "le-fournil-des-pyrenees",
+  "nom": "Le Fournil des Pyrénées",
+  "categorie": "boulangeries-patisseries",
+  "categorie_gmb": "Boulangerie",
+  "type_principal": "bakery",
+  "types": [
+    "bakery",
+    "food_store",
+    "store",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Foix",
+  "ville_slug": "foix",
+  "adresse": {
+    "rue": "Route d'Espagne",
+    "code_postal": "09000",
+    "departement": "09",
+    "region": "Occitanie",
+    "pays": "France",
+    "complete": "Rte d'Espagne, 09000 Foix"
+  },
+  "telephone": "05 61 02 77 83",
+  "geo": {
+    "latitude": 42.9469028,
+    "longitude": 1.6273171
+  },
+  "note": 4.1,
+  "avis": 263,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "07:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=10313732024640837700&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-29T13:27:52.592Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-29"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-29",
+    "publication": "2026-12-29",
+    "maj": "2026-12-29"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-29",
+    "liste": [
+      {
+        "note": 1,
+        "texte": "Très mauvaise expérience dans cette boulangerie. Les sandwichs sont tout simplement immangeables, la qualité est vraiment médiocre. Et vu les prix pratiqués, on s’attend au minimum à avoir des produits corrects et de qualité. Payer aussi cher pour manger des sandwichs aussi mauvais, c’est franchement abusé !\n\nConcernant les patrons, et particulièrement la patronne, l’accueil est tout aussi déplorable. Désagréables, hautains et aucun sens du commerce. On a vraiment l’impression de déranger lorsqu’on est client.\n\nQuand on tient un commerce, le minimum est de savoir accueillir les gens, de respecter sa clientèle et de proposer des produits à la hauteur des prix demandés.\n\nPour ma part, je ne recommande absolument pas cette boulangerie. Il y a largement mieux ailleurs, et surtout pour le prix !",
+        "langue": "fr",
+        "date": "2026-12-15",
+        "auteur": "lilou 0645",
+        "auteur_lien": "https://www.google.com/maps/contrib/100161135390385501684/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t0RlEzZzFTMUZVYkhkc1pHNTBWemw0YnpCWk1tYxAB!2m1!1s0x12af10c015ee4889:0x8f21bca1c5499844"
+      },
+      {
+        "note": 3,
+        "texte": "En arrivant je vois une serveuse devant en train de fumer.\nElle rentre elle se lave pas les mains elle se gratte la tête puis elle me sert en touchant les produits avec ses mains ...\nhygiène à revoir attention y'en a qui s'en foutent mais il y en a qui regardent bcp de choses !!",
+        "langue": "fr",
+        "date": "2026-11-13",
+        "auteur": "Mel Mel",
+        "auteur_lien": "https://www.google.com/maps/contrib/108864711728189154785/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pCUVEwdzNUSEV0ZUdwc2FHdEZSelpGVVRKQlVsRRAB!2m1!1s0x12af10c015ee4889:0x8f21bca1c5499844"
+      },
+      {
+        "note": 1,
+        "texte": "Marre de ces boulangeries qui ne veut pas retirer un ingrédient dont on est allergique des sandwichs prétextant qu'ils n'ont pas le droit. A que je sache, les rondelles de tomates n'y sont pas nées dedans le sandwich.... Il y a bien quelqu'un qui les y a mises...\nJe serai donc un client de moins...",
+        "langue": "fr",
+        "date": "2026-11-02",
+        "auteur": "Jean-Christophe “Jean-Chri” OLERON",
+        "auteur_lien": "https://www.google.com/maps/contrib/114581732734641238418/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25Wb1gyVklUR1JPZVRsV1UwODNkbVE0TTA1NlRHYxAB!2m1!1s0x12af10c015ee4889:0x8f21bca1c5499844"
+      },
+      {
+        "note": 2,
+        "texte": "Une évidence c'est de prendre ses jambes a son coup, la patronne est tellement désagréable qu'ils ont un turn over impressionnant, pauvre personnel. Lorsque que l'on est pas commerçant et exécrable ne pas ouvrir un commerce pour éviter de maltraiter de jeunes employés.",
+        "langue": "fr",
+        "date": "2026-08-27",
+        "auteur": "tiane Sousou",
+        "auteur_lien": "https://www.google.com/maps/contrib/107739663167183952715/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xab2VreE5WVTVMYVZocWQwMVNUek5QUVdWV2NuYxAB!2m1!1s0x12af10c015ee4889:0x8f21bca1c5499844"
+      },
+      {
+        "note": 1,
+        "texte": "5 Paninis burger achetés ce mercredi... Moisi , poil et goût douteux selon mes parents et mes enfants (je n'y ai pas goûté ) ... 2 jours de diarrhée pour tous ceux qui en ont mangé. Je reviens le vendredi après midi . Il n'y avait pas les filles du matin , pas un responsable .... Donc je reviens le samedi ... Je commence a discuter avec la jeune ( très agréable) je lui montre les photos , elle va en parler à sa patronne qui la renvoie en lui disant \"j'en fais tous les jours , je suis occupée \" .... De la je demande à ce qu'elle vienne et je lui dis que la moindre des choses, quand une cliente arrive avec une réclamation, c'est de venir la voir ... Elle s'emporte elle me dis que le moisi c'est du lin de toile  , ce qu'au pire je peux entendre, quand bien même les poils ça c'est pas naturels ... Sa réponse : c'est pas les miens !\nSelon les deux ( madame monsieur) c'est la meilleure boulangerie du monde ils font manger 200 personnes par jour et ils sont irréprochables ...  Moi je suis commerçante et même si je suis sûre de mes produits , une erreur ça arrive et si une cliente arrive avec un truc comme ça je la rembourse et je m'excuse .... Voilà au moins je m'excuse !!!!! Je me suis faîte parler comme si j'étais une merde , pas de remboursement parce que j'ai pas ramener les paninis pis de toute manière ils s'en foute de perdre une cliente .... Fuyez les ... Au moindre truc ça sera de votre faute !",
+        "langue": "fr",
+        "date": "2026-08-01",
+        "auteur": "Lydiane Talbot",
+        "auteur_lien": "https://www.google.com/maps/contrib/112803589947168942426/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25WVlYyVnpVekJrVkRKd1dFWmxSRGRsTkU5VGNIYxAB!2m1!1s0x12af10c015ee4889:0x8f21bca1c5499844"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-29",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "takeout": true,
+      "delivery": false,
+      "servesBreakfast": true,
+      "servesCoffee": true,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Le Fournil des Pyrénées — Boulangerie-pâtisserie à Foix",
+    "meta_titre": "Le Fournil des Pyrénées à Foix : horaires, avis, téléphone",
+    "meta_description": "Le Fournil des Pyrénées, boulangerie-pâtisserie à Foix : horaires d'ouverture, note Google 4,1/5 (263 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Le Fournil des Pyrénées, une boulangerie-pâtisserie au Route d'Espagne, à Foix. Ouvert tous les jours sauf le dimanche au relevé du 29 décembre 2026. Téléphone : 05 61 02 77 83. Note Google : 4,1 sur 5 pour 263 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Le Fournil des Pyrénées en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Boulangerie », dans notre rubrique Boulangerie-pâtisserie.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 29 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Le Fournil des Pyrénées",
+        "paragraphes": [
+          "Proposé : à emporter, petit-déjeuner, café et toilettes.",
+          "Non proposé selon la fiche Google : livraison.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 29 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au Route d'Espagne, 09000 Foix.",
+          "Coordonnées GPS : 42.94690, 1.62732. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Le Fournil des Pyrénées",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 05 61 02 77 83, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Le Fournil des Pyrénées",
+        "paragraphes": [
+          "Note de 4,1 sur 5 pour 263 avis Google au relevé du 29 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Le Fournil des Pyrénées ?",
+        "r": "Au relevé du 29 décembre 2026, Le Fournil des Pyrénées était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 7 h à 19 h ; mardi : de 7 h à 19 h ; mercredi : de 7 h à 19 h ; jeudi : de 7 h à 19 h ; vendredi : de 7 h à 19 h ; samedi : de 7 h à 19 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Le Fournil des Pyrénées est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 29 décembre 2026, Le Fournil des Pyrénées est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Le Fournil des Pyrénées ?",
+        "r": "Le Fournil des Pyrénées se trouve Rte d'Espagne, 09000 Foix. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Le Fournil des Pyrénées ?",
+        "r": "Par téléphone au 05 61 02 77 83, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Le Fournil des Pyrénées propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 29 décembre 2026) — vente à emporter : oui ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de Le Fournil des Pyrénées ?",
+        "r": "Google classe Le Fournil des Pyrénées au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "Le Fournil des Pyrénées est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-29"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-29"
+  }
+}
