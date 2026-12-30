@@ -1,0 +1,285 @@
+{
+  "id": "ChIJM_764v9--UcRFFYrdL2EmWc",
+  "slug": "carrosserie-le-galliard-franck",
+  "nom": "Carrosserie Le Galliard Franck",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_repair",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Guéret",
+  "ville_slug": "gueret",
+  "adresse": {
+    "rue": "1 Chemin de la Petite Couture",
+    "code_postal": "23000",
+    "departement": "23",
+    "region": "Nouvelle-Aquitaine",
+    "pays": "France",
+    "complete": "1 Chem. de la Petite Couture, 23000 Guéret"
+  },
+  "telephone": "05 55 52 80 81",
+  "geo": {
+    "latitude": 46.1552052,
+    "longitude": 1.8676922000000002
+  },
+  "note": 4.7,
+  "avis": 30,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=7465143806575990292&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-30T12:46:19.054Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-30"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-30",
+    "publication": "2026-12-30",
+    "maj": "2026-12-30"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-30",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Travail soigné.  Véhicule de courtoisie. Véhicule rendu très propre (intérieur et extérieur). Très bon accueil et à l'écoute du client.",
+        "langue": "fr",
+        "date": "2025-08-19",
+        "auteur": "Dominique F0REAU",
+        "auteur_lien": "https://www.google.com/maps/contrib/117968059914117047994/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205U2FXUlBaRmQxZFZSSlRUSjJRMHBEU1VacFNYYxAB!2m1!1s0x47f97effe2fafe33:0x679984bd742b5614"
+      },
+      {
+        "note": 4,
+        "texte": "Je souhaitais saeulement un renseignement concernant mon automobile. J'ai été extrêmement bien  reçu par un mécanicien, alors même que le garage n'ouvrait que un quart d'heure plus tard !",
+        "langue": "fr",
+        "date": "2025-06-04",
+        "auteur": "Yol Fresn",
+        "auteur_lien": "https://www.google.com/maps/contrib/116624487192916544204/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VLWHBnc1RycUwzSThnRRAB!2m1!1s0x47f97effe2fafe33:0x679984bd742b5614"
+      },
+      {
+        "note": 5,
+        "texte": "Je viens de récupérer mon i20 aujourd'hui comme neuve.\nTrès professionnel  rapide et très gentil\nVous pouvez y aller les yeux fermés",
+        "langue": "fr",
+        "date": "2025-03-20",
+        "auteur": "Estelle Lejeune",
+        "auteur_lien": "https://www.google.com/maps/contrib/105560522084983920061/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnTUN3MWVQa3Z3RRAB!2m1!1s0x47f97effe2fafe33:0x679984bd742b5614"
+      },
+      {
+        "note": 5,
+        "texte": "Pour réparation fissure sur casquette C car accueil très sympathique et rassurant/ explications des travaux à faire/prise en charge respectée/devis et durée des travaux respectés/ résultats nikels/véhicule rendu très propre  : n'hésitez pas à fréquenter ce garage vous ne serez pas déçu . Mm",
+        "langue": "fr",
+        "date": "2024-10-13",
+        "auteur": "marc mercier",
+        "auteur_lien": "https://www.google.com/maps/contrib/114603112293884370160/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNYaEp1dzd3RRAB!2m1!1s0x47f97effe2fafe33:0x679984bd742b5614"
+      },
+      {
+        "note": 5,
+        "texte": "Bon professionnel consciencieux au travail soigné.\nPrêt d'un véhicule de courtoisie pendant toute la durée des travaux.\nVéhicule rendu propre même à l'intérieur (aspirateur).\nJe recommande.",
+        "langue": "fr",
+        "date": "2024-04-08",
+        "auteur": "annabelle bouras",
+        "auteur_lien": "https://www.google.com/maps/contrib/100005641604334259695/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURELXJYOFVnEAE!2m1!1s0x47f97effe2fafe33:0x679984bd742b5614"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-30",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Carrosserie Le Galliard Franck — Garage et automobile à Guéret",
+    "meta_titre": "Carrosserie Le Galliard Franck à Guéret : horaires, avis",
+    "meta_description": "Carrosserie Le Galliard Franck, garage et automobile à Guéret : horaires d'ouverture, note Google 4,7/5 (30 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Carrosserie Le Galliard Franck, un garage et automobile au 1 Chemin de la Petite Couture, à Guéret. Ouvert tous les jours sauf le dimanche au relevé du 30 décembre 2026. Téléphone : 05 55 52 80 81. Note Google : 4,7 sur 5 pour 30 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Carrosserie Le Galliard Franck en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 30 décembre 2026, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Carrosserie Le Galliard Franck",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 30 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 1 Chemin de la Petite Couture, 23000 Guéret.",
+          "Coordonnées GPS : 46.15521, 1.86769. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Carrosserie Le Galliard Franck",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 05 55 52 80 81, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Carrosserie Le Galliard Franck",
+        "paragraphes": [
+          "Note de 4,7 sur 5 pour 30 avis Google au relevé du 30 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Carrosserie Le Galliard Franck ?",
+        "r": "Au relevé du 30 décembre 2026, Carrosserie Le Galliard Franck était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 14 h à 18 h ; mardi : de 8 h à 12 h et de 14 h à 18 h ; mercredi : de 8 h à 12 h et de 14 h à 18 h ; jeudi : de 8 h à 12 h et de 14 h à 18 h ; vendredi : de 8 h à 12 h et de 14 h à 18 h ; samedi : de 9 h à 12 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Carrosserie Le Galliard Franck est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 30 décembre 2026, Carrosserie Le Galliard Franck est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Carrosserie Le Galliard Franck ?",
+        "r": "Carrosserie Le Galliard Franck se trouve 1 Chem. de la Petite Couture, 23000 Guéret. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Carrosserie Le Galliard Franck ?",
+        "r": "Par téléphone au 05 55 52 80 81, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Carrosserie Le Galliard Franck est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-30"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-30"
+  }
+}

@@ -32,7 +32,7 @@
     "longitude": -4.1120453999999995
   },
   "note": 4,
-  "avis": 950,
+  "avis": 953,
   "horaires": [
     {
       "jour": 0,
@@ -139,15 +139,15 @@
     "Toilettes accessibles en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=12948350828735761371&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://lanniron.com/fr/camping-hebergements/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
+    "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-12-09T18:52:34.777Z",
-    "echecs": 1,
-    "url_detectee": null
+    "derniere_verification": "2026-12-30T12:46:19.054Z",
+    "echecs": 2,
+    "url_detectee": "https://lanniron.com/fr/camping-hebergements/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -159,7 +159,7 @@
   "dates": {
     "collecte": "2026-12-09",
     "publication": "2026-12-09",
-    "maj": "2026-12-10"
+    "maj": "2026-12-30"
   },
   "source": "google-places",
   "avis_detail": {
@@ -306,12 +306,12 @@
   "statut_google": "OPERATIONAL",
   "audience": {
     "clics": 64,
-    "impressions": 616,
-    "position": 4.6,
+    "impressions": 621,
+    "position": 5,
     "fenetreJours": 90,
     "clicsRecents": 64,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   }
 }

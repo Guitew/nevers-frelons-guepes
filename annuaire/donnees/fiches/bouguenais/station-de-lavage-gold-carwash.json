@@ -1,0 +1,238 @@
+{
+  "id": "ChIJGQ8gxBDrBUgRqIWtAn2AvEE",
+  "slug": "station-de-lavage-gold-carwash",
+  "nom": "Station de lavage Gold Carwash",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Station de lavage automobile",
+  "type_principal": "car_wash",
+  "types": [
+    "car_wash",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Bouguenais",
+  "ville_slug": "bouguenais",
+  "adresse": {
+    "rue": "Rue Gutenberg",
+    "code_postal": "44340",
+    "departement": "44",
+    "region": "Pays de la Loire",
+    "pays": "France",
+    "complete": "Rue Gutenberg, 44340 Bouguenais"
+  },
+  "telephone": "06 62 53 26 15",
+  "geo": {
+    "latitude": 47.175101,
+    "longitude": -1.6134750999999998
+  },
+  "note": 4.4,
+  "avis": 250,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 2,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 3,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 4,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "00:00",
+          "23:59"
+        ]
+      ]
+    }
+  ],
+  "attributs": [],
+  "lien_google": "https://maps.google.com/?cid=4736802182491112872&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-30T12:46:19.054Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-30"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-30",
+    "publication": "2026-12-30",
+    "maj": "2026-12-30"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-30",
+    "liste": [
+      {
+        "note": 4,
+        "texte": "La meilleur station de lavage sur Nantes .",
+        "langue": "fr",
+        "date": "2026-09-19",
+        "auteur": "samuel grondin",
+        "auteur_lien": "https://www.google.com/maps/contrib/101991862773702062484/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT214VFMzbGFjbTk2VVZabFMxRkROblY1ZVZSMFUyYxAB!2m1!1s0x4805eb10c4200f19:0x41bc807d02ad85a8"
+      },
+      {
+        "note": 1,
+        "texte": "Odeur d’égout horrible, 1 seul emplacement sur 3 ouvert",
+        "langue": "fr",
+        "date": "2026-08-12",
+        "auteur": "Marion T",
+        "auteur_lien": "https://www.google.com/maps/contrib/108924068634433850724/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25WRmRVdGxVRUZWT1ZGa1kwaDBNek0xU0VjelpYYxAB!2m1!1s0x4805eb10c4200f19:0x41bc807d02ad85a8"
+      },
+      {
+        "note": 1,
+        "texte": "Un nouveau employé très dérangeant.\nIl est venu me voir deux fois car je n'étais pas assez rapide ou que j'étais \"mal garé\".\nBof du coup",
+        "langue": "fr",
+        "date": "2025-08-21",
+        "auteur": "Guerin Mélissa",
+        "auteur_lien": "https://www.google.com/maps/contrib/105454936672496795724/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4QlVraGFXVEJyVFhSbGFUSnliV281YjFoYVVIYxAB!2m1!1s0x4805eb10c4200f19:0x41bc807d02ad85a8"
+      },
+      {
+        "note": 3,
+        "texte": "Bien pour gonfler les pneus.\nPour le rouleau, il ne faut pas se tromper car l'appareil ne rend pas le jeton inséré en trop. La personne qui était là, m'a rendu le jeton de mauvaise grâce, pas aimable en me faisant remarquer que j'aurais dû faire attention 😒\nDonc première et dernière fois.\nMais gonflage des pneus bien pratique et aspirateur ok.",
+        "langue": "fr",
+        "date": "2020-02-20",
+        "auteur": "Anne-Marie Saget",
+        "auteur_lien": "https://www.google.com/maps/contrib/111859175435629804123/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURzd011WnV3RRAB!2m1!1s0x4805eb10c4200f19:0x41bc807d02ad85a8"
+      },
+      {
+        "note": 5,
+        "texte": "Sûrement la meilleure station de lavage de nantes et ses alentours. un rendez-vous incontournable pour les passionnés de voiture.\n\nLa direction est gentille et serviable !\nLes cycles de lavage sont corrects, l'aspirateur et le souffleur rien à redire la borne d'achat rapide pour les lingettes et senteur sont très pratique.\nLa cire avec effet déperlant marche vraiment très bien",
+        "langue": "fr",
+        "date": "2018-08-14",
+        "auteur": "Co “Corsux” Rsux",
+        "auteur_lien": "https://www.google.com/maps/contrib/101269261965979177941/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUN3blpyNkpREAE!2m1!1s0x4805eb10c4200f19:0x41bc807d02ad85a8"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-30",
+    "options": {
+      "restroom": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Station de lavage Gold Carwash — Garage et automobile à Bouguenais",
+    "meta_titre": "Station de lavage Gold Carwash à Bouguenais : horaires, avis",
+    "meta_description": "Station de lavage Gold Carwash, garage et automobile à Bouguenais : horaires d'ouverture, note Google 4,4/5 (250 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Station de lavage Gold Carwash, garage et automobile au Rue Gutenberg, à Bouguenais. Ouvert le dimanche au relevé du 30 décembre 2026. Téléphone : 06 62 53 26 15. Note Google : 4,4 sur 5 pour 250 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Station de lavage Gold Carwash en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Station de lavage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 30 décembre 2026, l'établissement est ouvert le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Station de lavage Gold Carwash",
+        "paragraphes": [
+          "Non proposé selon la fiche Google : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 30 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au Rue Gutenberg, 44340 Bouguenais.",
+          "Coordonnées GPS : 47.17510, -1.61348. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Station de lavage Gold Carwash",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 06 62 53 26 15, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Station de lavage Gold Carwash",
+        "paragraphes": [
+          "Note de 4,4 sur 5 pour 250 avis Google au relevé du 30 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Station de lavage Gold Carwash ?",
+        "r": "Au relevé du 30 décembre 2026, Station de lavage Gold Carwash était ouvert le dimanche. Dans le détail — lundi : fermé ; mardi : fermé ; mercredi : fermé ; jeudi : fermé ; vendredi : fermé ; samedi : fermé ; dimanche : de 0 h à 23 h 59. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Station de lavage Gold Carwash est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Station de lavage Gold Carwash est ouvert de 0 h à 23 h 59 (horaires relevés le 30 décembre 2026)."
+      },
+      {
+        "q": "Où se trouve Station de lavage Gold Carwash ?",
+        "r": "Station de lavage Gold Carwash se trouve Rue Gutenberg, 44340 Bouguenais. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Station de lavage Gold Carwash ?",
+        "r": "Par téléphone au 06 62 53 26 15, ou directement sur place aux heures d'ouverture."
+      }
+    ],
+    "genere_le": "2026-12-30"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-30"
+  }
+}
