@@ -109,15 +109,15 @@
     "Toilettes accessibles en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=13995301572275293220&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://andpro.fr/vitrine-locale/loisirs-sport-culture/metz/apm-metz-football-club/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
-    "premiere_detection": null,
-    "derniere_detection": null,
-    "derniere_verification": "2026-12-10T00:52:07.595Z",
-    "echecs": 1,
-    "url_detectee": null
+    "etat": "present",
+    "premiere_detection": "2026-12-31T13:00:20.899Z",
+    "derniere_detection": "2026-12-31T13:00:20.899Z",
+    "derniere_verification": "2026-12-31T13:00:20.899Z",
+    "echecs": 0,
+    "url_detectee": "https://andpro.fr/vitrine-locale/loisirs-sport-culture/metz/apm-metz-football-club/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -129,7 +129,7 @@
   "dates": {
     "collecte": "2026-12-10",
     "publication": "2026-12-10",
-    "maj": "2026-12-10"
+    "maj": "2026-12-31"
   },
   "source": "google-places",
   "avis_detail": {
@@ -262,13 +262,13 @@
   },
   "statut_google": "OPERATIONAL",
   "audience": {
-    "clics": 22,
-    "impressions": 1464,
+    "clics": 26,
+    "impressions": 1596,
     "position": 3.6,
     "fenetreJours": 90,
-    "clicsRecents": 22,
+    "clicsRecents": 26,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   }
 }

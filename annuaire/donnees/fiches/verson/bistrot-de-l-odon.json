@@ -1,0 +1,280 @@
+{
+  "id": "ChIJa0LkFVFECkgRwpP1r-Krq-w",
+  "slug": "bistrot-de-l-odon",
+  "nom": "Bistrot de l'Odon",
+  "categorie": "restaurants",
+  "categorie_gmb": "Restaurant",
+  "type_principal": "restaurant",
+  "types": [
+    "restaurant",
+    "french_restaurant",
+    "european_restaurant",
+    "point_of_interest",
+    "food",
+    "establishment"
+  ],
+  "ville": "Verson",
+  "ville_slug": "verson",
+  "adresse": {
+    "rue": "85 Rue de l'Avenir",
+    "code_postal": "14790",
+    "departement": "14",
+    "region": "Normandie",
+    "pays": "France",
+    "complete": "85 Rue de l'Avenir, 14790 Verson"
+  },
+  "telephone": "02 31 91 36 13",
+  "geo": {
+    "latitude": 49.1550811,
+    "longitude": -0.47118669999999996
+  },
+  "note": 4.7,
+  "avis": 215,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "12:00",
+          "13:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 2,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 3,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 4,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Places assises accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=17053913404071580610&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-31T13:00:20.899Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-31"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-31",
+    "publication": "2026-12-31",
+    "maj": "2026-12-31"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-31",
+    "liste": [
+      {
+        "note": 1,
+        "texte": "30 min d'attente pour la commande et 40 min pour ne tjrs pas être servie alors que les tables voisines sont arrivées après, et on été secie avant nous. Quand nous avons été demandé, il reste 15 min d'attente encore.",
+        "langue": "fr",
+        "date": "2026-11-19",
+        "auteur": "Adeline",
+        "auteur_lien": "https://www.google.com/maps/contrib/102573717587719285322/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21wdFJXeDZWa1IwZDFOTk5URnhjbFV0U2tWTGNXYxAB!2m1!1s0x480a445115e4426b:0xecababe2aff593c2"
+      },
+      {
+        "note": 5,
+        "texte": "Serveuse très sympathique et la viande angus un délice. Parfait pour un agréable break avant de reprendre la route.",
+        "langue": "fr",
+        "date": "2026-10-30",
+        "auteur": "Claudine Fangeux",
+        "auteur_lien": "https://www.google.com/maps/contrib/107352654745656213790/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xOdVNGOUJORzVXU0ZneGEweG1lblF3Y1dwdmRrRRAB!2m1!1s0x480a445115e4426b:0xecababe2aff593c2"
+      },
+      {
+        "note": 5,
+        "texte": "Restaurant situé dans une zone d'activité, pratique et facile d'accès.\nL'accueil est charmant, il y a beaucoup de places et le service est assez rapide le midi.\nFormule à tarifs raisonnables, mais la notion de \"buffets\" est peut-être un peu galvaudée puisque :\n- pour les entrées, il y a effectivement un buffet, mais une personne nous sert (une seule fois) et il n'y a que 3 choix possibles parmi ce qui est proposé\n- pour les desserts : on choisi en fait un seul dessert parmi plusieurs\n\nLa qualité est bonne et les quantités suffisantes",
+        "langue": "fr",
+        "date": "2026-10-04",
+        "auteur": "Olive En Vanlife",
+        "auteur_lien": "https://www.google.com/maps/contrib/112696755003810806746/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2kwMGVrcGthR0UyTlZnelVqZGhkbFpPYmkxMlJFRRAB!2m1!1s0x480a445115e4426b:0xecababe2aff593c2"
+      },
+      {
+        "note": 5,
+        "texte": "Arrêt déjeuner sur la route de la Bretagne, c'était super bon et l'équipe hyper agréable et souriante.\nMerci pour ce bon moment!",
+        "langue": "fr",
+        "date": "2026-03-13",
+        "auteur": "Alexis Frances",
+        "auteur_lien": "https://www.google.com/maps/contrib/113664408073617314428/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25GNVEwWnJVMmxWVWxaSlZGQnBYMk5DTW5wdVFtYxAB!2m1!1s0x480a445115e4426b:0xecababe2aff593c2"
+      },
+      {
+        "note": 5,
+        "texte": "Excellent rapport qualité/prix. Du vrai fait maison, je  viens de retrouver ma nouvelle adresse du midi. Une mention spéciale pour la salade de fruit. Excellente!",
+        "langue": "fr",
+        "date": "2021-07-07",
+        "auteur": "Maxence. D",
+        "auteur_lien": "https://www.google.com/maps/contrib/110747005719679083041/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURxNW9LV0xnEAE!2m1!1s0x480a445115e4426b:0xecababe2aff593c2"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-31",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "dineIn": true,
+      "takeout": true,
+      "delivery": false,
+      "curbsidePickup": false,
+      "reservable": true,
+      "outdoorSeating": true,
+      "servesBreakfast": true,
+      "servesLunch": true,
+      "servesDinner": false,
+      "servesCoffee": true,
+      "servesBeer": true,
+      "servesWine": true,
+      "servesCocktails": true,
+      "menuForChildren": true,
+      "goodForChildren": true,
+      "allowsDogs": true,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": [
+      "parking gratuit"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Bistrot de l'Odon — Restaurant à Verson",
+    "meta_titre": "Bistrot de l'Odon à Verson : horaires, avis, téléphone",
+    "meta_description": "Bistrot de l'Odon, restaurant à Verson : horaires d'ouverture, note Google 4,7/5 (215 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Bistrot de l'Odon, un restaurant au 85 Rue de l'Avenir, à Verson. Ouvert le lundi au relevé du 31 décembre 2026. Téléphone : 02 31 91 36 13. Note Google : 4,7 sur 5 pour 215 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Bistrot de l'Odon en quelques mots",
+        "paragraphes": [
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 31 décembre 2026, l'établissement est ouvert le lundi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Bistrot de l'Odon",
+        "paragraphes": [
+          "Proposé : sur place, à emporter, réservation possible, terrasse, petit-déjeuner, déjeuner, café, bière, vin, cocktails, menu enfant, adapté aux enfants, chiens acceptés et toilettes.",
+          "Non proposé selon la fiche Google : livraison, retrait en voiture et dîner.",
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Stationnement : parking gratuit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 31 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 85 Rue de l'Avenir, 14790 Verson.",
+          "Coordonnées GPS : 49.15508, -0.47119. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Bistrot de l'Odon",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 31 91 36 13, ou directement sur place aux horaires d'ouverture.",
+          "La fiche Google indique que la réservation est possible."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Bistrot de l'Odon",
+        "paragraphes": [
+          "Note de 4,7 sur 5 pour 215 avis Google au relevé du 31 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Bistrot de l'Odon ?",
+        "r": "Au relevé du 31 décembre 2026, Bistrot de l'Odon était ouvert le lundi. Dans le détail — lundi : de 12 h à 13 h 30 ; mardi : fermé ; mercredi : fermé ; jeudi : fermé ; vendredi : fermé ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Bistrot de l'Odon est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 31 décembre 2026, Bistrot de l'Odon est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Bistrot de l'Odon ?",
+        "r": "Bistrot de l'Odon se trouve 85 Rue de l'Avenir, 14790 Verson. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Bistrot de l'Odon ?",
+        "r": "Par téléphone au 02 31 91 36 13, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez Bistrot de l'Odon ?",
+        "r": "Oui, la fiche Google de Bistrot de l'Odon indique que la réservation est possible, par téléphone au 02 31 91 36 13."
+      },
+      {
+        "q": "Bistrot de l'Odon propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 31 décembre 2026) — vente à emporter : oui ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de Bistrot de l'Odon ?",
+        "r": "Google classe Bistrot de l'Odon au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "Bistrot de l'Odon est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-31"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-31"
+  }
+}

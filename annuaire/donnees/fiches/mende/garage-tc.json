@@ -1,0 +1,264 @@
+{
+  "id": "ChIJ1zKj1bNtsxIR1lN6NUwzEuE",
+  "slug": "garage-tc",
+  "nom": "Garage TC",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_repair",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "ville": "Mende",
+  "ville_slug": "mende",
+  "adresse": {
+    "rue": "6 Rue de l'Expansion",
+    "code_postal": "48000",
+    "departement": "48",
+    "region": "Occitanie",
+    "pays": "France",
+    "complete": "6 Rue de l'Expansion, 48000 Mende"
+  },
+  "telephone": "06 71 60 10 30",
+  "geo": {
+    "latitude": 44.5305438,
+    "longitude": 3.4727509999999997
+  },
+  "note": 4.4,
+  "avis": 43,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "17:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=16218081610522317782&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2026-12-31T13:00:20.899Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2026-12-31"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2026-12-31",
+    "publication": "2026-12-31",
+    "maj": "2026-12-31"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2026-12-31",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Un garage exceptionnel de professionnalisme et d'honnêteté !\nUne prise en charge sérieuse et en urgence, malgré l'heure tardive, avec un pneu et une jante abîmés. Je recommande les yeux fermés.",
+        "langue": "fr",
+        "date": "2026-11-26",
+        "auteur": "Renaud Marcon",
+        "auteur_lien": "https://www.google.com/maps/contrib/113529595488657994381/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pKaVNYTnlWMmw0V25WU1NXOTNjVlZvWDBWU2VYYxAB!2m1!1s0x12b36db3d5a332d7:0xe112334c357a53d6"
+      },
+      {
+        "note": 5,
+        "texte": "Garagiste super humain et arrangeant !!!\nIl fait son métier avec du coeur et ça fait plaisir de se sentir bien reçu !",
+        "langue": "fr",
+        "date": "2026-07-11",
+        "auteur": "ISABELLE KNORST",
+        "auteur_lien": "https://www.google.com/maps/contrib/108114299031695392358/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21ScldURnRha3hLT1RoYU4wNVZaM0JOYVVoYVFsRRAB!2m1!1s0x12b36db3d5a332d7:0xe112334c357a53d6"
+      },
+      {
+        "note": 5,
+        "texte": "Monsieur nous a pris en urgence car nous devions partir en vacances le lendemain. Réparation effectuée avec gentillesse, compétence et professionnalisme. Je ne peux que vous recommander, encore un grand merci.",
+        "langue": "fr",
+        "date": "2026-06-28",
+        "auteur": "VM",
+        "auteur_lien": "https://www.google.com/maps/contrib/110145026675122180119/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21kRk1rbzBMVzVvTTBOTVJqbExSWFJzYm0wM1VrRRAB!2m1!1s0x12b36db3d5a332d7:0xe112334c357a53d6"
+      },
+      {
+        "note": 5,
+        "texte": "Un dépannage comme on les aime! Monsieur super agréable, qui m’a réparé en 2 mn ma titine! J’ai déjà pris rdv pour les bougies 😂😂. Je recommande +++++++++++++++ 🤪\nMerci encore",
+        "langue": "fr",
+        "date": "2026-02-13",
+        "auteur": "Marjorie Borie",
+        "auteur_lien": "https://www.google.com/maps/contrib/114345175809870413253/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21oamRYRTRNV3hEUlc1VVJsWXRkazUxZFdab1JuYxAB!2m1!1s0x12b36db3d5a332d7:0xe112334c357a53d6"
+      },
+      {
+        "note": 5,
+        "texte": "Super professionnel ! Nous sommes passés sur Mende pendant notre trajet Saint-Étienne/Toulouse où notre voiture a soudainement eu un problème de moteur (un jour férié) . Le garagiste nous a rappelé( bien qu'il était fermé) et a pu nous aider avec notre voiture.  Un grand merci à lui pour son écoute et sa gentillesse ^^",
+        "langue": "fr",
+        "date": "2025-05-29",
+        "auteur": "Violette Guillard",
+        "auteur_lien": "https://www.google.com/maps/contrib/111008197209413214423/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VQalY0NHlBZ2ZYZE9nEAE!2m1!1s0x12b36db3d5a332d7:0xe112334c357a53d6"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2026-12-31",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Garage TC — Garage et automobile à Mende",
+    "meta_titre": "Garage TC à Mende : horaires, avis, téléphone",
+    "meta_description": "Garage TC, garage et automobile à Mende : horaires d'ouverture, note Google 4,4/5 (43 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Garage TC exerce l'activité de garage et automobile au 6 Rue de l'Expansion, à Mende. Fermé le samedi et le dimanche au relevé du 31 décembre 2026. Téléphone : 06 71 60 10 30. Note Google : 4,4 sur 5 pour 43 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Garage TC en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 31 décembre 2026, l'établissement est fermé le samedi et le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Garage TC",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 31 décembre 2026)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 6 Rue de l'Expansion, 48000 Mende.",
+          "Coordonnées GPS : 44.53054, 3.47275. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Garage TC",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 06 71 60 10 30, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Garage TC",
+        "paragraphes": [
+          "Note de 4,4 sur 5 pour 43 avis Google au relevé du 31 décembre 2026. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Garage TC ?",
+        "r": "Au relevé du 31 décembre 2026, Garage TC était fermé le samedi et le dimanche. Dans le détail — lundi : de 8 h à 17 h ; mardi : de 8 h à 17 h ; mercredi : de 8 h à 17 h ; jeudi : de 8 h à 17 h ; vendredi : de 8 h à 17 h ; samedi : fermé ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Garage TC est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 31 décembre 2026, Garage TC est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Garage TC ?",
+        "r": "Garage TC se trouve 6 Rue de l'Expansion, 48000 Mende. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Garage TC ?",
+        "r": "Par téléphone au 06 71 60 10 30, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Garage TC est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2026-12-31"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2026-12-31"
+  }
+}
