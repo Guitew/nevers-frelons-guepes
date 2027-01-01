@@ -1,0 +1,264 @@
+{
+  "id": "ChIJR33-EvAL-0cRSqNJqL5AKpg",
+  "slug": "berry-pizz",
+  "nom": "BERRY PIZZ",
+  "categorie": "restaurants",
+  "categorie_gmb": "Restaurant de plats à emporter",
+  "type_principal": "meal_takeaway",
+  "types": [
+    "meal_takeaway",
+    "restaurant",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Déols",
+  "ville_slug": "deols",
+  "adresse": {
+    "rue": "square des myosotis",
+    "code_postal": "36130",
+    "departement": "36",
+    "region": "Centre-Val de Loire",
+    "pays": "France",
+    "complete": "square des myosotis, 36130 Déols"
+  },
+  "telephone": "02 54 07 44 64",
+  "geo": {
+    "latitude": 46.8557183,
+    "longitude": 1.6711044
+  },
+  "note": 3.6,
+  "avis": 42,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 2,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 3,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 4,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 5,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "00:00",
+          "23:59"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=10964647430398255946&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2027-01-01T13:35:04.334Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2027-01-01"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2027-01-01",
+    "publication": "2027-01-01",
+    "maj": "2027-01-01"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2027-01-01",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Super pizza, à des prix raisonnables belle expérience",
+        "langue": "fr",
+        "date": "2026-08-11",
+        "auteur": "BaptisteAU",
+        "auteur_lien": "https://www.google.com/maps/contrib/113344664071163611031/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25aU04xUm5Ra05RTTBkWVdIa3hjQzFJZDFrMlpYYxAB!2m1!1s0x47fb0bf012fe7d47:0x982a40bea849a34a"
+      },
+      {
+        "note": 5,
+        "texte": "Les pizzas sont délicieux, je ne peux que recommander Berry Pizz’",
+        "langue": "fr",
+        "date": "2026-08-08",
+        "auteur": "Camille Enrique",
+        "auteur_lien": "https://www.google.com/maps/contrib/118393067457177994808/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2t4NFRIVjBiMkZpTlZsdFlUSm5VVVIwY3pkMFduYxAB!2m1!1s0x47fb0bf012fe7d47:0x982a40bea849a34a"
+      },
+      {
+        "note": 4,
+        "texte": "j’ai entendu parlé de Berry Pizz par un ami et j’ai voulu tester, étant fan du chèvre miel j’ai goûté leur pizza chèvre miel et c’était un pur régal… je valide et recommande fortement",
+        "langue": "fr",
+        "date": "2026-04-24",
+        "auteur": "Melvin Lavenaire",
+        "auteur_lien": "https://www.google.com/maps/contrib/101120802088052756544/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKRVltbDJlWFJ4Y1hselZsaDBhRFYwVkROMmRGRRAB!2m1!1s0x47fb0bf012fe7d47:0x982a40bea849a34a"
+      },
+      {
+        "note": 5,
+        "texte": "Les pizza peuvent être récupérer facilement et rapidement ,elles sont assez bonne et pratique quand tout est fermer (PS Charly le goat )",
+        "langue": "fr",
+        "date": "2026-04-24",
+        "auteur": "Lenny Delavalle",
+        "auteur_lien": "https://www.google.com/maps/contrib/114572536637641201167/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xkUlJuVm9UMjFTVjFsbWJWQkpVekpCVUY5UlNtYxAB!2m1!1s0x47fb0bf012fe7d47:0x982a40bea849a34a"
+      },
+      {
+        "note": 5,
+        "texte": "belle présentation, généreuses et délicieuses.\nPetit plus : l'appli qui mets même et  le stock et le fait de les récupérer froides!",
+        "langue": "fr",
+        "date": "2024-05-18",
+        "auteur": "Alexandra BELLERT",
+        "auteur_lien": "https://www.google.com/maps/contrib/107224348057363628921/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNUMDVyR1pREAE!2m1!1s0x47fb0bf012fe7d47:0x982a40bea849a34a"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2027-01-01",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "takeout": true,
+      "delivery": false,
+      "goodForWatchingSports": false,
+      "liveMusic": false
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "BERRY PIZZ — Restaurant à Déols",
+    "meta_titre": "BERRY PIZZ à Déols : horaires, avis, téléphone",
+    "meta_description": "BERRY PIZZ, restaurant à Déols : horaires d'ouverture, note Google 3,6/5 (42 avis), téléphone, adresse et itinéraire.",
+    "chapo": "BERRY PIZZ, restaurant au square des myosotis, à Déols. Ouvert le dimanche au relevé du 1 janvier 2027. Téléphone : 02 54 07 44 64. Note Google : 3,6 sur 5 pour 42 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "BERRY PIZZ en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Restaurant de plats à emporter », dans notre rubrique Restaurant.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 1 janvier 2027, l'établissement est ouvert le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de BERRY PIZZ",
+        "paragraphes": [
+          "Proposé : à emporter.",
+          "Non proposé selon la fiche Google : livraison, retransmissions sportives et musique live.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 1 janvier 2027)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au square des myosotis, 36130 Déols.",
+          "Coordonnées GPS : 46.85572, 1.67110. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter BERRY PIZZ",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 54 07 44 64, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de BERRY PIZZ",
+        "paragraphes": [
+          "Note de 3,6 sur 5 pour 42 avis Google au relevé du 1 janvier 2027. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de BERRY PIZZ ?",
+        "r": "Au relevé du 1 janvier 2027, BERRY PIZZ était ouvert le dimanche. Dans le détail — lundi : fermé ; mardi : fermé ; mercredi : fermé ; jeudi : fermé ; vendredi : fermé ; samedi : fermé ; dimanche : de 0 h à 23 h 59. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "BERRY PIZZ est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, BERRY PIZZ est ouvert de 0 h à 23 h 59 (horaires relevés le 1 janvier 2027)."
+      },
+      {
+        "q": "Où se trouve BERRY PIZZ ?",
+        "r": "BERRY PIZZ se trouve square des myosotis, 36130 Déols. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter BERRY PIZZ ?",
+        "r": "Par téléphone au 02 54 07 44 64, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "BERRY PIZZ propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 1 janvier 2027) — vente à emporter : oui ; livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de BERRY PIZZ ?",
+        "r": "Google classe BERRY PIZZ au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "BERRY PIZZ est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2027-01-01"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2027-01-01"
+  }
+}

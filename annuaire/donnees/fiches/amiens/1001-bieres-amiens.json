@@ -1,0 +1,291 @@
+{
+  "id": "ChIJa3HX-P-F50cRNZXo9SUSnjQ",
+  "slug": "1001-bieres-amiens",
+  "nom": "1001 Bières Amiens",
+  "categorie": "cafes-bars",
+  "categorie_gmb": "Bar",
+  "type_principal": "bar",
+  "types": [
+    "bar",
+    "liquor_store",
+    "store",
+    "restaurant",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Amiens",
+  "ville_slug": "amiens",
+  "adresse": {
+    "rue": "3 Rue du Soleil Levant",
+    "code_postal": "80000",
+    "departement": "80",
+    "region": "Hauts-de-France",
+    "pays": "France",
+    "complete": "3 Rue du Soleil Levant, 80000 Amiens"
+  },
+  "telephone": "03 22 67 14 15",
+  "geo": {
+    "latitude": 49.876508099999995,
+    "longitude": 2.2819788
+  },
+  "note": 4.5,
+  "avis": 333,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "14:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "22:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "22:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "21:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant",
+    "Places assises accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=3791487890541286709&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2027-01-01T13:35:04.334Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2027-01-01"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2027-01-01",
+    "publication": "2027-01-01",
+    "maj": "2027-01-01"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2027-01-01",
+    "liste": [
+      {
+        "note": 1,
+        "texte": "Malheureusement je me retrouve en lisant les avis ... négatifs. Alors qu’on commande  nos bières au comptoir le serveur (cheveux long/chignon) , interrompt notre prise de commande pour prendre la commande de deux de ses copains qui viennent à l’instant de rentrer dans le bar et cela bien après nous. Après lui avoir fait la remarque poliment, nous avons eu le droit à une remarque agressive et ironique du style \" tu vas l’avoir ta bière, t’inquiète etc...\" sous entendus; prends pas la tête. Clairement zéro remise en question. De fait un autre collegue plus sympathique nous a servi (d'où la description physique pour ne pas mettre tout le monde dans le même sac).\nJe ne suis pas du tout contre le tutoiement, bien au contraire, mais il doit être bienveillant. Je ne suis pas son pote, ni son petite frère, si il n’est pas commerçant et si il ne sait pas se tenir je  propose au manager de le retirer de derrière le comptoir, du moins du contact clientèle, pour lui faire passer un coup de serpillière par terre. Car ce jour là ça colle par terre et l'odeur de bière est beaucoup trop forte (quand je vais dans un bar à vin ça sent pas la vinasse;) )\nSans rancune,",
+        "langue": "fr",
+        "date": "2026-08-31",
+        "auteur": "Jb",
+        "auteur_lien": "https://www.google.com/maps/contrib/117446736287543080026/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pWMWJEZDViVmg0U3pGdlZFOWpWMHR2WmpaUldrRRAB!2m1!1s0x47e785fff8d7716b:0x349e1225f5e89535"
+      },
+      {
+        "note": 5,
+        "texte": "Un lieu incontournable pour tout amateur de bières ! Choix dantesque, coin bar où l’ont peut se poser et prendre un verre (Intérieur ou extérieur) et découvrir une multitude de bières, personnel très agréable et qui connaît bien son métier ! On a été superbement conseillé sur le choix de la pression de plus ils nous ont fait goûté un fond de verre avant notre choix pour être sûr de ne pas se tromper et apprécier notre bière. On reviendras 👌🏻",
+        "langue": "fr",
+        "date": "2026-07-28",
+        "auteur": "Geoffrey Foulin",
+        "auteur_lien": "https://www.google.com/maps/contrib/115550604442318738034/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21GdFlrdGxNbVpaUVdadlVXUlNWVEZtVkZSaVFrRRAB!2m1!1s0x47e785fff8d7716b:0x349e1225f5e89535"
+      },
+      {
+        "note": 5,
+        "texte": "Conseillé plusieurs fois sur ce magasin, je suis allée acheter de la bière dans le cadre d’un cadeau. Il y a énormément de choix mais le vendeur m’a super bien conseillé et la personne était ravi.\n\nils font aussi du vin et des spiritueux.",
+        "langue": "fr",
+        "date": "2026-06-22",
+        "auteur": "Eliae",
+        "auteur_lien": "https://www.google.com/maps/contrib/116471665902757653863/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tSdWEycHJSWEpYZUhnM05tVTJjSEZ0Y25oMk5WRRAB!2m1!1s0x47e785fff8d7716b:0x349e1225f5e89535"
+      },
+      {
+        "note": 5,
+        "texte": "Un lieu où nous pouvons rencontrer un boss entourė d une équipe animėe par l envie de bien faire l envie de faire partager leur passion. Et j ai eu ce plaisir d être conseillé au bar et aussi en boutique pour déguster des bières d exception et partir avec un trésor.  Merci encore Julien et Julien. A très bientôt.",
+        "langue": "fr",
+        "date": "2023-07-16",
+        "auteur": "didier BOSSIAUX",
+        "auteur_lien": "https://www.google.com/maps/contrib/109311868641936105735/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURKOXREby1nRRAB!2m1!1s0x47e785fff8d7716b:0x349e1225f5e89535"
+      },
+      {
+        "note": 4,
+        "texte": "Endroit super sympa pour les amateurs de bières... Ambrées, fleuries,.. tout y est. Un peu trop à mon goût d ailleurs ce qui complique le choix.  Toutefois, le barman vous conseille bien. Possibilité de ramener son repas sur place (toléré) et de consommer une boisson. Parking à dispo gratuit, ..déco intérieure sympa et l extérieur, table individuelle pour 2 personnes ou à l ancienne : table de cantine avec banc. Moment très agréable.",
+        "langue": "fr",
+        "date": "2023-01-07",
+        "auteur": "ZEN Constance",
+        "auteur_lien": "https://www.google.com/maps/contrib/110768517029902730302/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURlNTlEUkpBEAE!2m1!1s0x47e785fff8d7716b:0x349e1225f5e89535"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2027-01-01",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "delivery": false,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "1001 Bières Amiens — Café ou bar à Amiens",
+    "meta_titre": "1001 Bières Amiens à Amiens : horaires, avis, téléphone",
+    "meta_description": "1001 Bières Amiens, café ou bar à Amiens : horaires d'ouverture, note Google 4,5/5 (333 avis), téléphone, adresse et itinéraire.",
+    "chapo": "1001 Bières Amiens, café ou bar au 3 Rue du Soleil Levant, à Amiens. Ouvert tous les jours sauf le dimanche au relevé du 1 janvier 2027. Téléphone : 03 22 67 14 15. Note Google : 4,5 sur 5 pour 333 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "1001 Bières Amiens en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Bar », dans notre rubrique Café ou bar.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 1 janvier 2027, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de 1001 Bières Amiens",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Non proposé selon la fiche Google : livraison.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 1 janvier 2027)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 3 Rue du Soleil Levant, 80000 Amiens.",
+          "Coordonnées GPS : 49.87651, 2.28198. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter 1001 Bières Amiens",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 22 67 14 15, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de 1001 Bières Amiens",
+        "paragraphes": [
+          "Note de 4,5 sur 5 pour 333 avis Google au relevé du 1 janvier 2027. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de 1001 Bières Amiens ?",
+        "r": "Au relevé du 1 janvier 2027, 1001 Bières Amiens était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 14 h à 20 h ; mardi : de 10 h à 20 h ; mercredi : de 10 h à 21 h ; jeudi : de 10 h à 22 h 30 ; vendredi : de 10 h à 22 h 30 ; samedi : de 10 h à 21 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "1001 Bières Amiens est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 1 janvier 2027, 1001 Bières Amiens est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve 1001 Bières Amiens ?",
+        "r": "1001 Bières Amiens se trouve 3 Rue du Soleil Levant, 80000 Amiens. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter 1001 Bières Amiens ?",
+        "r": "Par téléphone au 03 22 67 14 15, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "1001 Bières Amiens propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 1 janvier 2027) — livraison : non."
+      },
+      {
+        "q": "Quel est le niveau de prix de 1001 Bières Amiens ?",
+        "r": "Google classe 1001 Bières Amiens au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "1001 Bières Amiens est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2027-01-01"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2027-01-01"
+  }
+}

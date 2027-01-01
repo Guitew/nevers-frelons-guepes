@@ -1,0 +1,300 @@
+{
+  "id": "ChIJ04x58MnelEcRfuuLmKxl31c",
+  "slug": "titi-international",
+  "nom": "Titi International",
+  "categorie": "mode-equipement-maison",
+  "categorie_gmb": "Magasin",
+  "type_principal": "store",
+  "types": [
+    "furniture_store",
+    "home_improvement_store",
+    "home_goods_store",
+    "service",
+    "store",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Metz",
+  "ville_slug": "metz",
+  "adresse": {
+    "rue": "4 Rue Gaston Ramon",
+    "code_postal": "57050",
+    "departement": "57",
+    "region": "Grand Est",
+    "pays": "France",
+    "complete": "4 Rue Gaston Ramon, 57050 Metz"
+  },
+  "telephone": "03 87 30 67 20",
+  "geo": {
+    "latitude": 49.1406974,
+    "longitude": 6.1785391999999995
+  },
+  "note": 4,
+  "avis": 480,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": true,
+      "creneaux": []
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "10:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "14:00",
+          "18:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=6331891393074293630&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2027-01-01T13:35:04.334Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2027-01-01"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2027-01-01",
+    "publication": "2027-01-01",
+    "maj": "2027-01-01"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2027-01-01",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Très beau dépôt vente beaucoup de pépites.\nLes prix sont élevés mais les produits sont originaux et de qualité.\nJe recommande.",
+        "langue": "fr",
+        "date": "2026-09-25",
+        "auteur": "Virginie GAIFFE",
+        "auteur_lien": "https://www.google.com/maps/contrib/102567308466647152928/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21OUFZsaGZibTVRU1RaUlJFdzFUV0ZITkVnelNFRRAB!2m1!1s0x4794dec9f0798cd3:0x57df65ac988beb7e"
+      },
+      {
+        "note": 5,
+        "texte": "Très beau magasin, du choix, de tout les styles, tout les prix et surtout personnel agréable. Merci",
+        "langue": "fr",
+        "date": "2026-08-01",
+        "auteur": "Jérémy G.",
+        "auteur_lien": "https://www.google.com/maps/contrib/112957915036392057797/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tGVlpsbHlPRWhrU1dsUmQyWlBjbEUxYm5ZeGJtYxAB!2m1!1s0x4794dec9f0798cd3:0x57df65ac988beb7e"
+      },
+      {
+        "note": 5,
+        "texte": "La définition du dépôt vente, grand, varié, de l'ancien, des prix contenus, propre et personnel sympathique. Parking accessible, facile à trouver, à suivre sur les réseaux sociaux et à visiter en personne régulièrement.",
+        "langue": "fr",
+        "date": "2026-05-23",
+        "auteur": "NiCo PsYcHo",
+        "auteur_lien": "https://www.google.com/maps/contrib/117970703023750795202/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s1bldsWnhUamxsTTNwa1RuWXpRMmhCTlhwdVFuYxAB!2m1!1s0x4794dec9f0798cd3:0x57df65ac988beb7e"
+      },
+      {
+        "note": 5,
+        "texte": "Un très bel espace riche en décoration et objets anciens/antiquité /verrerie. Partie meubles et lits, puis partie pour objets chinés plus petits, y compris verres, cruches, lampes et cuivres. Gérant.e.s très sympathiques et promotions sur certains produits ! A visiter car dénote vraiment des autres brocanteurs du coin",
+        "langue": "fr",
+        "date": "2024-02-22",
+        "auteur": "Antios K.",
+        "auteur_lien": "https://www.google.com/maps/contrib/117798772309057370538/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSURkbXB1SlZBEAE!2m1!1s0x4794dec9f0798cd3:0x57df65ac988beb7e"
+      },
+      {
+        "note": 5,
+        "texte": "On trouve absolument pleins de produits insolites pour réaliser une décoration atypique.\nLes employés sont souriants et sympathiques.",
+        "langue": "fr",
+        "date": "2019-09-26",
+        "auteur": "Thomas Corran CLESSIENNE",
+        "auteur_lien": "https://www.google.com/maps/contrib/102863375234786121661/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUMwanZfN2JnEAE!2m1!1s0x4794dec9f0798cd3:0x57df65ac988beb7e"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2027-01-01",
+    "resume": "Ce dépôt-vente propose des meubles, de la décoration ou des livres d'occasion ainsi que des articles neufs.",
+    "resume_langue": "fr",
+    "options": {
+      "delivery": true,
+      "curbsidePickup": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Titi International — Mode et équipement de la maison à Metz",
+    "meta_titre": "Titi International à Metz : horaires, avis, téléphone",
+    "meta_description": "Titi International, mode et équipement de la maison à Metz : horaires d'ouverture, note Google 4/5 (480 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Titi International est une mode et équipement de la maison au 4 Rue Gaston Ramon, à Metz. Ouvert tous les jours sauf le lundi au relevé du 1 janvier 2027. Téléphone : 03 87 30 67 20. Note Google : 4 sur 5 pour 480 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Titi International en quelques mots",
+        "paragraphes": [
+          "Présentation donnée par Google : « Ce dépôt-vente propose des meubles, de la décoration ou des livres d'occasion ainsi que des articles neufs. »",
+          "Sur Google, l'établissement est classé « Magasin », dans notre rubrique Mode et équipement de la maison.",
+          "D'après le relevé du 1 janvier 2027, l'établissement est ouvert tous les jours sauf le lundi. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Titi International",
+        "paragraphes": [
+          "Proposé : livraison et retrait en voiture.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 1 janvier 2027)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 4 Rue Gaston Ramon, 57050 Metz.",
+          "Coordonnées GPS : 49.14070, 6.17854. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Titi International",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 03 87 30 67 20, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Titi International",
+        "paragraphes": [
+          "Note de 4 sur 5 pour 480 avis Google au relevé du 1 janvier 2027. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Titi International ?",
+        "r": "Au relevé du 1 janvier 2027, Titi International était ouvert tous les jours sauf le lundi. Dans le détail — lundi : fermé ; mardi : de 10 h à 12 h et de 14 h à 18 h 30 ; mercredi : de 10 h à 12 h et de 14 h à 18 h 30 ; jeudi : de 10 h à 12 h et de 14 h à 18 h 30 ; vendredi : de 10 h à 12 h et de 14 h à 18 h 30 ; samedi : de 10 h à 18 h 30 ; dimanche : de 14 h à 18 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Titi International est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Titi International est ouvert de 14 h à 18 h (horaires relevés le 1 janvier 2027)."
+      },
+      {
+        "q": "Où se trouve Titi International ?",
+        "r": "Titi International se trouve 4 Rue Gaston Ramon, 57050 Metz. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Titi International ?",
+        "r": "Par téléphone au 03 87 30 67 20, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Titi International propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 1 janvier 2027) — livraison : oui."
+      },
+      {
+        "q": "Titi International est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2027-01-01"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2027-01-01"
+  }
+}

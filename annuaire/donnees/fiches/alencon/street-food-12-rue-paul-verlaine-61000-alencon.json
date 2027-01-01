@@ -1,0 +1,313 @@
+{
+  "id": "ChIJP-rwQ3QN4kcRNRLsd68yP9M",
+  "slug": "street-food-12-rue-paul-verlaine-61000-alencon",
+  "nom": "Street food 12 rue Paul verlaine 61000 Alençon",
+  "categorie": "restaurants",
+  "categorie_gmb": "Kebab",
+  "type_principal": "kebab_shop",
+  "types": [
+    "kebab_shop",
+    "sandwich_shop",
+    "taco_restaurant",
+    "hamburger_restaurant",
+    "american_restaurant",
+    "restaurant",
+    "food",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Alençon",
+  "ville_slug": "alencon",
+  "adresse": {
+    "rue": "12 Rue Paul Verlaine",
+    "code_postal": "61000",
+    "departement": "61",
+    "region": "Normandie",
+    "pays": "France",
+    "complete": "12 Rue Paul Verlaine, 61000 Alençon"
+  },
+  "telephone": "09 87 79 42 06",
+  "geo": {
+    "latitude": 48.415914400000005,
+    "longitude": 0.0963758
+  },
+  "note": 4.7,
+  "avis": 95,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "11:00",
+          "23:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "11:00",
+          "23:30"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "11:00",
+          "22:30"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant",
+    "Places assises accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=15221940994748191285&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2027-01-01T13:35:04.334Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2027-01-01"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2027-01-01",
+    "publication": "2027-01-01",
+    "maj": "2027-01-01"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2027-01-01",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Bonnes portions et c'est bon. Bel accueil. Et vraiment pas cher",
+        "langue": "fr",
+        "date": "2026-10-30",
+        "auteur": "Sybel",
+        "auteur_lien": "https://www.google.com/maps/contrib/105753087521839889656/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT21ac0xUYzNkMW90VldNd2FqVTVhQzF1TlRKcmRYYxAB!2m1!1s0x47e20d7443f0ea3f:0xd33f32af77ec1235"
+      },
+      {
+        "note": 5,
+        "texte": "Bonjour,\nJ’ai pris en livraison chez vous hier soir, j’étais déjà très contente de votre cuisine à l’époque. Et niveau quantité prix c’est excellent je me suis péter le ventre j’ai même pas réussi à tout manger haha. C’était excellent",
+        "langue": "fr",
+        "date": "2026-10-13",
+        "auteur": "Justine",
+        "auteur_lien": "https://www.google.com/maps/contrib/109834642291123075320/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2psWlZXOUlVMGhZTXpaVGVrOVVZMHMwWmpSNVduYxAB!2m1!1s0x47e20d7443f0ea3f:0xd33f32af77ec1235"
+      },
+      {
+        "note": 5,
+        "texte": "N’hésitez pas. Les yeux fermés!\nService au top. Qualité prix juste parfaite. L’équipe est gentille. Pas trouvé meilleur tarif et aussi bonne qualité sur Alençon",
+        "langue": "fr",
+        "date": "2026-07-18",
+        "auteur": "Charlotte Lehoux",
+        "auteur_lien": "https://www.google.com/maps/contrib/114815161822126672045/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT214Q1NVSnVha2g0UmxkaWFXSlZSak0wTldOeVQzYxAB!2m1!1s0x47e20d7443f0ea3f:0xd33f32af77ec1235"
+      },
+      {
+        "note": 5,
+        "texte": "Première expérience vraiment très contente de la découverte.\nMoins cher que nulle part ailleurs et sans négliger la qualité. Des gens souriant , agréable , professionnel.\nBelle découverte, je recommande les yeux fermer.\nÇa nous montre que on peux ce remplis l'estomac sans payer une fortune. Je reviendrai 👏🏻👌🏻",
+        "langue": "fr",
+        "date": "2026-02-28",
+        "auteur": "Sandrine Verfaillie",
+        "auteur_lien": "https://www.google.com/maps/contrib/105421902295485633350/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKRlNHaHVURTFsVUVKcVdVUnNibUY0VUZrMVNGRRAB!2m1!1s0x47e20d7443f0ea3f:0xd33f32af77ec1235"
+      },
+      {
+        "note": 5,
+        "texte": "Personnel très très agréable, livraison rapide la nourriture est top bien chargé meilleur rapport qualité prix d'Alençon les ayants tous goûter ! Merci a une prochaine juste un tout petit soucis sur la commande mais le mr s'est engagé à une remise la prochaine fois et j'y retourne avec plaisir !",
+        "langue": "fr",
+        "date": "2026-01-20",
+        "auteur": "Alain Lebreton",
+        "auteur_lien": "https://www.google.com/maps/contrib/114233277297642845424/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pkUWFIZFBjeTAwYjIwemMzRjBSamRMTkdaVU1rRRAB!2m1!1s0x47e20d7443f0ea3f:0xd33f32af77ec1235"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2027-01-01",
+    "prix": "PRICE_LEVEL_INEXPENSIVE",
+    "options": {
+      "dineIn": true,
+      "takeout": true,
+      "delivery": true,
+      "curbsidePickup": false,
+      "reservable": true,
+      "outdoorSeating": true,
+      "servesLunch": true,
+      "servesDinner": true,
+      "menuForChildren": true,
+      "goodForChildren": true,
+      "liveMusic": false,
+      "restroom": true
+    },
+    "paiement": [
+      "carte bancaire",
+      "carte de débit",
+      "paiement sans contact"
+    ],
+    "parking": [
+      "parking gratuit",
+      "stationnement gratuit dans la rue"
+    ]
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Street food 12 rue Paul verlaine 61000 Alençon — Restaurant à Alençon",
+    "meta_titre": "Street food 12 rue Paul verlaine 61000 Alençon à Alençon",
+    "meta_description": "Street food 12 rue Paul verlaine 61000 Alençon, restaurant à Alençon : horaires d'ouverture, note Google 4,7/5 (95 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Street food 12 rue Paul verlaine 61000 Alençon exerce l'activité de restaurant au 12 Rue Paul Verlaine, à Alençon. Ouvert sept jours sur sept au relevé du 1 janvier 2027. Téléphone : 09 87 79 42 06. Note Google : 4,7 sur 5 pour 95 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Street food 12 rue Paul verlaine 61000 Alençon en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Kebab », dans notre rubrique Restaurant.",
+          "Niveau de prix indiqué sur la fiche Google : € (bon marché).",
+          "D'après le relevé du 1 janvier 2027, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Street food 12 rue Paul verlaine 61000 Alençon",
+        "paragraphes": [
+          "Proposé : sur place, à emporter, livraison, réservation possible, terrasse, déjeuner, dîner, menu enfant, adapté aux enfants et toilettes.",
+          "Non proposé selon la fiche Google : retrait en voiture et musique live.",
+          "Moyens de paiement déclarés : carte bancaire, carte de débit et paiement sans contact.",
+          "Stationnement : parking gratuit et stationnement gratuit dans la rue.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 1 janvier 2027)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 12 Rue Paul Verlaine, 61000 Alençon.",
+          "Coordonnées GPS : 48.41591, 0.09638. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Street food 12 rue Paul verlaine 61000 Alençon",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 09 87 79 42 06, ou directement sur place aux horaires d'ouverture.",
+          "La fiche Google indique que la réservation est possible."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Street food 12 rue Paul verlaine 61000 Alençon",
+        "paragraphes": [
+          "Note de 4,7 sur 5 pour 95 avis Google au relevé du 1 janvier 2027. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Street food 12 rue Paul verlaine 61000 Alençon ?",
+        "r": "Au relevé du 1 janvier 2027, Street food 12 rue Paul verlaine 61000 Alençon était ouvert sept jours sur sept. Dans le détail — lundi : de 11 h à 22 h 30 ; mardi : de 11 h à 22 h 30 ; mercredi : de 11 h à 22 h 30 ; jeudi : de 11 h à 22 h 30 ; vendredi : de 11 h à 23 h 30 ; samedi : de 11 h à 23 h 30 ; dimanche : de 11 h à 22 h 30. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Street food 12 rue Paul verlaine 61000 Alençon est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Street food 12 rue Paul verlaine 61000 Alençon est ouvert de 11 h à 22 h 30 (horaires relevés le 1 janvier 2027)."
+      },
+      {
+        "q": "Où se trouve Street food 12 rue Paul verlaine 61000 Alençon ?",
+        "r": "Street food 12 rue Paul verlaine 61000 Alençon se trouve 12 Rue Paul Verlaine, 61000 Alençon. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Street food 12 rue Paul verlaine 61000 Alençon ?",
+        "r": "Par téléphone au 09 87 79 42 06, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Peut-on réserver chez Street food 12 rue Paul verlaine 61000 Alençon ?",
+        "r": "Oui, la fiche Google de Street food 12 rue Paul verlaine 61000 Alençon indique que la réservation est possible, par téléphone au 09 87 79 42 06."
+      },
+      {
+        "q": "Street food 12 rue Paul verlaine 61000 Alençon propose-t-il la vente à emporter ou la livraison ?",
+        "r": "D'après sa fiche Google (relevé du 1 janvier 2027) — vente à emporter : oui ; livraison : oui."
+      },
+      {
+        "q": "Quel est le niveau de prix de Street food 12 rue Paul verlaine 61000 Alençon ?",
+        "r": "Google classe Street food 12 rue Paul verlaine 61000 Alençon au niveau de prix € (bon marché), sur une échelle de € à €€€€ établie à partir des avis clients."
+      },
+      {
+        "q": "Street food 12 rue Paul verlaine 61000 Alençon est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2027-01-01"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2027-01-01"
+  }
+}

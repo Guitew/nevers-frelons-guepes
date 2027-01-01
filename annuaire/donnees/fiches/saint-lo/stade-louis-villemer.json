@@ -1,0 +1,275 @@
+{
+  "id": "ChIJW0Up6-WVC0gRPnG1hLzCnwE",
+  "slug": "stade-louis-villemer",
+  "nom": "Stade Louis Villemer",
+  "categorie": "loisirs-sport-culture",
+  "categorie_gmb": "Stade",
+  "type_principal": "stadium",
+  "types": [
+    "stadium",
+    "sports_complex",
+    "sports_activity_location",
+    "event_venue",
+    "sports_club",
+    "association_or_organization",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Saint-Lô",
+  "ville_slug": "saint-lo",
+  "adresse": {
+    "rue": "Rue des Ronchettes",
+    "code_postal": "50000",
+    "departement": "50",
+    "region": "Normandie",
+    "pays": "France",
+    "complete": "Rue des Ronchettes, 50000 Saint-Lô"
+  },
+  "telephone": "02 33 57 00 94",
+  "geo": {
+    "latitude": 49.103622300000005,
+    "longitude": -1.0640055000000002
+  },
+  "note": 4.2,
+  "avis": 161,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "20:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "22:00"
+        ]
+      ]
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=117026230271045950&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2027-01-01T13:35:04.334Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2027-01-01"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2027-01-01",
+    "publication": "2027-01-01",
+    "maj": "2027-01-01"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2027-01-01",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Bien beau stade",
+        "langue": "fr",
+        "date": "2026-08-27",
+        "auteur": "pierre emmery",
+        "auteur_lien": "https://www.google.com/maps/contrib/115166369797077661256/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT205U1lURjZabU5uTmxaMGIwdzBTVUpVTWs4eWRFRRAB!2m1!1s0x480b95e5eb29455b:0x19fc2bc84b5713e"
+      },
+      {
+        "note": 5,
+        "texte": "Très propre et très bien entretenu",
+        "langue": "fr",
+        "date": "2025-09-24",
+        "auteur": "Christophe Lepainteur",
+        "auteur_lien": "https://www.google.com/maps/contrib/118179842909203104632/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2psTVIybE5TM0ZLUjJzMlp5MURRMjh5VkZjeFRVRRAB!2m1!1s0x480b95e5eb29455b:0x19fc2bc84b5713e"
+      },
+      {
+        "note": 5,
+        "texte": "Placé dans un écrin de verdure surplombé par la cathédrale...\nTrès peu de complexes sportifs ont cette chance",
+        "langue": "fr",
+        "date": "2024-05-10",
+        "auteur": "Rønann",
+        "auteur_lien": "https://www.google.com/maps/contrib/104928055755402672923/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNUNk1hc1R3EAE!2m1!1s0x480b95e5eb29455b:0x19fc2bc84b5713e"
+      },
+      {
+        "note": 5,
+        "texte": "Très beau  stade,et très bonne organisation pour les 10000 crampons",
+        "langue": "fr",
+        "date": "2022-05-29",
+        "auteur": "Mickaël Champin",
+        "auteur_lien": "https://www.google.com/maps/contrib/107811636926724442380/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSUNPZ0tHWjBBRRAB!2m1!1s0x480b95e5eb29455b:0x19fc2bc84b5713e"
+      },
+      {
+        "note": 3,
+        "texte": "Il s'agit du stade de football de la ville de Saint-Lô dont le club résident est le Fc Saint-Lô Manche! Petit stade moderne et convivial, mais attention il y n'a pas d'ambiance... Zéro pointé pour le public!",
+        "langue": "fr",
+        "date": "2018-06-27",
+        "auteur": "Vincent A",
+        "auteur_lien": "https://www.google.com/maps/contrib/110247484943199840654/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChdDSUhNMG9nS0VJQ0FnSURnOUpfUHhnRRAB!2m1!1s0x480b95e5eb29455b:0x19fc2bc84b5713e"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2027-01-01",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Stade Louis Villemer — Loisirs, sport et culture à Saint-Lô",
+    "meta_titre": "Stade Louis Villemer à Saint-Lô : horaires, avis, téléphone",
+    "meta_description": "Stade Louis Villemer, loisirs, sport et culture à Saint-Lô : horaires d'ouverture, note Google 4,2/5 (161 avis), téléphone, adresse et itinéraire.",
+    "chapo": "Cette fiche présente Stade Louis Villemer, un loisirs, sport et culture au Rue des Ronchettes, à Saint-Lô. Ouvert sept jours sur sept au relevé du 1 janvier 2027. Téléphone : 02 33 57 00 94. Note Google : 4,2 sur 5 pour 161 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Stade Louis Villemer en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Stade », dans notre rubrique Loisirs, sport et culture.",
+          "D'après le relevé du 1 janvier 2027, l'établissement est ouvert sept jours sur sept. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Stade Louis Villemer",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 1 janvier 2027)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au Rue des Ronchettes, 50000 Saint-Lô.",
+          "Coordonnées GPS : 49.10362, -1.06401. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Stade Louis Villemer",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 02 33 57 00 94, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Stade Louis Villemer",
+        "paragraphes": [
+          "Note de 4,2 sur 5 pour 161 avis Google au relevé du 1 janvier 2027. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Stade Louis Villemer ?",
+        "r": "Au relevé du 1 janvier 2027, Stade Louis Villemer était ouvert sept jours sur sept. Dans le détail — lundi : de 9 h à 20 h ; mardi : de 9 h à 20 h ; mercredi : de 9 h à 20 h ; jeudi : de 9 h à 20 h ; vendredi : de 0 h à 0 h ; samedi : de 9 h à 20 h ; dimanche : de 9 h à 22 h. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Stade Louis Villemer est-il ouvert le dimanche ?",
+        "r": "Oui : le dimanche, Stade Louis Villemer est ouvert de 9 h à 22 h (horaires relevés le 1 janvier 2027)."
+      },
+      {
+        "q": "Où se trouve Stade Louis Villemer ?",
+        "r": "Stade Louis Villemer se trouve Rue des Ronchettes, 50000 Saint-Lô. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Stade Louis Villemer ?",
+        "r": "Par téléphone au 02 33 57 00 94, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Stade Louis Villemer est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2027-01-01"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2027-01-01"
+  }
+}

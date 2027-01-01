@@ -27,7 +27,7 @@
     "longitude": -0.3027264
   },
   "note": 4.8,
-  "avis": 862,
+  "avis": 877,
   "horaires": [
     {
       "jour": 0,
@@ -124,15 +124,15 @@
     "Parking accessible en fauteuil roulant"
   ],
   "lien_google": "https://maps.google.com/?cid=12567800996397820911&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
-  "site_web_gmb": null,
+  "site_web_gmb": "https://www.zoomalia.com/information/animaleries/pau-idron-38/",
   "statut": "publiee",
   "backlink": {
-    "etat": "absent",
+    "etat": "externe",
     "premiere_detection": null,
     "derniere_detection": null,
-    "derniere_verification": "2026-12-10T00:52:07.595Z",
-    "echecs": 1,
-    "url_detectee": null
+    "derniere_verification": "2027-01-01T13:35:04.334Z",
+    "echecs": 2,
+    "url_detectee": "https://www.zoomalia.com/information/animaleries/pau-idron-38/"
   },
   "suggestion": {
     "etat": "soumise",
@@ -144,7 +144,7 @@
   "dates": {
     "collecte": "2026-12-10",
     "publication": "2026-12-10",
-    "maj": "2026-12-10"
+    "maj": "2027-01-01"
   },
   "source": "google-places",
   "avis_detail": {
@@ -287,12 +287,12 @@
   "statut_google": "OPERATIONAL",
   "audience": {
     "clics": 1,
-    "impressions": 270,
+    "impressions": 293,
     "position": 10.6,
     "fenetreJours": 90,
     "clicsRecents": 1,
     "fenetreRecenteJours": 28,
     "source": "search-console",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   }
 }
