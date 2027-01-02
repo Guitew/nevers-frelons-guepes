@@ -1,0 +1,289 @@
+{
+  "id": "ChIJ-4MsEzh8shIRegG3eXzG1XY",
+  "slug": "siligom-la-primaube",
+  "nom": "SILIGOM LA PRIMAUBE",
+  "categorie": "garages-automobile",
+  "categorie_gmb": "Garage automobile",
+  "type_principal": "car_repair",
+  "types": [
+    "car_repair",
+    "tire_shop",
+    "auto_parts_store",
+    "store",
+    "service",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Luc-la-Primaube",
+  "ville_slug": "luc-la-primaube",
+  "adresse": {
+    "rue": "338 Avenue de Rodez",
+    "code_postal": "12450",
+    "departement": "12",
+    "region": "Occitanie",
+    "pays": "France",
+    "complete": "338 Av. de Rodez, 12450 Luc-la-Primaube"
+  },
+  "telephone": "05 65 75 50 75",
+  "geo": {
+    "latitude": 44.321873,
+    "longitude": 2.558597
+  },
+  "note": 4.7,
+  "avis": 100,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:30"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:00",
+          "12:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=8562968504435147130&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2027-01-02T12:07:35.551Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2027-01-02"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2027-01-02",
+    "publication": "2027-01-02",
+    "maj": "2027-01-02"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2027-01-02",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Bon accueil ! si vraiment, sympathiques avec un S car toute l'équipe !",
+        "langue": "fr",
+        "date": "2026-10-22",
+        "auteur": "Morgane chaneac",
+        "auteur_lien": "https://www.google.com/maps/contrib/114059721783291936913/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2sxc2FsQkVVRzlDVFdsdGNtVktVWGg1VDJKZlJsRRAB!2m1!1s0x12b27c38132c83fb:0x76d5c67c79b7017a"
+      },
+      {
+        "note": 5,
+        "texte": "Parallélisme effectué en temps et en heure..🤩 personnel sympathique..👍\nJe recommande 🥳",
+        "langue": "fr",
+        "date": "2026-10-11",
+        "auteur": "WiL-OM-1971",
+        "auteur_lien": "https://www.google.com/maps/contrib/111256737827004900877/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25wbFJqVXpaa0k0YVhoNFlWRjNaamgxVlhGelRFRRAB!2m1!1s0x12b27c38132c83fb:0x76d5c67c79b7017a"
+      },
+      {
+        "note": 5,
+        "texte": "Intervention pour un changement de pare-brise, nous avons étais très agréablement surpris de voir l’intégralité la voiture nettoyer un grand merci!!! 🤩🤩",
+        "langue": "fr",
+        "date": "2026-08-20",
+        "auteur": "evan azemar",
+        "auteur_lien": "https://www.google.com/maps/contrib/100499282599375603537/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2paNlRHRlBNV1p3U1dWU1JrMW9VVXBsWVRRM1EyYxAB!2m1!1s0x12b27c38132c83fb:0x76d5c67c79b7017a"
+      },
+      {
+        "note": 5,
+        "texte": "Merci à Gilles et Bruno et toute l’équipe pour leur accueil et leur professionnalisme. Très bon garage. Avec en plus, un petit salon climatisé où vous pouvez attendre votre voiture. Top, je recommande !",
+        "langue": "fr",
+        "date": "2026-07-29",
+        "auteur": "Sandrine P",
+        "auteur_lien": "https://www.google.com/maps/contrib/100764617714742489188/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwRGRIRTBlbEE1TFdwSmNuTkdTMEZSWjNNMVJHYxAB!2m1!1s0x12b27c38132c83fb:0x76d5c67c79b7017a"
+      },
+      {
+        "note": 5,
+        "texte": "Merci à Bruno et toute son équipe pour leur bienveillance et leur réactivité. Je recommande vivement. Du travail sérieux et professionnel.",
+        "langue": "fr",
+        "date": "2026-07-03",
+        "auteur": "nathan domain",
+        "auteur_lien": "https://www.google.com/maps/contrib/106297017543252306798/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT213MWQzWldZbDl5TjFwd1VVUnFlWEpUVWxvNWEyYxAB!2m1!1s0x12b27c38132c83fb:0x76d5c67c79b7017a"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2027-01-02",
+    "options": {},
+    "paiement": [
+      "carte bancaire",
+      "carte de débit"
+    ],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "SILIGOM LA PRIMAUBE — Garage et automobile à Luc-la-Primaube",
+    "meta_titre": "SILIGOM LA PRIMAUBE à Luc-la-Primaube : horaires, avis",
+    "meta_description": "SILIGOM LA PRIMAUBE, garage et automobile à Luc-la-Primaube : horaires d'ouverture, note Google 4,7/5 (100 avis), téléphone, adresse et itinéraire.",
+    "chapo": "SILIGOM LA PRIMAUBE, garage et automobile au 338 Avenue de Rodez, à Luc-la-Primaube. Ouvert tous les jours sauf le dimanche au relevé du 2 janvier 2027. Téléphone : 05 65 75 50 75. Note Google : 4,7 sur 5 pour 100 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "SILIGOM LA PRIMAUBE en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Garage automobile », dans notre rubrique Garage et automobile.",
+          "D'après le relevé du 2 janvier 2027, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de SILIGOM LA PRIMAUBE",
+        "paragraphes": [
+          "Moyens de paiement déclarés : carte bancaire et carte de débit.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 2 janvier 2027)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 338 Avenue de Rodez, 12450 Luc-la-Primaube.",
+          "Coordonnées GPS : 44.32187, 2.55860. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter SILIGOM LA PRIMAUBE",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 05 65 75 50 75, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de SILIGOM LA PRIMAUBE",
+        "paragraphes": [
+          "Note de 4,7 sur 5 pour 100 avis Google au relevé du 2 janvier 2027. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de SILIGOM LA PRIMAUBE ?",
+        "r": "Au relevé du 2 janvier 2027, SILIGOM LA PRIMAUBE était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 8 h à 12 h et de 14 h à 18 h 30 ; mardi : de 8 h à 12 h et de 14 h à 18 h 30 ; mercredi : de 8 h à 12 h et de 14 h à 18 h 30 ; jeudi : de 8 h à 12 h et de 14 h à 18 h 30 ; vendredi : de 8 h à 12 h et de 14 h à 18 h 30 ; samedi : de 8 h à 12 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "SILIGOM LA PRIMAUBE est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 2 janvier 2027, SILIGOM LA PRIMAUBE est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve SILIGOM LA PRIMAUBE ?",
+        "r": "SILIGOM LA PRIMAUBE se trouve 338 Av. de Rodez, 12450 Luc-la-Primaube. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter SILIGOM LA PRIMAUBE ?",
+        "r": "Par téléphone au 05 65 75 50 75, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "SILIGOM LA PRIMAUBE est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2027-01-02"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2027-01-02"
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "id": "ChIJ03w5nJjnrRIRBPc2GtUBnko",
+  "slug": "clinique-veterinaire-du-docteur-alarcon-et-de-oliveira-cruz",
+  "nom": "Clinique Vétérinaire du docteur ALARCON et DE OLIVEIRA CRUZ",
+  "categorie": "veterinaires-animaux",
+  "categorie_gmb": "Soins vétérinaires",
+  "type_principal": "veterinary_care",
+  "types": [
+    "veterinary_care",
+    "pet_care",
+    "point_of_interest",
+    "establishment"
+  ],
+  "ville": "Puygouzon",
+  "ville_slug": "puygouzon",
+  "adresse": {
+    "rue": "1 Rue Pasteur",
+    "code_postal": "81990",
+    "departement": "81",
+    "region": "Occitanie",
+    "pays": "France",
+    "complete": "1 Rue Pasteur, 81990 Puygouzon"
+  },
+  "telephone": "05 63 49 73 60",
+  "geo": {
+    "latitude": 43.8913608,
+    "longitude": 2.1641871
+  },
+  "note": 4.7,
+  "avis": 303,
+  "horaires": [
+    {
+      "jour": 0,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 1,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 2,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 3,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 4,
+      "ferme": false,
+      "creneaux": [
+        [
+          "08:30",
+          "12:30"
+        ],
+        [
+          "14:00",
+          "19:00"
+        ]
+      ]
+    },
+    {
+      "jour": 5,
+      "ferme": false,
+      "creneaux": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "16:00"
+        ]
+      ]
+    },
+    {
+      "jour": 6,
+      "ferme": true,
+      "creneaux": []
+    }
+  ],
+  "attributs": [
+    "Entrée accessible en fauteuil roulant",
+    "Parking accessible en fauteuil roulant",
+    "Toilettes accessibles en fauteuil roulant"
+  ],
+  "lien_google": "https://maps.google.com/?cid=5376737019906422532&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "site_web_gmb": null,
+  "statut": "publiee",
+  "backlink": {
+    "etat": "absent",
+    "premiere_detection": null,
+    "derniere_detection": null,
+    "derniere_verification": "2027-01-02T12:07:35.551Z",
+    "echecs": 1,
+    "url_detectee": null
+  },
+  "suggestion": {
+    "etat": "en-attente",
+    "date_soumission": null,
+    "tentatives": 0,
+    "date_email": "2027-01-02"
+  },
+  "retrait": null,
+  "dates": {
+    "collecte": "2027-01-02",
+    "publication": "2027-01-02",
+    "maj": "2027-01-02"
+  },
+  "source": "google-places",
+  "avis_detail": {
+    "releve": "2027-01-02",
+    "liste": [
+      {
+        "note": 5,
+        "texte": "Cliente depuis très longtemps. Très bon accueil et vétérinaire à l'écoute et très compétente.\nJe recommande.",
+        "langue": "fr",
+        "date": "2026-10-26",
+        "auteur": "Martine Pradelles",
+        "auteur_lien": "https://www.google.com/maps/contrib/108179583149972462992/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tzdExYZG9lRFpMWVRKcUxWSnZhM0ZMYTBkdFIzYxAB!2m1!1s0x12ade7989c397cd3:0x4a9e01d51a36f704"
+      },
+      {
+        "note": 4,
+        "texte": "Toujours un bon accueil chaleureux et de bons conseils.  Mais loing de mon domicile.\nDommage.",
+        "langue": "fr",
+        "date": "2026-08-24",
+        "auteur": "annie douannes",
+        "auteur_lien": "https://www.google.com/maps/contrib/102566031203820988486/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pkdmRXUnZjRzFyTUVSeFRWazVVbEJPY0ZSdlNFRRAB!2m1!1s0x12ade7989c397cd3:0x4a9e01d51a36f704"
+      },
+      {
+        "note": 5,
+        "texte": "Orion nous a malheureusement quitté…\n\nMais je voudrais dire un grand merci à toute l’équipe, pour toute la bienveillance dont vous avez preuve à l’égard d’Orion, et les soins que vous lui avez prodigué.\n\nMerci 🙏",
+        "langue": "fr",
+        "date": "2026-08-02",
+        "auteur": "Stephane Quilichini",
+        "auteur_lien": "https://www.google.com/maps/contrib/110927866642200066556/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2twSGRHdzJNalU0TkhkMFdHaGhkV1J2TlhSblFuYxAB!2m1!1s0x12ade7989c397cd3:0x4a9e01d51a36f704"
+      },
+      {
+        "note": 5,
+        "texte": "Excellente prise en charge de mon chat de 13 ans, amené en urgence après une cystite qui empirait.\nL’équipe a été sérieuse, humaine et efficace : température prise, anti-inflammatoire, prélèvement d’urine proposé, radio faite, et un vrai diagnostic a enfin été posé concernant ses reins.\n\nJ’ai aussi beaucoup apprécié leur honnêteté : pour les suivis du même problème, je ne repaie pas une consultation complète à chaque fois, seulement les actes nécessaires comme les radios. C’est beaucoup plus correct et transparent.\n\nMon chat a enfin un vrai suivi adapté, avec une alimentation rénale et des contrôles pour surveiller l’évolution. Merci pour votre sérieux et votre bienveillance.",
+        "langue": "fr",
+        "date": "2026-05-09",
+        "auteur": "Katarina Machin",
+        "auteur_lien": "https://www.google.com/maps/contrib/100836765664554872683/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xZM2FqaDRkemxFVmpWU1VsRkxaRTU0UWtKS1owRRAB!2m1!1s0x12ade7989c397cd3:0x4a9e01d51a36f704"
+      },
+      {
+        "note": 5,
+        "texte": "Le docteur Alarcon a sauvée la vie de notre chat. Un appel d urgence pris en charge dans la demi heure.  Merci pour tout. La vétérinaire a su nous rassurer malgres un  début peu optimiste. Le personnel est également a l écoute et accueillant",
+        "langue": "fr",
+        "date": "2025-12-18",
+        "auteur": "Guillaume LANNES-LACROUTS",
+        "auteur_lien": "https://www.google.com/maps/contrib/105933515533049121381/reviews",
+        "lien": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xCWGVrRkxSemg0TVVORWJIbHBNVzEzY2xGdVkyYxAB!2m1!1s0x12ade7989c397cd3:0x4a9e01d51a36f704"
+      }
+    ]
+  },
+  "services": {
+    "releve": "2027-01-02",
+    "options": {
+      "restroom": true
+    },
+    "paiement": [],
+    "parking": []
+  },
+  "redaction": {
+    "version": 2,
+    "titre": "Clinique Vétérinaire du docteur ALARCON et DE OLIVEIRA CRUZ — Vétérinaire et animaux à Puygouzon",
+    "meta_titre": "Clinique Vétérinaire du docteur ALARCON et DE OLIVEIRA…",
+    "meta_description": "Clinique Vétérinaire du docteur ALARCON et DE OLIVEIRA CRUZ, vétérinaire et animaux à Puygouzon : horaires d'ouverture, téléphone, adresse et itinéraire.",
+    "chapo": "Clinique Vétérinaire du docteur ALARCON et DE OLIVEIRA CRUZ exerce l'activité de vétérinaire et animaux au 1 Rue Pasteur, à Puygouzon. Ouvert tous les jours sauf le dimanche au relevé du 2 janvier 2027. Téléphone : 05 63 49 73 60. Note Google : 4,7 sur 5 pour 303 avis.",
+    "sections": [
+      {
+        "id": "presentation",
+        "titre": "Clinique Vétérinaire du docteur ALARCON et DE OLIVEIRA CRUZ en quelques mots",
+        "paragraphes": [
+          "Sur Google, l'établissement est classé « Soins vétérinaires », dans notre rubrique Vétérinaire et animaux.",
+          "D'après le relevé du 2 janvier 2027, l'établissement est ouvert tous les jours sauf le dimanche. Le détail jour par jour figure plus bas."
+        ]
+      },
+      {
+        "id": "prestations",
+        "titre": "Services et équipements de Clinique Vétérinaire du docteur ALARCON et DE OLIVEIRA CRUZ",
+        "paragraphes": [
+          "Proposé : toilettes.",
+          "Ces indications sont déclarées par l'établissement sur sa fiche Google (relevé du 2 janvier 2027)."
+        ]
+      },
+      {
+        "id": "acces",
+        "titre": "Adresse et accès",
+        "paragraphes": [
+          "L'établissement est situé au 1 Rue Pasteur, 81990 Puygouzon.",
+          "Coordonnées GPS : 43.89136, 2.16419. Le bouton Itinéraire de cette page ouvre la navigation."
+        ]
+      },
+      {
+        "id": "contact",
+        "titre": "Contacter Clinique Vétérinaire du docteur ALARCON et DE OLIVEIRA CRUZ",
+        "paragraphes": [
+          "Le contact se fait par téléphone au 05 63 49 73 60, ou directement sur place aux horaires d'ouverture."
+        ]
+      },
+      {
+        "id": "avis",
+        "titre": "La réputation de Clinique Vétérinaire du docteur ALARCON et DE OLIVEIRA CRUZ",
+        "paragraphes": [
+          "Note de 4,7 sur 5 pour 303 avis Google au relevé du 2 janvier 2027. Les avis les plus parlants sont compilés ci-dessous, avec un lien vers la fiche d'origine."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels sont les horaires de Clinique Vétérinaire du docteur ALARCON et DE OLIVEIRA CRUZ ?",
+        "r": "Au relevé du 2 janvier 2027, Clinique Vétérinaire du docteur ALARCON et DE OLIVEIRA CRUZ était ouvert tous les jours sauf le dimanche. Dans le détail — lundi : de 8 h 30 à 12 h 30 et de 14 h à 19 h ; mardi : de 8 h 30 à 12 h 30 et de 14 h à 19 h ; mercredi : de 8 h 30 à 12 h 30 et de 14 h à 19 h ; jeudi : de 8 h 30 à 12 h 30 et de 14 h à 19 h ; vendredi : de 8 h 30 à 12 h 30 et de 14 h à 19 h ; samedi : de 9 h à 12 h et de 14 h à 16 h ; dimanche : fermé. Ces horaires peuvent changer : un appel préalable reste conseillé."
+      },
+      {
+        "q": "Clinique Vétérinaire du docteur ALARCON et DE OLIVEIRA CRUZ est-il ouvert le dimanche ?",
+        "r": "Non : d'après les horaires relevés le 2 janvier 2027, Clinique Vétérinaire du docteur ALARCON et DE OLIVEIRA CRUZ est fermé le dimanche."
+      },
+      {
+        "q": "Où se trouve Clinique Vétérinaire du docteur ALARCON et DE OLIVEIRA CRUZ ?",
+        "r": "Clinique Vétérinaire du docteur ALARCON et DE OLIVEIRA CRUZ se trouve 1 Rue Pasteur, 81990 Puygouzon. Un lien d'itinéraire est disponible sur cette page."
+      },
+      {
+        "q": "Comment contacter Clinique Vétérinaire du docteur ALARCON et DE OLIVEIRA CRUZ ?",
+        "r": "Par téléphone au 05 63 49 73 60, ou directement sur place aux heures d'ouverture."
+      },
+      {
+        "q": "Clinique Vétérinaire du docteur ALARCON et DE OLIVEIRA CRUZ est-il accessible aux personnes à mobilité réduite ?",
+        "r": "La fiche Google de l'établissement mentionne : « Entrée accessible en fauteuil roulant ». Cette information est déclarative ; en cas de doute, vérifiez par téléphone."
+      }
+    ],
+    "genere_le": "2027-01-02"
+  },
+  "statut_google": "OPERATIONAL",
+  "audience": {
+    "clics": 0,
+    "impressions": 0,
+    "position": null,
+    "fenetreJours": 90,
+    "clicsRecents": 0,
+    "fenetreRecenteJours": 28,
+    "source": "search-console",
+    "date": "2027-01-02"
+  }
+}
